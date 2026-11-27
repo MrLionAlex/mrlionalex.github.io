@@ -6,6 +6,12 @@
       <description>Последние 10 заметок on ~/Alex/...</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Silver Pines</title>
+    <link>https://mrlionalex.github.io/games/Silver-Pines</link>
+    <guid>https://mrlionalex.github.io/games/Silver-Pines</guid>
+    <description><![CDATA[ Описание Silver Pines — это метроидвания в стиле «хоррор-выживание», действие которой происходит в небольшом американском городке. ]]></description>
+    <pubDate>Wed, 25 Nov 2026 19:37:00 GMT</pubDate>
+  </item><item>
     <title>Underkeep</title>
     <link>https://mrlionalex.github.io/games/Underkeep</link>
     <guid>https://mrlionalex.github.io/games/Underkeep</guid>
@@ -59,12 +65,6 @@
     <guid>https://mrlionalex.github.io/games/Lies-of-P</guid>
     <description><![CDATA[ Описание Lies of P — захватывающая игра в жанре soulslike, в которой знакомый сюжет сказки «Пиноккио» развернется в мрачных, но элегантных декорациях Прекрасной эпохи. ]]></description>
     <pubDate>Sun, 15 Nov 2026 20:38:00 GMT</pubDate>
-  </item><item>
-    <title>Against the Storm</title>
-    <link>https://mrlionalex.github.io/games/Against-the-Storm</link>
-    <guid>https://mrlionalex.github.io/games/Against-the-Storm</guid>
-    <description><![CDATA[ Описание Возродите цивилизацию и спасите ее от смертоносных дождей в градостроительном симуляторе в мире темного фэнтези. ]]></description>
-    <pubDate>Sun, 15 Nov 2026 20:34:00 GMT</pubDate>
   </item>
     </channel>
   </rss>

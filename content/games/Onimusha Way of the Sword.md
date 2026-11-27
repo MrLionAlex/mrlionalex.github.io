@@ -21,7 +21,7 @@ tags:
   - souls-like
   - action-adventure
   - samurai
-status: Играю
+status: Пройдено
 rating: 7
 platform:
   - fullpc
