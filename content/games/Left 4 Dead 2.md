@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-11-15 22:30
 updated:
 type: Game
@@ -27,6 +27,11 @@ tags:
 status:
 rating:
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - twitch
 cover: /static/games/covers/550.jpg
 ---
 ## Описание

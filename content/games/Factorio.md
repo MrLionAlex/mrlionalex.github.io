@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-11-15 23:01
 updated:
 type: Game
@@ -26,6 +26,7 @@ platform:
   - fullpc
   - kb
   - mouse
+  - co-op
   - twitch
 cover: /static/games/covers/427520.jpg
 ---

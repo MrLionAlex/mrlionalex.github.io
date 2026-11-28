@@ -1,35 +1,23 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 
-const ICON_KEYS = new Set([
-    "pc",
-    "fullpc",
-    "kb",
-    "tv",
-    "mouse",
-    "controller",
-    "switch",
-    "pad",
-    "twitch"])
-
-const STATUS_LABEL: Record<string, string> = {
-    "пройдено": "Пройдено",
-    "играю": "Играю",
-    "брошено": "Брошено",
+const ICON_KEYS: Record<string, string> = {
+    "fullpc": "ПК + монитор",
+    "pc": "ПК",
+    "kb": "клавиатура",
+    "mouse": "мышь",
+    "controller": "контроллер",
+    "switch": "Nintendo Switch",
+    "pad": "консоль",
+    "twitch": "на стриме",
+    "tv": "телевизор",
+    "co-op": "кооператив",
 }
 
+// Цветовые классы для бейджа
 const STATUS_CLASS: Record<string, string> = {
-    "пройдено": "status-completed",
-    "играю": "status-playing",
-    "брошено": "status-dropped",
-}
-
-function normalizeStatus(raw: unknown) {
-    if (typeof raw !== "string") return null
-        const key = raw.toLowerCase().trim()
-        const label = STATUS_LABEL[key]
-        const cls = STATUS_CLASS[key]
-        if (!label || !cls) return null
-            return { label, cls }
+    "Пройдено": "game-status-completed",
+    "Играю": "game-status-playing",
+    "Брошено": "game-status-dropped",
 }
 
 function renderPlatform(raw: unknown) {
@@ -40,12 +28,14 @@ function renderPlatform(raw: unknown) {
         if (tokens.length === 0) return null
             return (
                 <div class="game-platform">
-                {tokens.map((t, i) => {
+                {tokens.map(t => {
                     const key = t.toLowerCase()
-                    if (ICON_KEYS.has(key)) {
-                        return <span key={i} class={`badge badge-${key}`} title={key} aria-label={key} />
-                    }
-                    return <span key={i} class="badge badge-text">{t.replace(/-/g, " ")}</span>
+                    return (
+                        <span
+                        class={`badge badge-${key}`}
+                        title={ICON_KEYS[key]}
+                        />
+                    )
                 })}
                 </div>
             )
@@ -72,7 +62,6 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         const releaseDate = formatDate(fm.release_date)
         const lastPlay = formatDate(fm.last_played)
         const playTime = fm.playtime ? String(fm.playtime)+" ч." : null
-        const status = normalizeStatus(fm.status)
 
         return (
             <div class="game-summary">
@@ -82,20 +71,18 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                 </div>
             )}
                 <div class="game-summary-info">
-                    {status && (
-                        <span class={`status-badge-inline ${status.cls}`}>{status.label}</span>
-                    )}
+                    {<span class={`status-badge-inline ${STATUS_CLASS[fm.status]}`}>{fm.status}</span>}
                     <dl class="game-summary-facts">
                         {releaseDate && (<><dt>Дата выхода</dt><dd>{releaseDate}</dd></>)}
                         {genre && (<><dt>Жанр</dt><dd>{genre}</dd></>)}
                         {(positive > 0 || negative > 0) && (
                             <>
                             <dt>Отзывы Steam</dt>
-                            <dd>
-                            <span class="review-positive">{positive.toLocaleString("ru-RU")}</span>
-                            <span class="review-sep">/</span>
-                            <span class="review-negative">{negative.toLocaleString("ru-RU")}</span>
-                            </dd>
+                                <dd>
+                                    <span class="review-positive">{positive.toLocaleString("ru-RU")}</span>
+                                    <span class="review-sep">/</span>
+                                    <span class="review-negative">{negative.toLocaleString("ru-RU")}</span>
+                                </dd>
                             </>
                         )}
                         {lastPlay && (<><dt>Последний запуск</dt><dd>{lastPlay}</dd></>)}
@@ -103,10 +90,10 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                         {rating > 0 && (
                             <>
                             <dt>Оценка</dt>
-                            <dd>
-                            <span class="rating">{"★".repeat(rating)}</span>
-                            <span class="game-summary-rating-num"> ({rating}/10)</span>
-                            </dd>
+                                <dd>
+                                    <span class="rating">{"★".repeat(rating)}</span>
+                                    <span class="game-summary-rating-num"> ({rating}/10)</span>
+                                </dd>
                             </>
                         )}
                     </dl>

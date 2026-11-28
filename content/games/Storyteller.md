@@ -1,0 +1,30 @@
+---
+created: 2026-11-22 22:54
+updated:
+type: Game
+draft: false
+title: Storyteller
+aliases:
+category:
+  - games
+playtime: 2.1
+last_played: 2026-11-22
+positive: 6518
+negative: 893
+release_date: 2023-03-23
+genre: Indie
+tags:
+  - puzzle
+  - point_and_click
+  - indie
+  - cartoon
+status: Брошено
+rating: 5
+platform:
+  - fullpc
+  - mouse
+  - twitch
+cover: /static/games/covers/1624540.jpg
+---
+## Описание
+Storyteller – удостоенная наград головоломка о том, как сочинять сказки. Вам дают название, условия и персонажей, а вы придумываете из них свою историю. Впереди сюжеты о любви и предательстве, об интригах, преступлениях и чудовищах – и о многом другом!

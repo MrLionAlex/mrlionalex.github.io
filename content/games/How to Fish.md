@@ -26,6 +26,7 @@ platform:
   - fullpc
   - kb
   - mouse
+  - co-op
   - twitch
 cover: /static/games/covers/4001890.jpg
 ---

@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:30
+---
+created: 2026-07-07 22:30
 updated:
 type: Game
-draft: true
+draft: false
 title: Portal 2
 aliases:
 category:
@@ -11,27 +11,22 @@ playtime: 17
 last_played: 2026-07-07
 positive: 388035
 negative: 5012
-release_date: 18 апр. 2011 г.
+release_date: 2011-04-18
 genre: Action, Adventure
 tags:
-  - singleplayer
   - platformer
   - puzzle
-  - first-person
-  - dark_humor
-  - story_rich
-  - puzzle-platformer
+  - story
   - funny
   - female_protagonist
-  - 3d_platformer
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/620.jpg
 ---
 ## Описание
 Программа вечного тестирования расширена: создавайте совместные головоломки для себя и друзей!
-
-## Отзыв
-
-## Ссылки

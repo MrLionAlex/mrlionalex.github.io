@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:52
+---
+created: 2026-04-29 23:52
 updated:
 type: Game
-draft: true
+draft: false
 title: The Lightkeeper
 aliases:
 category:
@@ -11,16 +11,25 @@ playtime: 2.9
 last_played: 2026-04-29
 positive: 0
 negative: 0
-release_date: 7 сен. 2025 г.
-genre: 
+release_date: 2025-09-07
+genre:
+  - Adventure
+  - Indie
 tags:
-status:
-rating:
+  - horror
+  - psychological_horror
+  - atmospheric
+  - dark
+  - adventure
+  - walking_simulator
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
+cover: /static/games/covers/3612850.jpg
 ---
 ## Описание
 Alone on a remote island, you're tasked with keeping a lighthouse. But the horrific events that claimed the lives of previous keepers still whisper through the air. Each day, the line between reality and delusion fades and something in the dark is waiting for the last keeper
-
-## Отзыв
-
-## Ссылки

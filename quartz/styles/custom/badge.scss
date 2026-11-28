@@ -6,7 +6,7 @@
     height: 1.7em;
     min-width: 1.7em;
     vertical-align: middle;
-    background-color: var(--secondary);
+    background-color: var(--tertiary);
     -webkit-mask-size: contain;
     -webkit-mask-repeat: no-repeat;
     -webkit-mask-position: center;
@@ -17,6 +17,7 @@
 
 .badge-telegram { -webkit-mask-image: url("/static/icons/telegram.svg"); mask-image: url("/static/icons/telegram.svg"); }
 .badge-github { -webkit-mask-image: url("/static/icons/github.svg"); mask-image: url("/static/icons/github.svg"); }
+.badge-boosty { -webkit-mask-image: url("/static/icons/boosty.svg"); mask-image: url("/static/icons/boosty.svg"); }
 .badge-fullpc { -webkit-mask-image: url("/static/icons/pc1.svg"); mask-image: url("/static/icons/pc1.svg"); }
 .badge-pc { -webkit-mask-image: url("/static/icons/pc.svg"); mask-image: url("/static/icons/pc.svg");
     height: 1.4em;
@@ -31,6 +32,7 @@
 }
 .badge-pad { -webkit-mask-image: url("/static/icons/pad.svg"); mask-image: url("/static/icons/pad.svg"); }
 .badge-tv { -webkit-mask-image: url("/static/icons/tv.svg"); mask-image: url("/static/icons/tv.svg"); }
+.badge-co-op { -webkit-mask-image: url("/static/icons/co-op.svg"); mask-image: url("/static/icons/co-op.svg"); }
 .badge-twitch { -webkit-mask-image: url("/static/icons/twitch.svg"); mask-image: url("/static/icons/twitch.svg");
     background-color: var(--aurora-purple);
     height: 1.4em;

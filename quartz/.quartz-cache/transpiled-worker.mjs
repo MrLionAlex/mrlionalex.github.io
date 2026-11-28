@@ -13125,46 +13125,36 @@ var ContentMeta_default = /* @__PURE__ */ __name(((opts) => {
 }), "default");
 
 // quartz/components/GameHeader.tsx
-var ICON_KEYS = /* @__PURE__ */ new Set([
-  "pc",
-  "fullpc",
-  "kb",
-  "tv",
-  "mouse",
-  "controller",
-  "switch",
-  "pad",
-  "twitch"
-]);
-var STATUS_LABEL = {
-  "\u043F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "\u041F\u0440\u043E\u0439\u0434\u0435\u043D\u043E",
-  "\u0438\u0433\u0440\u0430\u044E": "\u0418\u0433\u0440\u0430\u044E",
-  "\u0431\u0440\u043E\u0448\u0435\u043D\u043E": "\u0411\u0440\u043E\u0448\u0435\u043D\u043E"
+var ICON_KEYS = {
+  "fullpc": "\u041F\u041A + \u043C\u043E\u043D\u0438\u0442\u043E\u0440",
+  "pc": "\u041F\u041A",
+  "kb": "\u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
+  "mouse": "\u043C\u044B\u0448\u044C",
+  "controller": "\u043A\u043E\u043D\u0442\u0440\u043E\u043B\u043B\u0435\u0440",
+  "switch": "Nintendo Switch",
+  "pad": "\u043A\u043E\u043D\u0441\u043E\u043B\u044C",
+  "twitch": "\u043D\u0430 \u0441\u0442\u0440\u0438\u043C\u0435",
+  "tv": "\u0442\u0435\u043B\u0435\u0432\u0438\u0437\u043E\u0440",
+  "co-op": "\u043A\u043E\u043E\u043F\u0435\u0440\u0430\u0442\u0438\u0432"
 };
 var STATUS_CLASS = {
-  "\u043F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "status-completed",
-  "\u0438\u0433\u0440\u0430\u044E": "status-playing",
-  "\u0431\u0440\u043E\u0448\u0435\u043D\u043E": "status-dropped"
+  "\u041F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "game-status-completed",
+  "\u0418\u0433\u0440\u0430\u044E": "game-status-playing",
+  "\u0411\u0440\u043E\u0448\u0435\u043D\u043E": "game-status-dropped"
 };
-function normalizeStatus(raw) {
-  if (typeof raw !== "string") return null;
-  const key = raw.toLowerCase().trim();
-  const label = STATUS_LABEL[key];
-  const cls = STATUS_CLASS[key];
-  if (!label || !cls) return null;
-  return { label, cls };
-}
-__name(normalizeStatus, "normalizeStatus");
 function renderPlatform(raw) {
   if (!raw) return null;
   const tokens = Array.isArray(raw) ? raw.map(String) : String(raw).trim().split(/\s+/);
   if (tokens.length === 0) return null;
-  return /* @__PURE__ */ React.createElement("div", { class: "game-platform" }, tokens.map((t, i) => {
+  return /* @__PURE__ */ React.createElement("div", { class: "game-platform" }, tokens.map((t) => {
     const key = t.toLowerCase();
-    if (ICON_KEYS.has(key)) {
-      return /* @__PURE__ */ React.createElement("span", { key: i, class: `badge badge-${key}`, title: key, "aria-label": key });
-    }
-    return /* @__PURE__ */ React.createElement("span", { key: i, class: "badge badge-text" }, t.replace(/-/g, " "));
+    return /* @__PURE__ */ React.createElement(
+      "span",
+      {
+        class: `badge badge-${key}`,
+        title: ICON_KEYS[key]
+      }
+    );
   }));
 }
 __name(renderPlatform, "renderPlatform");
@@ -13188,66 +13178,47 @@ var GameHeader = /* @__PURE__ */ __name(({ fileData }) => {
   const releaseDate = formatDate2(fm.release_date);
   const lastPlay = formatDate2(fm.last_played);
   const playTime = fm.playtime ? String(fm.playtime) + " \u0447." : null;
-  const status = normalizeStatus(fm.status);
-  return /* @__PURE__ */ React.createElement("div", { class: "game-summary" }, cover && /* @__PURE__ */ React.createElement("div", { class: "game-summary-cover" }, /* @__PURE__ */ React.createElement("img", { src: cover, alt: title, loading: "lazy" })), /* @__PURE__ */ React.createElement("div", { class: "game-summary-info" }, status && /* @__PURE__ */ React.createElement("span", { class: `status-badge-inline ${status.cls}` }, status.label), /* @__PURE__ */ React.createElement("dl", { class: "game-summary-facts" }, releaseDate && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u0414\u0430\u0442\u0430 \u0432\u044B\u0445\u043E\u0434\u0430"), /* @__PURE__ */ React.createElement("dd", null, releaseDate)), genre && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u0416\u0430\u043D\u0440"), /* @__PURE__ */ React.createElement("dd", null, genre)), (positive > 0 || negative > 0) && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041E\u0442\u0437\u044B\u0432\u044B Steam"), /* @__PURE__ */ React.createElement("dd", null, /* @__PURE__ */ React.createElement("span", { class: "review-positive" }, positive.toLocaleString("ru-RU")), /* @__PURE__ */ React.createElement("span", { class: "review-sep" }, "/"), /* @__PURE__ */ React.createElement("span", { class: "review-negative" }, negative.toLocaleString("ru-RU")))), lastPlay && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0437\u0430\u043F\u0443\u0441\u043A"), /* @__PURE__ */ React.createElement("dd", null, lastPlay)), playTime && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041E\u0431\u0449\u0435\u0435 \u0432\u0440\u0435\u043C\u044F"), /* @__PURE__ */ React.createElement("dd", null, playTime)), rating > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041E\u0446\u0435\u043D\u043A\u0430"), /* @__PURE__ */ React.createElement("dd", null, /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating)), /* @__PURE__ */ React.createElement("span", { class: "game-summary-rating-num" }, " (", rating, "/10)")))), renderPlatform(fm.platform)));
+  return /* @__PURE__ */ React.createElement("div", { class: "game-summary" }, cover && /* @__PURE__ */ React.createElement("div", { class: "game-summary-cover" }, /* @__PURE__ */ React.createElement("img", { src: cover, alt: title, loading: "lazy" })), /* @__PURE__ */ React.createElement("div", { class: "game-summary-info" }, /* @__PURE__ */ React.createElement("span", { class: `status-badge-inline ${STATUS_CLASS[fm.status]}` }, fm.status), /* @__PURE__ */ React.createElement("dl", { class: "game-summary-facts" }, releaseDate && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u0414\u0430\u0442\u0430 \u0432\u044B\u0445\u043E\u0434\u0430"), /* @__PURE__ */ React.createElement("dd", null, releaseDate)), genre && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u0416\u0430\u043D\u0440"), /* @__PURE__ */ React.createElement("dd", null, genre)), (positive > 0 || negative > 0) && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041E\u0442\u0437\u044B\u0432\u044B Steam"), /* @__PURE__ */ React.createElement("dd", null, /* @__PURE__ */ React.createElement("span", { class: "review-positive" }, positive.toLocaleString("ru-RU")), /* @__PURE__ */ React.createElement("span", { class: "review-sep" }, "/"), /* @__PURE__ */ React.createElement("span", { class: "review-negative" }, negative.toLocaleString("ru-RU")))), lastPlay && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0437\u0430\u043F\u0443\u0441\u043A"), /* @__PURE__ */ React.createElement("dd", null, lastPlay)), playTime && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041E\u0431\u0449\u0435\u0435 \u0432\u0440\u0435\u043C\u044F"), /* @__PURE__ */ React.createElement("dd", null, playTime)), rating > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("dt", null, "\u041E\u0446\u0435\u043D\u043A\u0430"), /* @__PURE__ */ React.createElement("dd", null, /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating)), /* @__PURE__ */ React.createElement("span", { class: "game-summary-rating-num" }, " (", rating, "/10)")))), renderPlatform(fm.platform)));
 }, "GameHeader");
 var GameHeader_default = /* @__PURE__ */ __name((() => GameHeader), "default");
 
 // quartz/components/GameGrid.tsx
-var ICON_KEYS2 = /* @__PURE__ */ new Set([
-  "fullpc",
-  "pc",
-  "kb",
-  "mouse",
-  "controller",
-  "switch",
-  "pad",
-  "twitch",
-  "tv"
-]);
-var STATUS_LABEL2 = {
-  "\u043F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "\u041F\u0440\u043E\u0439\u0434\u0435\u043D\u043E",
-  "\u0438\u0433\u0440\u0430\u044E": "\u0418\u0433\u0440\u0430\u044E",
-  "\u0431\u0440\u043E\u0448\u0435\u043D\u043E": "\u0411\u0440\u043E\u0448\u0435\u043D\u043E"
+var ICON_KEYS2 = {
+  "fullpc": "\u041F\u041A + \u043C\u043E\u043D\u0438\u0442\u043E\u0440",
+  "pc": "\u041F\u041A",
+  "kb": "\u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
+  "mouse": "\u043C\u044B\u0448\u044C",
+  "controller": "\u043A\u043E\u043D\u0442\u0440\u043E\u043B\u043B\u0435\u0440",
+  "switch": "Nintendo Switch",
+  "pad": "\u043A\u043E\u043D\u0441\u043E\u043B\u044C",
+  "twitch": "\u043D\u0430 \u0441\u0442\u0440\u0438\u043C\u0435",
+  "tv": "\u0442\u0435\u043B\u0435\u0432\u0438\u0437\u043E\u0440",
+  "co-op": "\u043A\u043E\u043E\u043F\u0435\u0440\u0430\u0442\u0438\u0432"
 };
 var STATUS_CLASS2 = {
-  "\u043F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "status-completed",
-  "\u0438\u0433\u0440\u0430\u044E": "status-playing",
-  "\u0431\u0440\u043E\u0448\u0435\u043D\u043E": "status-dropped"
+  "\u041F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "game-status-completed",
+  "\u0418\u0433\u0440\u0430\u044E": "game-status-playing",
+  "\u0411\u0440\u043E\u0448\u0435\u043D\u043E": "game-status-dropped"
 };
-function normalizeStatus2(raw) {
-  if (typeof raw !== "string") return null;
-  const key = raw.toLowerCase().trim();
-  const label = STATUS_LABEL2[key];
-  const cls = STATUS_CLASS2[key];
-  if (!label || !cls) return null;
-  return { label, cls };
-}
-__name(normalizeStatus2, "normalizeStatus");
 function renderPlatform2(raw) {
   if (!raw) return null;
   const tokens = Array.isArray(raw) ? raw.map(String) : String(raw).trim().split(/\s+/);
   if (tokens.length === 0) return null;
-  return /* @__PURE__ */ React.createElement("div", { class: "game-platform" }, tokens.map((t, i) => {
+  return /* @__PURE__ */ React.createElement("div", { class: "game-platform" }, tokens.map((t) => {
     const key = t.toLowerCase();
-    if (ICON_KEYS2.has(key)) {
-      return /* @__PURE__ */ React.createElement(
-        "span",
-        {
-          key: i,
-          class: `badge badge-${key}`,
-          title: key.replace(/-/g, " "),
-          "aria-label": key.replace(/-/g, " ")
-        }
-      );
-    }
-    return /* @__PURE__ */ React.createElement("span", { key: i, class: "badge badge-text" }, t.replace(/-/g, " "));
+    return /* @__PURE__ */ React.createElement(
+      "span",
+      {
+        class: `badge badge-${key}`,
+        title: ICON_KEYS2[key]
+      }
+    );
   }));
 }
 __name(renderPlatform2, "renderPlatform");
 var GameGrid = /* @__PURE__ */ __name(({ allFiles, fileData }) => {
   if (fileData.slug !== "games/index") return null;
-  const games = allFiles.filter((f) => f.slug?.startsWith("games/") && f.slug !== "games/index").filter((f) => normalizeStatus2(f.frontmatter?.status) !== null).sort((a, b) => {
+  const games = allFiles.filter((f) => f.slug?.startsWith("games/") && f.slug !== "games/index").sort((a, b) => {
     const da = Date.parse(String(a.frontmatter?.last_played ?? ""));
     const db = Date.parse(String(b.frontmatter?.last_played ?? ""));
     const va = Number.isNaN(da) ? -Infinity : da;
@@ -13258,11 +13229,57 @@ var GameGrid = /* @__PURE__ */ __name(({ allFiles, fileData }) => {
   return /* @__PURE__ */ React.createElement("div", { class: "game-grid" }, games.map((g) => {
     const fm = g.frontmatter ?? {};
     const rating = Number(fm.rating) || 0;
-    const status = normalizeStatus2(fm.status);
-    return /* @__PURE__ */ React.createElement("a", { class: "game-card", href: resolveRelative(fileData.slug, g.slug) }, /* @__PURE__ */ React.createElement("div", { class: "game-cover" }, /* @__PURE__ */ React.createElement("img", { src: String(fm.cover ?? ""), alt: String(fm.title ?? ""), loading: "lazy" }), status && /* @__PURE__ */ React.createElement("span", { class: `status-badge ${status.cls}` }, status.label), rating > 0 && /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating))), /* @__PURE__ */ React.createElement("div", { class: "game-card-body" }, /* @__PURE__ */ React.createElement("h3", null, String(fm.title ?? "")), renderPlatform2(fm.platform)));
+    return /* @__PURE__ */ React.createElement("a", { class: "game-card", href: resolveRelative(fileData.slug, g.slug) }, /* @__PURE__ */ React.createElement("div", { class: "game-cover" }, /* @__PURE__ */ React.createElement("img", { src: String(fm.cover ?? ""), alt: String(fm.title ?? ""), loading: "lazy" }), /* @__PURE__ */ React.createElement("span", { class: `game-status ${STATUS_CLASS2[fm.status]}` }, fm.status), rating > 0 && /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating))), /* @__PURE__ */ React.createElement("div", { class: "game-card-body" }, /* @__PURE__ */ React.createElement("h3", null, String(fm.title ?? "")), renderPlatform2(fm.platform)));
   }));
 }, "GameGrid");
 var GameGrid_default = /* @__PURE__ */ __name((() => GameGrid), "default");
+
+// quartz/components/GameRecent.tsx
+var ICON_KEYS3 = {
+  "fullpc": "\u041F\u041A + \u043C\u043E\u043D\u0438\u0442\u043E\u0440",
+  "pc": "\u041F\u041A",
+  "kb": "\u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
+  "mouse": "\u043C\u044B\u0448\u044C",
+  "controller": "\u043A\u043E\u043D\u0442\u0440\u043E\u043B\u043B\u0435\u0440",
+  "switch": "Nintendo Switch",
+  "pad": "\u043A\u043E\u043D\u0441\u043E\u043B\u044C",
+  "twitch": "\u043D\u0430 \u0441\u0442\u0440\u0438\u043C\u0435",
+  "tv": "\u0442\u0435\u043B\u0435\u0432\u0438\u0437\u043E\u0440",
+  "co-op": "\u043A\u043E\u043E\u043F\u0435\u0440\u0430\u0442\u0438\u0432"
+};
+function renderPlatform3(raw) {
+  if (!raw) return null;
+  const tokens = Array.isArray(raw) ? raw.map(String) : String(raw).trim().split(/\s+/);
+  if (tokens.length === 0) return null;
+  return /* @__PURE__ */ React.createElement("div", { class: "game-platform" }, tokens.map((t) => {
+    const key = t.toLowerCase();
+    return /* @__PURE__ */ React.createElement(
+      "span",
+      {
+        class: `badge badge-${key}`,
+        title: ICON_KEYS3[key]
+      }
+    );
+  }));
+}
+__name(renderPlatform3, "renderPlatform");
+var GameRecent = /* @__PURE__ */ __name(({ allFiles, fileData }) => {
+  if (fileData.slug !== "index") return null;
+  const games = allFiles.filter((f) => f.slug?.startsWith("games/") && f.slug !== "games/index").sort((a, b) => {
+    const da = Date.parse(String(a.frontmatter?.last_played ?? ""));
+    const db = Date.parse(String(b.frontmatter?.last_played ?? ""));
+    const va = Number.isNaN(da) ? -Infinity : da;
+    const vb = Number.isNaN(db) ? -Infinity : db;
+    return vb - va;
+  }).slice(0, 10);
+  if (games.length === 0) return null;
+  return /* @__PURE__ */ React.createElement("div", { class: "game-recent" }, /* @__PURE__ */ React.createElement("h2", null, "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435 \u0438\u0433\u0440\u044B"), /* @__PURE__ */ React.createElement("div", { class: "game-recent-track" }, games.map((g) => {
+    const fm = g.frontmatter ?? {};
+    const rating = fm.rating;
+    return /* @__PURE__ */ React.createElement("a", { class: "game-card", href: resolveRelative(fileData.slug, g.slug) }, /* @__PURE__ */ React.createElement("div", { class: "game-cover" }, /* @__PURE__ */ React.createElement("img", { src: String(fm.cover ?? ""), alt: String(fm.title ?? ""), loading: "lazy" }), rating > 0 && /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating))), /* @__PURE__ */ React.createElement("div", { class: "game-card-body" }, /* @__PURE__ */ React.createElement("h3", null, String(fm.title ?? "")), renderPlatform3(fm.platform)));
+  })));
+}, "GameRecent");
+var GameRecent_default = /* @__PURE__ */ __name((() => GameRecent), "default");
 
 // quartz/components/Spacer.tsx
 function Spacer({ displayClass }) {
@@ -13830,6 +13847,7 @@ var sharedPageComponents = {
     links: {
       twitch: "https://www.twitch.tv/mrlionalex",
       telegram: "https://t.me/MrLionAlex",
+      boosty: "https://boosty.to/mrlionalex",
       github: "https://github.com/starscreator"
     }
   })
@@ -13864,6 +13882,12 @@ var defaultContentPageLayout = {
     Graph_default(),
     DesktopOnly_default(TableOfContents_default()),
     Backlinks_default()
+  ],
+  afterBody: [
+    ConditionalRender_default({
+      component: GameRecent_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "index", "condition")
+    })
   ]
 };
 var defaultListPageLayout = {
@@ -14912,13 +14936,22 @@ var config = {
           textHighlight: "#fff23688"
         },
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#8fbcbb",
+          // light: "#161618",
+          // lightgray: "#393639",
+          // gray: "#646464",
+          // darkgray: "#d4d4d4",
+          // dark: "#ebebec",
+          // secondary: "#7b97aa",
+          // tertiary: "#8fbcbb",
+          // highlight: "rgba(143, 159, 169, 0.15)",
+          // textHighlight: "#b3aa0288",
+          light: "#2E3440",
+          lightgray: "#4C566A",
+          gray: "#D8DEE9",
+          darkgray: "#E5E9F0",
+          dark: "#ECEFF4",
+          secondary: "#81A1C1",
+          tertiary: "#88C0D0",
           highlight: "rgba(143, 159, 169, 0.15)",
           textHighlight: "#b3aa0288"
         }

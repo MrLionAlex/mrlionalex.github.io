@@ -5,40 +5,26 @@ import {
 } from "./types"
 import { resolveRelative } from "../util/path"
 
-const ICON_KEYS = new Set([
-  "fullpc",
-  "pc",
-  "kb",
-  "mouse",
-  "controller",
-  "switch",
-  "pad",
-  "twitch",
-  "tv"
-])
-
-// Поддерживаем и русские, и английские названия статусов
-const STATUS_LABEL: Record<string, string> = {
-  "пройдено": "Пройдено",
-  "играю": "Играю",
-  "брошено": "Брошено",
+const ICON_KEYS: Record<string, string> = {
+  "fullpc": "ПК + монитор",
+  "pc": "ПК",
+  "kb": "клавиатура",
+  "mouse": "мышь",
+  "controller": "контроллер",
+  "switch": "Nintendo Switch",
+  "pad": "консоль",
+  "twitch": "на стриме",
+  "tv": "телевизор",
+  "co-op": "кооператив",
 }
 
 // Цветовые классы для бейджа
 const STATUS_CLASS: Record<string, string> = {
-  "пройдено": "status-completed",
-  "играю": "status-playing",
-  "брошено": "status-dropped",
+  "Пройдено": "game-status-completed",
+  "Играю": "game-status-playing",
+  "Брошено": "game-status-dropped",
 }
 
-function normalizeStatus(raw: unknown): { label: string; cls: string } | null {
-  if (typeof raw !== "string") return null
-    const key = raw.toLowerCase().trim()
-    const label = STATUS_LABEL[key]
-    const cls = STATUS_CLASS[key]
-    if (!label || !cls) return null
-      return { label, cls }
-}
 
 function renderPlatform(raw: unknown) {
   if (!raw) return null
@@ -46,25 +32,15 @@ function renderPlatform(raw: unknown) {
     ? raw.map(String)
     : String(raw).trim().split(/\s+/)
     if (tokens.length === 0) return null
-
       return (
         <div class="game-platform">
-        {tokens.map((t, i) => {
+        {tokens.map(t => {
           const key = t.toLowerCase()
-          if (ICON_KEYS.has(key)) {
-            return (
-              <span
-              key={i}
-              class={`badge badge-${key}`}
-              title={key.replace(/-/g, " ")}
-              aria-label={key.replace(/-/g, " ")}
-              />
-            )
-          }
           return (
-            <span key={i} class="badge badge-text">
-            {t.replace(/-/g, " ")}
-            </span>
+            <span
+            class={`badge badge-${key}`}
+            title={ICON_KEYS[key]}
+            />
           )
         })}
         </div>
@@ -76,7 +52,6 @@ const GameGrid: QuartzComponent = ({ allFiles, fileData }: QuartzComponentProps)
 
     const games = allFiles
     .filter(f => f.slug?.startsWith("games/") && f.slug !== "games/index")
-    .filter(f => normalizeStatus(f.frontmatter?.status) !== null)
     .sort((a, b) => {
       const da = Date.parse(String(a.frontmatter?.last_played ?? ""))
       const db = Date.parse(String(b.frontmatter?.last_played ?? ""))
@@ -92,15 +67,12 @@ const GameGrid: QuartzComponent = ({ allFiles, fileData }: QuartzComponentProps)
         {games.map(g => {
           const fm = g.frontmatter ?? {}
           const rating = Number(fm.rating) || 0
-          const status = normalizeStatus(fm.status)
 
           return (
             <a class="game-card" href={resolveRelative(fileData.slug!, g.slug!)}>
               <div class="game-cover">
                 <img src={String(fm.cover ?? "")} alt={String(fm.title ?? "")} loading="lazy" />
-                {status && (
-                  <span class={`status-badge ${status.cls}`}>{status.label}</span>
-                )}
+                {<span class={`game-status ${STATUS_CLASS[fm.status]}`}>{fm.status}</span>}
                 {rating > 0 && (
                   <span class="rating">{"★".repeat(rating)}</span>
                 )}
