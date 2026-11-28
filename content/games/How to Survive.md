@@ -31,6 +31,7 @@ platform:
   - fullpc
   - kb
   - mouse
+  - co-op
 cover: /static/games/covers/250400.jpg
 ---
 ## Описание

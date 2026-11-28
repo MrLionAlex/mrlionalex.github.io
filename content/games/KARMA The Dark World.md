@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:35
+---
+created: 2026-05-18 13:35
 updated:
 type: Game
-draft: true
+draft: false
 title: "KARMA: The Dark World"
 aliases:
 category:
@@ -11,27 +11,23 @@ playtime: 11
 last_played: 2026-05-18
 positive: 2615
 negative: 220
-release_date: 27 мар. 2025 г.
-genre: Adventure, Indie, RPG
+release_date: 2025-03-27
+genre: Adventure, Indie
 tags:
   - walking_simulator
   - psychological_horror
-  - first-person
   - horror
   - atmospheric
   - sci-fi
-  - singleplayer
-  - adventure
   - philosophical
-  - dystopian
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1376200.jpg
 ---
 ## Описание
 Karma: The Dark World — это кинематографичный психологический триллер от первого лица, разворачивающийся в антиутопическом мире, где правит вездесущая корпорация «Левиафан». Время — 1984 год. Место — Восточная Германия. И всё не то, чем кажется.
-
-## Отзыв
-
-## Ссылки

@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-11-15 23:33
 updated:
 type: Game
@@ -30,6 +30,7 @@ platform:
   - tv
   - pc
   - controller
+  - co-op
 cover: /static/games/covers/1313140.jpg
 ---
 ## Описание

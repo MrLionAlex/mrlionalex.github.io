@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 23:37
+created: 2026-10-10 23:37
 updated:
 type: Game
-draft: true
+draft: false
 title: "Clive Barker's Hellraiser: Revival"
 aliases:
 category:
@@ -13,11 +13,18 @@ positive: 0
 negative: 0
 release_date: 2026-10-08
 genre:
+  - Action
+  - Adventure
 tags:
-status:
-rating: 7
+  - blood
+  - gore
+  - survival_horror
+  - dark
+  - atmospheric
+status: Пройдено
+rating: 6
 platform:
-  - pc
+  - fullpc
   - kb
   - mouse
   - twitch
@@ -25,6 +32,3 @@ cover: /static/games/covers/1551980.jpg
 ---
 ## Описание
 Откройте для себя очередную главу легендарной хоррор-саги в совершенно новом формате. Clive Barker’s Hellraiser: Revival выводит хоррор-выживание от первого лица на новый уровень.
-
-## Отзыв
-

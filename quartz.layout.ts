@@ -10,6 +10,7 @@ export const sharedPageComponents: SharedLayout = {
     links: {
       twitch:    "https://www.twitch.tv/mrlionalex",
       telegram:  "https://t.me/MrLionAlex",
+      boosty:    "https://boosty.to/mrlionalex",
       github:    "https://github.com/starscreator",
     },
   }),
@@ -47,6 +48,12 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
+  ],
+  afterBody: [
+    Component.ConditionalRender({
+      component: Component.GameRecent(),
+      condition: (page) => page.fileData.slug === "index",
+    }),
   ],
 }
 

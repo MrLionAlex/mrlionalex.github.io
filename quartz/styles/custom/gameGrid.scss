@@ -1,0 +1,97 @@
+/* ---------- Витрина ---------- */
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--lightgray);
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+//    color: inherit;
+    transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+    line-height: 0;
+    padding: 0;
+    height: 100%;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.35);
+    background-color: var(--polar-night-2);
+}
+
+.game-card:hover {
+    transform: scale(1.02);
+    box-shadow: 6px 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.game-cover {
+    position: relative;
+    line-height: 0;
+}
+
+.game-cover img {
+    width: 100%;
+    // aspect-ratio: 3/4;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    padding: 0;
+    background: var(--lightgray);
+}
+
+/* Звёзды на обложке — правый верхний угол */
+.game-cover .rating {
+    position: absolute;
+    top: .35rem;
+    right: .35rem;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    padding: .1em .4em;
+    border-radius: 4px;
+    font-size: .8rem;
+    line-height: 1.3;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Бейдж статуса на обложке — левый верхний угол */
+.game-status {
+    position: absolute;
+    top: .35rem;
+    left: .35rem;
+    padding: .1em .45em;
+    border-radius: 4px;
+    font-size: .7rem;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: .02em;
+    white-space: nowrap;
+    pointer-events: none;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* Нижняя часть карточки */
+.game-card-body {
+    padding: .5rem .7rem .6rem;
+    line-height: 1.4;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    flex: 1;
+}
+
+.game-card-body h3 {
+    margin: 0;
+    font-size: .95rem;
+    line-height: 1.2;
+    min-height: 2.5em;         /* резерв под 2 строки */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;     /* длинные названия обрезаем до 2 строк */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

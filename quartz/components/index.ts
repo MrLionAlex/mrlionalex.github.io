@@ -10,6 +10,7 @@ import PageTitle from "./PageTitle"
 import ContentMeta from "./ContentMeta"
 import GameHeader from "./GameHeader"
 import GameGrid from "./GameGrid"
+import GameRecent from "./GameRecent"
 import Spacer from "./Spacer"
 import TableOfContents from "./TableOfContents"
 import Explorer from "./Explorer"
@@ -38,6 +39,7 @@ export {
   ContentMeta,
   GameHeader,
   GameGrid,
+  GameRecent,
   Spacer,
   TableOfContents,
   Explorer,
