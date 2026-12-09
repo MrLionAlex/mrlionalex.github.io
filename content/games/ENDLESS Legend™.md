@@ -11,7 +11,7 @@ playtime: 138.8
 last_played: 2024-12-24
 positive: 12101
 negative: 2335
-release_date: 18 сен. 2014 г.
+release_date: 2014-09-18
 genre: RPG, Strategy
 tags:
   - strategy

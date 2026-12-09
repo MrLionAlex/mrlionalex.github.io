@@ -11,7 +11,7 @@ playtime: 13
 last_played: 2026-09-25
 positive: 166348
 negative: 9522
-release_date: 22 июл. 2016 г.
+release_date: 2016-07-22
 genre: Adventure, Casual, Indie, Simulation
 tags:
   - co-op

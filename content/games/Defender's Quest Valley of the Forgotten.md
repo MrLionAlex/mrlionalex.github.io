@@ -11,7 +11,7 @@ playtime: 20
 last_played: 2025-04-25
 positive: 2583
 negative: 144
-release_date: 30 окт. 2012 г.
+release_date: 2012-10-30
 genre: Indie, RPG, Strategy
 tags:
   - tower_defense

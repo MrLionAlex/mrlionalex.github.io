@@ -11,7 +11,7 @@ playtime: 40.4
 last_played: 2025-07-14
 positive: 175276
 negative: 9199
-release_date: 24 апр. 2025 г.
+release_date: 2025-04-24
 genre: Action, RPG
 tags:
   - fantasy

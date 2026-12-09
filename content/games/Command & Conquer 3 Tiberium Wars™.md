@@ -11,7 +11,7 @@ playtime: 0.7
 last_played: 2014-03-23
 positive: 0
 negative: 0
-release_date: 28 мар. 2007 г.
+release_date: 2007-03-28
 genre: 
 tags:
 status:

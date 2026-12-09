@@ -11,7 +11,7 @@ playtime: 10.6
 last_played: 2020-02-22
 positive: 59835
 negative: 3274
-release_date: 14 сен. 2012 г.
+release_date: 2012-09-14
 genre: Indie, Simulation, Strategy
 tags:
   - rogue-like

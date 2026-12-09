@@ -11,7 +11,7 @@ playtime: 6.2
 last_played: 2020-08-21
 positive: 33819
 negative: 4840
-release_date: 10 окт. 2014 г.
+release_date: 2014-10-10
 genre: Action
 tags:
   - hack_and_slash

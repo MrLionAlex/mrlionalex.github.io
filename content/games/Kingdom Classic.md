@@ -11,7 +11,7 @@ playtime: 10.1
 last_played: 2015-11-08
 positive: 20682
 negative: 2140
-release_date: 21 окт. 2015 г.
+release_date: 2015-10-21
 genre: Indie, Simulation, Strategy
 tags:
   - free_to_play

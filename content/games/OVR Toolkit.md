@@ -11,7 +11,7 @@ playtime: 2.4
 last_played: 2026-07-03
 positive: 2722
 negative: 372
-release_date: 28 июн. 2019 г.
+release_date: 2019-06-28
 genre: Utilities
 tags:
   - utilities

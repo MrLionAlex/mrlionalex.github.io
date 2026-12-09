@@ -11,7 +11,7 @@ playtime: 15.8
 last_played: 2020-12-28
 positive: 11572
 negative: 411
-release_date: 16 июн. 2020 г.
+release_date: 2020-06-16
 genre: Strategy
 tags:
   - real_time_tactics

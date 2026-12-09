@@ -11,7 +11,7 @@ playtime: 19.8
 last_played: 2023-06-07
 positive: 352594
 negative: 21573
-release_date: 8 ноя. 2013 г.
+release_date: 2013-11-08
 genre: Indie, RPG, Simulation, Early Access
 tags:
   - survival

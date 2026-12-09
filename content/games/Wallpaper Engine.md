@@ -11,7 +11,7 @@ playtime: 40.2
 last_played: 2026-09-14
 positive: 932618
 negative: 23471
-release_date: 16 ноя. 2018 г.
+release_date: 2018-11-16
 genre: Casual, Indie, Animation & Modeling, Design & Illustration, Photo Editing, Utilities
 tags:
   - utilities

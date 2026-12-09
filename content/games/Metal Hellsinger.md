@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2024-05-18
 positive: 13508
 negative: 536
-release_date: 15 сен. 2022 г.
+release_date: 2022-09-15
 genre: Action, Adventure
 tags:
   - rhythm

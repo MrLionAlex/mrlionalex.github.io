@@ -11,7 +11,7 @@ playtime: 13.2
 last_played: 2026-04-26
 positive: 41051
 negative: 1162
-release_date: 8 ноя. 2023 г.
+release_date: 2023-11-08
 genre: Action, Adventure, Indie
 tags:
   - pixel_graphics

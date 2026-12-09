@@ -11,7 +11,7 @@ playtime: 0.8
 last_played: 2014-08-21
 positive: 7560
 negative: 675
-release_date: 1 сен. 2011 г.
+release_date: 2011-09-01
 genre: Simulation, Strategy
 tags:
   - city_builder

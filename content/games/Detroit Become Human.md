@@ -11,7 +11,7 @@ playtime: 3
 last_played: 2024-05-24
 positive: 224446
 negative: 8355
-release_date: 18 июн. 2020 г.
+release_date: 2020-06-18
 genre: Action, Adventure
 tags:
   - choices_matter

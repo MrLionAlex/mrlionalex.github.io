@@ -11,7 +11,7 @@ playtime: 26
 last_played: 2023-06-24
 positive: 4856
 negative: 1311
-release_date: 29 апр. 2021 г.
+release_date: 2021-04-29
 genre: Action, Adventure, Indie, Massively Multiplayer, RPG, Simulation, Strategy
 tags:
   - colony_sim

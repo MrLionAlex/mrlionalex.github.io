@@ -11,7 +11,7 @@ playtime: 11.8
 last_played: 2023-11-22
 positive: 5848
 negative: 153
-release_date: 7 дек. 2017 г.
+release_date: 2017-12-07
 genre: Indie, Simulation
 tags:
   - puzzle

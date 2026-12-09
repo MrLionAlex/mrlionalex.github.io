@@ -11,7 +11,7 @@ playtime: 3.4
 last_played: 2020-01-04
 positive: 3472
 negative: 810
-release_date: 13 авг. 2018 г.
+release_date: 2018-08-13
 genre: Action, Adventure, Indie, RPG
 tags:
   - souls-like

@@ -11,7 +11,7 @@ playtime: 9.5
 last_played: 2026-03-03
 positive: 12962
 negative: 898
-release_date: 23 сен. 2020 г.
+release_date: 2020-09-23
 genre: Action, Casual, Indie
 tags:
   - multiplayer

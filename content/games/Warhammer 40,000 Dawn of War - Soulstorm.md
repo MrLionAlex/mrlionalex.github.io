@@ -11,7 +11,7 @@ playtime: 3.1
 last_played: 2024-08-08
 positive: 16764
 negative: 847
-release_date: 5 мар. 2008 г.
+release_date: 2008-03-05
 genre: Strategy
 tags:
   - warhammer_40k

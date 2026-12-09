@@ -11,7 +11,7 @@ playtime: 4
 last_played: 2025-04-15
 positive: 1018
 negative: 50
-release_date: 12 ноя. 2024 г.
+release_date: 2024-11-12
 genre: Action, Adventure, Indie
 tags:
   - adventure

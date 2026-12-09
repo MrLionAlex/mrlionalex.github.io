@@ -11,7 +11,7 @@ playtime: 14.8
 last_played: 2025-01-08
 positive: 16488
 negative: 2102
-release_date: 3 сен. 2019 г.
+release_date: 2019-09-03
 genre: Action, Adventure, Indie, RPG
 tags:
   - multiplayer

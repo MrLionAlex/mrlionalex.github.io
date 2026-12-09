@@ -11,7 +11,7 @@ playtime: 9.4
 last_played: 2024-10-07
 positive: 95807
 negative: 5766
-release_date: 9 авг. 2024 г.
+release_date: 2024-08-09
 genre: Casual, Indie, Simulation, Free To Play
 tags:
   - simulation

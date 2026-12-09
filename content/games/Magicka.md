@@ -11,7 +11,7 @@ playtime: 37.1
 last_played: 2023-06-01
 positive: 16260
 negative: 2956
-release_date: 25 янв. 2011 г.
+release_date: 2011-01-25
 genre: Action, RPG
 tags:
   - comedy

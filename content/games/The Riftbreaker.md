@@ -11,7 +11,7 @@ playtime: 6.9
 last_played: 2025-07-02
 positive: 20277
 negative: 2086
-release_date: 14 окт. 2021 г.
+release_date: 2021-10-14
 genre: Action, Adventure, Indie, RPG, Simulation, Strategy
 tags:
   - base-building

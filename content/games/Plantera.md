@@ -11,7 +11,7 @@ playtime: 1
 last_played: 2018-12-01
 positive: 5131
 negative: 654
-release_date: 28 янв. 2016 г.
+release_date: 2016-01-28
 genre: Casual, Indie, Simulation
 tags:
   - clicker

@@ -11,7 +11,7 @@ playtime: 68
 last_played: 2026-02-21
 positive: 296327
 negative: 8240
-release_date: 13 мая. 2020 г.
+release_date: 2020-05-13
 genre: Action
 tags:
   - dwarves

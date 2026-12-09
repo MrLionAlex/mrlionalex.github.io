@@ -11,7 +11,7 @@ playtime: 2.4
 last_played: 2023-01-07
 positive: 45897
 negative: 2324
-release_date: 18 фев. 2020 г.
+release_date: 2020-02-18
 genre: Indie, Simulation
 tags:
   - simulation

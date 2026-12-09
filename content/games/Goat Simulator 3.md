@@ -11,7 +11,7 @@ playtime: 2.1
 last_played: 2024-04-11
 positive: 13792
 negative: 293
-release_date: 15 фев. 2024 г.
+release_date: 2024-02-15
 genre: Adventure, Casual, Simulation
 tags:
   - physics

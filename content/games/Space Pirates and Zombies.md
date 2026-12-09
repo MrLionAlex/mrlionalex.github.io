@@ -11,7 +11,7 @@ playtime: 1.5
 last_played: 2012-11-01
 positive: 2051
 negative: 188
-release_date: 15 авг. 2011 г.
+release_date: 2011-08-15
 genre: Action, Indie, RPG, Strategy
 tags:
   - space

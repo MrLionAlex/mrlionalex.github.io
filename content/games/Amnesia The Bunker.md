@@ -11,7 +11,7 @@ playtime: 0.7
 last_played: 2026-03-24
 positive: 8501
 negative: 593
-release_date: 6 июн. 2023 г.
+release_date: 2023-06-06
 genre: Action, Adventure, Indie
 tags:
   - horror

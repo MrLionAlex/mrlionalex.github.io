@@ -11,7 +11,7 @@ playtime: 32.1
 last_played: 2023-12-22
 positive: 29704
 negative: 1233
-release_date: 6 дек. 2016 г.
+release_date: 2016-12-06
 genre: Indie, Strategy
 tags:
   - stealth

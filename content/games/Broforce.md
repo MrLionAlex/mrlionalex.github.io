@@ -11,7 +11,7 @@ playtime: 2.8
 last_played: 2024-01-01
 positive: 48146
 negative: 1496
-release_date: 15 окт. 2015 г.
+release_date: 2015-10-15
 genre: Action, Adventure, Casual, Indie
 tags:
   - action

@@ -11,7 +11,7 @@ playtime: 3.6
 last_played: 2023-01-04
 positive: 21548
 negative: 653
-release_date: 10 дек. 2018 г.
+release_date: 2018-12-10
 genre: Action, Indie
 tags:
   - boomer_shooter

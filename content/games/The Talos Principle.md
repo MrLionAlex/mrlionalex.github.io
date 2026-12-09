@@ -11,7 +11,7 @@ playtime: 2.3
 last_played: 2023-05-18
 positive: 27973
 negative: 1430
-release_date: 11 дек. 2014 г.
+release_date: 2014-12-11
 genre: Action, Adventure, Indie
 tags:
   - puzzle

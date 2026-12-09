@@ -11,7 +11,7 @@ playtime: 4.2
 last_played: 2019-03-10
 positive: 7854
 negative: 1258
-release_date: 16 окт. 2017 г.
+release_date: 2017-10-16
 genre: Action, Free To Play, RPG
 tags:
   - free_to_play

@@ -11,7 +11,7 @@ playtime: 2.8
 last_played: 2024-12-29
 positive: 37736
 negative: 1570
-release_date: 12 мар. 2026 г.
+release_date: 2026-03-12
 genre: Indie, Simulation, Strategy
 tags:
   - city_builder

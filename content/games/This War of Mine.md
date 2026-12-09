@@ -11,7 +11,7 @@ playtime: 34.8
 last_played: 2019-12-25
 positive: 77077
 negative: 5099
-release_date: 14 ноя. 2014 г.
+release_date: 2014-11-14
 genre: Adventure, Indie, Simulation
 tags:
   - survival

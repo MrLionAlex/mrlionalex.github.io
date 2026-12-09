@@ -11,7 +11,7 @@ playtime: 33
 last_played: 2025-01-27
 positive: 118511
 negative: 50510
-release_date: 6 дек. 2024 г.
+release_date: 2024-12-06
 genre: Action, Adventure, Massively Multiplayer, RPG, Early Access
 tags:
   - action_rpg

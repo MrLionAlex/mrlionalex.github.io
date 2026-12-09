@@ -11,7 +11,7 @@ playtime: 1.5
 last_played: 2025-07-15
 positive: 358
 negative: 12
-release_date: 30 авг. 2024 г.
+release_date: 2024-08-30
 genre: Action, Adventure, Indie, Simulation
 tags:
   - walking_simulator

@@ -11,7 +11,7 @@ playtime: 2.1
 last_played: 2026-03-19
 positive: 6867
 negative: 579
-release_date: 2 авг. 2022 г.
+release_date: 2022-08-02
 genre: Adventure, Indie, Simulation
 tags:
   - horror

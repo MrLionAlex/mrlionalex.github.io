@@ -11,7 +11,7 @@ playtime: 93.6
 last_played: 2025-09-21
 positive: 99357
 negative: 11846
-release_date: 8 мая. 2024 г.
+release_date: 2024-05-08
 genre: Action, Adventure, Massively Multiplayer
 tags:
   - survival

@@ -11,7 +11,7 @@ playtime: 24.5
 last_played: 2025-12-02
 positive: 93740
 negative: 3858
-release_date: 30 сен. 2017 г.
+release_date: 2017-09-30
 genre: Audio Production, Utilities
 tags:
   - utilities

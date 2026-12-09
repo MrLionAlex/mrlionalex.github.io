@@ -11,7 +11,7 @@ playtime: 1.2
 last_played: 2019-12-24
 positive: 544
 negative: 75
-release_date: 1 окт. 2015 г.
+release_date: 2015-10-01
 genre: Action, Indie
 tags:
   - shoot_'em_up

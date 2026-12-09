@@ -11,7 +11,7 @@ playtime: 26.7
 last_played: 2025-05-19
 positive: 132134
 negative: 4351
-release_date: 19 окт. 2021 г.
+release_date: 2021-10-19
 genre: Adventure, Indie, Strategy
 tags:
   - card_game

@@ -11,7 +11,7 @@ playtime: 2.8
 last_played: 2025-03-23
 positive: 14023
 negative: 382
-release_date: 8 окт. 2015 г.
+release_date: 2015-10-08
 genre: Indie
 tags:
   - co-op

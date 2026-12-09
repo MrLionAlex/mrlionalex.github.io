@@ -11,7 +11,7 @@ playtime: 1.6
 last_played: 2025-02-04
 positive: 13316
 negative: 1483
-release_date: 18 ноя. 2021 г.
+release_date: 2021-11-18
 genre: Adventure, Casual, Indie, RPG
 tags:
   - idler

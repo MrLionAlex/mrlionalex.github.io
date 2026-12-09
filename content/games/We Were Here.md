@@ -11,7 +11,7 @@ playtime: 1.9
 last_played: 2023-05-08
 positive: 29995
 negative: 3662
-release_date: 3 фев. 2017 г.
+release_date: 2017-02-03
 genre: Action, Adventure, Indie, Free To Play
 tags:
   - free_to_play

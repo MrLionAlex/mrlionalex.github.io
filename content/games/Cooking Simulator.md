@@ -11,7 +11,7 @@ playtime: 1.8
 last_played: 2024-11-15
 positive: 15182
 negative: 2713
-release_date: 6 июн. 2019 г.
+release_date: 2019-06-06
 genre: Casual, Simulation
 tags:
   - simulation

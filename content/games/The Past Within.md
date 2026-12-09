@@ -11,7 +11,7 @@ playtime: 4.6
 last_played: 2023-05-02
 positive: 13996
 negative: 804
-release_date: 2 ноя. 2022 г.
+release_date: 2022-11-02
 genre: Adventure, Indie
 tags:
   - co-op

@@ -11,7 +11,7 @@ playtime: 11.9
 last_played: 2021-04-10
 positive: 55732
 negative: 6483
-release_date: 13 мая. 2015 г.
+release_date: 2015-05-13
 genre: Adventure, Casual, Indie, RPG, Simulation, Strategy, Free To Play
 tags:
   - incremental

@@ -11,7 +11,7 @@ playtime: 7.6
 last_played: 2023-12-14
 positive: 11975
 negative: 2630
-release_date: 10 окт. 2019 г.
+release_date: 2019-10-10
 genre: Adventure, Casual, Indie
 tags:
   - puzzle

@@ -11,7 +11,7 @@ playtime: 14.8
 last_played: 2024-10-23
 positive: 78090
 negative: 3982
-release_date: 15 окт. 2020 г.
+release_date: 2020-10-15
 genre: Action, Adventure, Indie, RPG, Simulation
 tags:
   - physics

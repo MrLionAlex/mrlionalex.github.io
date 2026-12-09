@@ -11,7 +11,7 @@ playtime: 1.2
 last_played: 2019-12-22
 positive: 1551
 negative: 217
-release_date: 11 июл. 2019 г.
+release_date: 2019-07-11
 genre: Action, Indie
 tags:
   - action

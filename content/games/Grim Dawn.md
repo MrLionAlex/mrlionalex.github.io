@@ -11,7 +11,7 @@ playtime: 46.1
 last_played: 2020-08-05
 positive: 87504
 negative: 6274
-release_date: 25 фев. 2016 г.
+release_date: 2016-02-25
 genre: Action, Adventure, Indie, RPG
 tags:
   - action_rpg

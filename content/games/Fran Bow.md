@@ -11,7 +11,7 @@ playtime: 6
 last_played: 2017-06-26
 positive: 20452
 negative: 532
-release_date: 27 авг. 2015 г.
+release_date: 2015-08-27
 genre: Adventure, Indie
 tags:
   - point_and_click

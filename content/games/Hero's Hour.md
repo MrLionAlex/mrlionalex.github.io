@@ -11,7 +11,7 @@ playtime: 2
 last_played: 2023-07-02
 positive: 4287
 negative: 1082
-release_date: 1 мар. 2022 г.
+release_date: 2022-03-01
 genre: RPG, Strategy
 tags:
   - turn-based

@@ -11,7 +11,7 @@ playtime: 5.8
 last_played: 2025-04-08
 positive: 1990
 negative: 128
-release_date: 11 июн. 2014 г.
+release_date: 2014-06-11
 genre: Action, Indie, RPG
 tags:
   - action

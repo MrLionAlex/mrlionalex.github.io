@@ -11,7 +11,7 @@ playtime: 5.4
 last_played: 2023-09-17
 positive: 14556
 negative: 734
-release_date: 6 июн. 2013 г.
+release_date: 2013-06-06
 genre: Action, Adventure, Casual, Indie, RPG
 tags:
   - puzzle-platformer

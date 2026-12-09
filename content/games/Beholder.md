@@ -11,7 +11,7 @@ playtime: 3.1
 last_played: 2025-02-07
 positive: 21519
 negative: 1904
-release_date: 9 ноя. 2016 г.
+release_date: 2016-11-09
 genre: Adventure, Indie, Strategy
 tags:
   - choices_matter

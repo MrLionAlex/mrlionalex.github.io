@@ -11,7 +11,7 @@ playtime: 2.8
 last_played: 2025-07-10
 positive: 46518
 negative: 8112
-release_date: 7 мар. 2018 г.
+release_date: 2018-03-07
 genre: Adventure, Indie, Simulation, Strategy
 tags:
   - strategy

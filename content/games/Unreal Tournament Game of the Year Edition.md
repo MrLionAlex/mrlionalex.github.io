@@ -11,7 +11,7 @@ playtime: 2.2
 last_played: 2025-11-21
 positive: 4139
 negative: 149
-release_date: 17 мар. 2008 г.
+release_date: 2008-03-17
 genre: Action
 tags:
   - classic

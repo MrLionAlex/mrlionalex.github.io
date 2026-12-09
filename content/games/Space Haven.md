@@ -11,7 +11,7 @@ playtime: 32.8
 last_played: 2025-04-25
 positive: 7778
 negative: 1231
-release_date: 13 мая. 2026 г.
+release_date: 2026-05-13
 genre: Indie, RPG, Simulation, Strategy
 tags:
   - base-building

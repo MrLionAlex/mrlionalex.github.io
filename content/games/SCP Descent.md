@@ -11,7 +11,7 @@ playtime: 2.5
 last_played: 2024-06-12
 positive: 54
 negative: 44
-release_date: 20 мар. 2024 г.
+release_date: 2024-03-20
 genre: Indie
 tags:
   - horror

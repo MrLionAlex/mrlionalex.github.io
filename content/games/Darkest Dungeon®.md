@@ -11,7 +11,7 @@ playtime: 90.7
 last_played: 2026-10-20
 positive: 129938
 negative: 12023
-release_date: 19 янв. 2016 г.
+release_date: 2016-01-19
 genre: Indie, RPG, Strategy
 tags:
   - turn-based_combat

@@ -11,7 +11,7 @@ playtime: 18.9
 last_played: 2023-06-19
 positive: 23022
 negative: 1743
-release_date: 16 окт. 2025 г.
+release_date: 2025-10-16
 genre: Action, Adventure, Indie, RPG
 tags:
   - open_world_survival_craft

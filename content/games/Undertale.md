@@ -11,7 +11,7 @@ playtime: 4
 last_played: 2024-06-20
 positive: 303139
 negative: 10655
-release_date: 15 сен. 2015 г.
+release_date: 2015-09-15
 genre: Indie, RPG
 tags:
   - great_soundtrack

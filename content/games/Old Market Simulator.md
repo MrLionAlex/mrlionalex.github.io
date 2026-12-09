@@ -11,7 +11,7 @@ playtime: 13
 last_played: 2025-08-07
 positive: 3178
 negative: 383
-release_date: 3 окт. 2024 г.
+release_date: 2024-10-03
 genre: Simulation
 tags:
   - simulation

@@ -11,7 +11,7 @@ playtime: 20.2
 last_played: 2026-08-16
 positive: 14724
 negative: 5035
-release_date: 29 июл. 2021 г.
+release_date: 2021-07-29
 genre: Action, Adventure, Indie, RPG
 tags:
   - top-down_shooter

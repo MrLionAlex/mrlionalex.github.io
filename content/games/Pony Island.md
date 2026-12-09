@@ -11,7 +11,7 @@ playtime: 2.8
 last_played: 2017-07-09
 positive: 0
 negative: 0
-release_date: 4 янв. 2016 г.
+release_date: 2016-01-04
 genre: 
 tags:
 status:

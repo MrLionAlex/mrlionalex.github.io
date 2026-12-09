@@ -11,7 +11,7 @@ playtime: 53.5
 last_played: 2022-12-06
 positive: 3311
 negative: 517
-release_date: 16 июн. 2014 г.
+release_date: 2014-06-16
 genre: Indie, Simulation, Strategy
 tags:
   - turn-based_tactics

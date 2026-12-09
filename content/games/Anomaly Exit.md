@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2024-09-21
 positive: 803
 negative: 76
-release_date: 31 мар. 2024 г.
+release_date: 2024-03-31
 genre: Adventure, Casual, Indie
 tags:
   - hidden_object

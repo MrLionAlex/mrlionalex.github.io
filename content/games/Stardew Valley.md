@@ -11,7 +11,7 @@ playtime: 82
 last_played: 2022-11-06
 positive: 891619
 negative: 13322
-release_date: 26 фев. 2016 г.
+release_date: 2016-02-26
 genre: Indie, RPG, Simulation
 tags:
   - farming_sim

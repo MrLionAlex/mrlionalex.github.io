@@ -11,7 +11,7 @@ playtime: 12.8
 last_played: 2023-10-01
 positive: 77725
 negative: 9693
-release_date: 18 ноя. 2016 г.
+release_date: 2016-11-18
 genre: Action
 tags:
   - gore

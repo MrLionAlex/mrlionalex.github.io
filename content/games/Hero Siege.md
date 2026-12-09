@@ -11,7 +11,7 @@ playtime: 5.8
 last_played: 2019-12-29
 positive: 24874
 negative: 12130
-release_date: 29 янв. 2014 г.
+release_date: 2014-01-29
 genre: Action, Adventure, Indie, Massively Multiplayer, RPG
 tags:
   - action_rpg

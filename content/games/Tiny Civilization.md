@@ -11,7 +11,7 @@ playtime: 1.2
 last_played: 2026-08-21
 positive: 1902
 negative: 115
-release_date: 31 дек. 2022 г.
+release_date: 2022-12-31
 genre: Strategy
 tags:
   - strategy

@@ -11,7 +11,7 @@ playtime: 7.1
 last_played: 2018-10-07
 positive: 107627
 negative: 3506
-release_date: 23 окт. 2012 г.
+release_date: 2012-10-23
 genre: Action, Indie
 tags:
   - violent
