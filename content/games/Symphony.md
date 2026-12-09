@@ -11,7 +11,7 @@ playtime: 2.6
 last_played: 2017-06-12
 positive: 721
 negative: 116
-release_date: 6 авг. 2012 г.
+release_date: 2012-08-06
 genre: Action, Casual, Indie
 tags:
   - music

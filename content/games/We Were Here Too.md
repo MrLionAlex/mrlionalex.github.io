@@ -11,7 +11,7 @@ playtime: 5.5
 last_played: 2023-05-02
 positive: 7976
 negative: 1949
-release_date: 2 фев. 2018 г.
+release_date: 2018-02-02
 genre: Adventure, Casual, Indie
 tags:
   - online_co-op

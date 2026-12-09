@@ -11,7 +11,7 @@ playtime: 6.6
 last_played: 2020-09-12
 positive: 212591
 negative: 5548
-release_date: 3 сен. 2020 г.
+release_date: 2020-09-03
 genre: Action, Indie, Early Access
 tags:
   - fast-paced

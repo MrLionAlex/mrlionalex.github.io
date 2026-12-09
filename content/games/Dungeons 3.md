@@ -11,7 +11,7 @@ playtime: 27.7
 last_played: 2024-03-02
 positive: 11891
 negative: 782
-release_date: 13 окт. 2017 г.
+release_date: 2017-10-13
 genre: Simulation, Strategy
 tags:
   - strategy

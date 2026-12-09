@@ -11,7 +11,7 @@ playtime: 6.2
 last_played: 2018-06-29
 positive: 131991
 negative: 4387
-release_date: 30 июл. 2019 г.
+release_date: 2019-07-30
 genre: Indie, Simulation
 tags:
   - colony_sim

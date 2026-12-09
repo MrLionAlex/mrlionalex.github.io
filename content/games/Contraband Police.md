@@ -11,7 +11,7 @@ playtime: 3.3
 last_played: 2023-07-25
 positive: 23977
 negative: 1254
-release_date: 8 мар. 2023 г.
+release_date: 2023-03-08
 genre: Action, Adventure, Simulation
 tags:
   - open_world

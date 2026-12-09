@@ -11,7 +11,7 @@ playtime: 33.5
 last_played: 2020-03-08
 positive: 56519
 negative: 3488
-release_date: 18 фев. 2016 г.
+release_date: 2016-02-18
 genre: Casual, Indie, Simulation, Strategy
 tags:
   - strategy

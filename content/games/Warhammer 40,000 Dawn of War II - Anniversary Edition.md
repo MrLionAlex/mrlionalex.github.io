@@ -11,7 +11,7 @@ playtime: 27.6
 last_played: 2013-01-09
 positive: 7002
 negative: 1171
-release_date: 18 фев. 2009 г.
+release_date: 2009-02-18
 genre: Strategy
 tags:
   - strategy

@@ -11,7 +11,7 @@ playtime: 0.9
 last_played: 2024-06-14
 positive: 1725
 negative: 249
-release_date: 31 мая. 2024 г.
+release_date: 2024-05-31
 genre: Adventure, Indie, Simulation
 tags:
   - psychological_horror

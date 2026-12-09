@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2026-01-20
 positive: 4871
 negative: 381
-release_date: 12 ноя. 2026 г.
+release_date: 2026-11-12
 genre: RPG, Strategy, Early Access
 tags:
   - strategy

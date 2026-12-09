@@ -11,7 +11,7 @@ playtime: 50
 last_played: 2024-12-13
 positive: 35656
 negative: 2734
-release_date: 13 дек. 2022 г.
+release_date: 2022-12-13
 genre: Indie, Simulation
 tags:
   - crafting

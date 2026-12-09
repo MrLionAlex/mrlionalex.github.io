@@ -11,7 +11,7 @@ playtime: 2.2
 last_played: 2024-11-27
 positive: 107220
 negative: 5519
-release_date: 4 апр. 2024 г.
+release_date: 2024-04-04
 genre: Action, Indie, Simulation
 tags:
   - multiplayer

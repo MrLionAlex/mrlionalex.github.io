@@ -11,7 +11,7 @@ playtime: 31.7
 last_played: 2019-05-06
 positive: 359524
 negative: 19269
-release_date: 21 апр. 2016 г.
+release_date: 2016-04-21
 genre: Action, Adventure, Indie, RPG, Simulation, Strategy
 tags:
   - survival

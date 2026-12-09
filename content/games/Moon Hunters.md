@@ -11,7 +11,7 @@ playtime: 0.7
 last_played: 2017-01-02
 positive: 3113
 negative: 812
-release_date: 10 мар. 2016 г.
+release_date: 2016-03-10
 genre: Adventure, Indie, RPG
 tags:
   - relaxing

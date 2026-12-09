@@ -11,7 +11,7 @@ playtime: 80.3
 last_played: 2026-09-26
 positive: 2037143
 negative: 461826
-release_date: 9 июл. 2013 г.
+release_date: 2013-07-09
 genre: Action, Strategy, Free To Play
 tags:
   - free_to_play

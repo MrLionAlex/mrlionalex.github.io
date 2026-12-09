@@ -11,7 +11,7 @@ playtime: 5.7
 last_played: 2025-03-02
 positive: 22132
 negative: 935
-release_date: 23 сен. 2020 г.
+release_date: 2020-09-23
 genre: Action, Indie
 tags:
   - funny

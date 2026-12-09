@@ -11,7 +11,7 @@ playtime: 1.6
 last_played: 2016-10-02
 positive: 14639
 negative: 1039
-release_date: 31 мар. 2016 г.
+release_date: 2016-03-31
 genre: Action, Adventure, Indie, RPG
 tags:
   - pixel_graphics

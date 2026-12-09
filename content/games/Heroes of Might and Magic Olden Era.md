@@ -11,7 +11,7 @@ playtime: 16.8
 last_played: 2026-08-30
 positive: 0
 negative: 0
-release_date: 30 апр. 2026 г.
+release_date: 2026-04-30
 genre: 
 tags:
 status:

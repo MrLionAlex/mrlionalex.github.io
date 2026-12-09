@@ -11,7 +11,7 @@ playtime: 19.6
 last_played: 2024-08-04
 positive: 1132
 negative: 373
-release_date: 3 ноя. 2020 г.
+release_date: 2020-11-03
 genre: RPG, Strategy, Free To Play
 tags:
   - strategy

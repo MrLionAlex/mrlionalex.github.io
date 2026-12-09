@@ -11,7 +11,7 @@ playtime: 28.3
 last_played: 2025-10-22
 positive: 7021
 negative: 535
-release_date: 23 сен. 2022 г.
+release_date: 2022-09-23
 genre: Action, Adventure, Casual, Indie
 tags:
   - boomer_shooter

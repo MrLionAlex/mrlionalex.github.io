@@ -11,7 +11,7 @@ playtime: 3.3
 last_played: 2012-12-01
 positive: 46644
 negative: 2737
-release_date: 28 сен. 2011 г.
+release_date: 2011-09-28
 genre: Action, Adventure, Indie, RPG
 tags:
   - action_roguelike

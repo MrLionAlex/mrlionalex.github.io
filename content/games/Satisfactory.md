@@ -11,7 +11,7 @@ playtime: 1.6
 last_played: 2023-07-02
 positive: 231297
 negative: 6295
-release_date: 10 сен. 2024 г.
+release_date: 2024-09-10
 genre: Adventure, Indie, Simulation, Strategy
 tags:
   - base-building

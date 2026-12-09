@@ -11,7 +11,7 @@ playtime: 29.9
 last_played: 2023-01-15
 positive: 31460
 negative: 2479
-release_date: 4 мар. 2021 г.
+release_date: 2021-03-04
 genre: Indie, RPG, Strategy
 tags:
   - tactical

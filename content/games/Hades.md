@@ -11,7 +11,7 @@ playtime: 15.3
 last_played: 2024-05-25
 positive: 282180
 negative: 5808
-release_date: 17 сен. 2020 г.
+release_date: 2020-09-17
 genre: Action, Indie, RPG
 tags:
   - action_roguelike

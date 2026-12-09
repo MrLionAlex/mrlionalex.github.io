@@ -11,7 +11,7 @@ playtime: 6.7
 last_played: 2026-07-28
 positive: 11880
 negative: 1157
-release_date: 23 июн. 2015 г.
+release_date: 2015-06-23
 genre: Action, Adventure, Indie, RPG
 tags:
   - multiplayer

@@ -11,7 +11,7 @@ playtime: 1.9
 last_played: 2025-12-26
 positive: 188493
 negative: 4973
-release_date: 23 янв. 2019 г.
+release_date: 2019-01-23
 genre: Indie, Strategy
 tags:
   - roguelike_deckbuilder

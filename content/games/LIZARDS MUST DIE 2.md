@@ -11,7 +11,7 @@ playtime: 0.9
 last_played: 2025-03-28
 positive: 1359
 negative: 70
-release_date: 27 мар. 2025 г.
+release_date: 2025-03-27
 genre: Action, Adventure, Indie, Massively Multiplayer
 tags:
   - hack_and_slash

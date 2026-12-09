@@ -11,7 +11,7 @@ playtime: 4.7
 last_played: 2023-10-13
 positive: 36037
 negative: 1580
-release_date: 11 авг. 2021 г.
+release_date: 2021-08-11
 genre: Racing, Simulation
 tags:
   - simulation

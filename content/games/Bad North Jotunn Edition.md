@@ -11,7 +11,7 @@ playtime: 0.7
 last_played: 2024-12-13
 positive: 11758
 negative: 785
-release_date: 16 ноя. 2018 г.
+release_date: 2018-11-16
 genre: Action, Indie, Simulation
 tags:
   - wargame

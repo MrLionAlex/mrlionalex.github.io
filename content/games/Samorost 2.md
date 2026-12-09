@@ -11,7 +11,7 @@ playtime: 1.2
 last_played: 2014-03-02
 positive: 2190
 negative: 313
-release_date: 10 дек. 2009 г.
+release_date: 2009-12-10
 genre: Adventure, Casual, Indie
 tags:
   - point_and_click

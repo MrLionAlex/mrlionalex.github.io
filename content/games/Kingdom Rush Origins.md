@@ -11,7 +11,7 @@ playtime: 6
 last_played: 2019-12-07
 positive: 6792
 negative: 292
-release_date: 17 окт. 2018 г.
+release_date: 2018-10-17
 genre: Indie, Strategy
 tags:
   - tower_defense

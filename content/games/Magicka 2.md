@@ -11,7 +11,7 @@ playtime: 9.9
 last_played: 2021-09-27
 positive: 7837
 negative: 1663
-release_date: 26 мая. 2015 г.
+release_date: 2015-05-26
 genre: Action, Adventure
 tags:
   - magic

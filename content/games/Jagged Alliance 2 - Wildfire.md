@@ -11,7 +11,7 @@ playtime: 3
 last_played: 2022-12-19
 positive: 1104
 negative: 277
-release_date: 16 ноя. 2012 г.
+release_date: 2012-11-16
 genre: RPG, Strategy
 tags:
   - strategy

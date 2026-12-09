@@ -11,7 +11,7 @@ playtime: 5.6
 last_played: 2026-05-16
 positive: 336950
 negative: 13818
-release_date: 26 фев. 2025 г.
+release_date: 2025-02-26
 genre: Action, Early Access
 tags:
   - horror

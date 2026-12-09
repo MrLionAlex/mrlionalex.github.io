@@ -11,7 +11,7 @@ playtime: 83.9
 last_played: 2026-08-28
 positive: 2506
 negative: 662
-release_date: 6 мар. 2018 г.
+release_date: 2018-03-06
 genre: Animation & Modeling, Audio Production, Design & Illustration, Photo Editing, Software Training, Video Production
 tags:
   - video_production

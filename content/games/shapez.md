@@ -11,7 +11,7 @@ playtime: 3.4
 last_played: 2025-06-28
 positive: 13867
 negative: 559
-release_date: 7 июн. 2020 г.
+release_date: 2020-06-07
 genre: Casual, Indie, Simulation, Strategy
 tags:
   - automation

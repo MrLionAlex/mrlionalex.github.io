@@ -11,7 +11,7 @@ playtime: 49.8
 last_played: 2020-12-30
 positive: 264587
 negative: 15717
-release_date: 11 апр. 2016 г.
+release_date: 2016-04-11
 genre: Action
 tags:
   - souls-like

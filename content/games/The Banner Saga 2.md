@@ -11,7 +11,7 @@ playtime: 3.2
 last_played: 2023-02-03
 positive: 2869
 negative: 325
-release_date: 19 апр. 2016 г.
+release_date: 2016-04-19
 genre: Indie, RPG, Strategy
 tags:
   - rpg

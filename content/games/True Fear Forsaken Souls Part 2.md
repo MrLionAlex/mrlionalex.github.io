@@ -11,7 +11,7 @@ playtime: 7.1
 last_played: 2023-11-23
 positive: 656
 negative: 46
-release_date: 2 ноя. 2018 г.
+release_date: 2018-11-02
 genre: Adventure, Casual
 tags:
   - adventure

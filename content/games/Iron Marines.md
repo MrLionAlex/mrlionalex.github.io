@@ -11,7 +11,7 @@ playtime: 11.3
 last_played: 2019-12-14
 positive: 0
 negative: 0
-release_date: 15 мая. 2019 г.
+release_date: 2019-05-15
 genre: 
 tags:
 status:

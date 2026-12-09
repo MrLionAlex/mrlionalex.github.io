@@ -11,7 +11,7 @@ playtime: 1.1
 last_played: 2020-04-01
 positive: 8668
 negative: 2352
-release_date: 25 мая. 2017 г.
+release_date: 2017-05-25
 genre: Action, Indie
 tags:
   - space

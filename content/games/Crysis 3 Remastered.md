@@ -11,7 +11,7 @@ playtime: 9.9
 last_played: 2024-08-12
 positive: 5108
 negative: 685
-release_date: 17 ноя. 2022 г.
+release_date: 2022-11-17
 genre: Action
 tags:
   - action

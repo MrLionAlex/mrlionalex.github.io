@@ -11,7 +11,7 @@ playtime: 17.5
 last_played: 2020-10-12
 positive: 1597
 negative: 509
-release_date: 12 дек. 2024 г.
+release_date: 2024-12-12
 genre: Action, Adventure, Indie, RPG
 tags:
   - sandbox

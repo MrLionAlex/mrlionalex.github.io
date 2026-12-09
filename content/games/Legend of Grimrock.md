@@ -11,7 +11,7 @@ playtime: 5.4
 last_played: 2012-11-25
 positive: 4540
 negative: 328
-release_date: 11 апр. 2012 г.
+release_date: 2012-04-11
 genre: Adventure, Indie, RPG
 tags:
   - dungeon_crawler

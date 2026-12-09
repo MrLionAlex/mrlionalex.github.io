@@ -11,7 +11,7 @@ playtime: 222
 last_played: 2026-11-13
 positive: 806128
 negative: 20008
-release_date: 16 ноя. 2009 г.
+release_date: 2009-11-16
 genre: Action
 tags:
   - zombies

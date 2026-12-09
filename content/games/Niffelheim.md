@@ -11,7 +11,7 @@ playtime: 19.6
 last_played: 2019-11-10
 positive: 1333
 negative: 490
-release_date: 26 сен. 2018 г.
+release_date: 2018-09-26
 genre: Action, Adventure, Indie, RPG, Simulation
 tags:
   - mythology

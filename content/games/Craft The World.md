@@ -11,7 +11,7 @@ playtime: 63.3
 last_played: 2017-09-30
 positive: 13452
 negative: 1715
-release_date: 24 ноя. 2014 г.
+release_date: 2014-11-24
 genre: Indie, RPG, Simulation, Strategy
 tags:
   - dwarves

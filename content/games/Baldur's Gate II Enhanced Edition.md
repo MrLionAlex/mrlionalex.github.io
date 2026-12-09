@@ -11,7 +11,7 @@ playtime: 236.9
 last_played: 2023-02-23
 positive: 0
 negative: 0
-release_date: 15 ноя. 2013 г.
+release_date: 2013-11-15
 genre: 
 tags:
 status:

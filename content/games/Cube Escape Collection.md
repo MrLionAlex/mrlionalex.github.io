@@ -11,7 +11,7 @@ playtime: 2.3
 last_played: 2026-01-24
 positive: 6674
 negative: 122
-release_date: 14 окт. 2020 г.
+release_date: 2020-10-14
 genre: 
 tags:
   - puzzle

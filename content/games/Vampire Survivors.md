@@ -11,7 +11,7 @@ playtime: 37.8
 last_played: 2022-12-13
 positive: 248763
 negative: 4162
-release_date: 20 окт. 2022 г.
+release_date: 2022-10-20
 genre: Action, Casual, Indie, RPG
 tags:
   - action_roguelike

@@ -11,7 +11,7 @@ playtime: 9
 last_played: 2025-05-10
 positive: 193732
 negative: 7506
-release_date: 29 сен. 2017 г.
+release_date: 2017-09-29
 genre: Action, Indie
 tags:
   - difficult

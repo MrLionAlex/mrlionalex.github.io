@@ -11,7 +11,7 @@ playtime: 16.3
 last_played: 2020-10-04
 positive: 19273
 negative: 2648
-release_date: 22 ноя. 2011 г.
+release_date: 2011-11-22
 genre: Action, Indie
 tags:
   - fps

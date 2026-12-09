@@ -11,7 +11,7 @@ playtime: 12.9
 last_played: 2023-02-04
 positive: 303178
 negative: 22556
-release_date: 20 июн. 2022 г.
+release_date: 2022-06-20
 genre: Adventure, Indie, Simulation
 tags:
   - survival

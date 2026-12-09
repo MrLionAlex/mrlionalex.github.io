@@ -11,7 +11,7 @@ playtime: 4.8
 last_played: 2015-06-12
 positive: 10884
 negative: 1215
-release_date: 31 янв. 2012 г.
+release_date: 2012-01-31
 genre: Action, Indie
 tags:
   - action

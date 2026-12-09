@@ -11,7 +11,7 @@ playtime: 3.6
 last_played: 2024-04-16
 positive: 13191
 negative: 2554
-release_date: 24 сен. 2020 г.
+release_date: 2020-09-24
 genre: Action, Adventure, Indie
 tags:
   - gore

@@ -11,7 +11,7 @@ playtime: 3.7
 last_played: 2023-10-05
 positive: 24085
 negative: 1060
-release_date: 26 сен. 2019 г.
+release_date: 2019-09-26
 genre: Strategy
 tags:
   - automation

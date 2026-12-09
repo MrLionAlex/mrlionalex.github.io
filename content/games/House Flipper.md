@@ -11,7 +11,7 @@ playtime: 1.5
 last_played: 2023-10-07
 positive: 87346
 negative: 5573
-release_date: 17 мая. 2018 г.
+release_date: 2018-05-17
 genre: Action, Adventure, Casual, Indie, Massively Multiplayer, Simulation, Strategy
 tags:
   - cleaning

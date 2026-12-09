@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2019-03-16
 positive: 103574
 negative: 3481
-release_date: 4 сен. 2013 г.
+release_date: 2013-09-04
 genre: Action, Adventure, Indie
 tags:
   - horror

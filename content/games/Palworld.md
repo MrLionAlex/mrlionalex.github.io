@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2026-09-08
 positive: 395518
 negative: 22605
-release_date: 9 июл. 2026 г.
+release_date: 2026-07-09
 genre: Action, Adventure, Indie, RPG
 tags:
   - open_world

@@ -11,7 +11,7 @@ playtime: 29.4
 last_played: 2024-10-10
 positive: 74243
 negative: 20542
-release_date: 16 мая. 2018 г.
+release_date: 2018-05-16
 genre: Massively Multiplayer, RPG, Free To Play
 tags:
   - mmorpg

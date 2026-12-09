@@ -11,7 +11,7 @@ playtime: 5.9
 last_played: 2021-07-12
 positive: 8312
 negative: 394
-release_date: 21 окт. 2013 г.
+release_date: 2013-10-21
 genre: Simulation, Strategy
 tags:
   - real_time_tactics

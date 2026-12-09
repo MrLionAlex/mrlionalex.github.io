@@ -11,7 +11,7 @@ playtime: 9.6
 last_played: 2023-01-29
 positive: 6709
 negative: 448
-release_date: 20 июн. 2019 г.
+release_date: 2019-06-20
 genre: Action, Adventure, Indie
 tags:
   - old_school

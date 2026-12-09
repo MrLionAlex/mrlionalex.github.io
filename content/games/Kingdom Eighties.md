@@ -11,7 +11,7 @@ playtime: 4.4
 last_played: 2025-04-13
 positive: 2169
 negative: 769
-release_date: 26 июн. 2023 г.
+release_date: 2023-06-26
 genre: Action, Strategy
 tags:
   - exploration

@@ -11,7 +11,7 @@ playtime: 1.2
 last_played: 2014-01-03
 positive: 1305
 negative: 983
-release_date: 11 окт. 2010 г.
+release_date: 2010-10-11
 genre: RPG
 tags:
   - rpg

@@ -11,7 +11,7 @@ playtime: 7.6
 last_played: 2023-08-24
 positive: 8952
 negative: 309
-release_date: 15 фев. 2017 г.
+release_date: 2017-02-15
 genre: Adventure, Casual, Indie
 tags:
   - hidden_object

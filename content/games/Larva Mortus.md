@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2019-03-16
 positive: 389
 negative: 122
-release_date: 19 мар. 2009 г.
+release_date: 2009-03-19
 genre: Action, Indie
 tags:
   - action_roguelike

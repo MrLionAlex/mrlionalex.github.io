@@ -11,7 +11,7 @@ playtime: 5.5
 last_played: 2026-01-15
 positive: 15555
 negative: 848
-release_date: 15 июн. 2021 г.
+release_date: 2021-06-15
 genre: Indie, RPG, Strategy
 tags:
   - party-based_rpg

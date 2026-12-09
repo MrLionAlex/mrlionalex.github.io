@@ -11,7 +11,7 @@ playtime: 8.5
 last_played: 2023-11-06
 positive: 400919
 negative: 45137
-release_date: 13 авг. 2013 г.
+release_date: 2013-08-13
 genre: Action, RPG
 tags:
   - co-op

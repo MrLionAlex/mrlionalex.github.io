@@ -11,7 +11,7 @@ playtime: 9.8
 last_played: 2013-07-14
 positive: 15228
 negative: 1158
-release_date: 16 мар. 2010 г.
+release_date: 2010-03-16
 genre: Action
 tags:
   - fps

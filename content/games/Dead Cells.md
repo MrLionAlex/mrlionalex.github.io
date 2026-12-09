@@ -11,7 +11,7 @@ playtime: 12.8
 last_played: 2025-01-25
 positive: 152909
 negative: 4726
-release_date: 6 авг. 2018 г.
+release_date: 2018-08-06
 genre: Action, Adventure, Indie
 tags:
   - adventure

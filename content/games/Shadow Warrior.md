@@ -11,7 +11,7 @@ playtime: 32
 last_played: 2023-04-27
 positive: 14786
 negative: 1241
-release_date: 26 сен. 2013 г.
+release_date: 2013-09-26
 genre: Action, Adventure
 tags:
   - action

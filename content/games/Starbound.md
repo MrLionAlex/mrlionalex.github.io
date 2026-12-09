@@ -11,7 +11,7 @@ playtime: 97.2
 last_played: 2024-05-25
 positive: 78994
 negative: 8463
-release_date: 22 июл. 2016 г.
+release_date: 2016-07-22
 genre: Action, Adventure, Casual, Indie, RPG
 tags:
   - open_world_survival_craft

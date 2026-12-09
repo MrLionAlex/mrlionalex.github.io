@@ -11,7 +11,7 @@ playtime: 9.9
 last_played: 2020-10-22
 positive: 12495
 negative: 565
-release_date: 12 авг. 2024 г.
+release_date: 2024-08-12
 genre: Action, Indie
 tags:
   - shoot_'em_up

@@ -11,7 +11,7 @@ playtime: 23.1
 last_played: 2019-03-08
 positive: 448
 negative: 108
-release_date: 18 ноя. 2009 г.
+release_date: 2009-11-18
 genre: Action, Indie, RPG
 tags:
   - action

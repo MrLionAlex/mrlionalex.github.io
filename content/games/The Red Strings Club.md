@@ -11,7 +11,7 @@ playtime: 2.3
 last_played: 2020-01-03
 positive: 12011
 negative: 867
-release_date: 22 янв. 2018 г.
+release_date: 2018-01-22
 genre: Adventure, Indie
 tags:
   - cyberpunk

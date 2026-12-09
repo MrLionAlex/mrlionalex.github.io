@@ -11,7 +11,7 @@ playtime: 4.4
 last_played: 2019-03-24
 positive: 12304
 negative: 251
-release_date: 3 мар. 2014 г.
+release_date: 2014-03-03
 genre: Action, Casual, Indie
 tags:
   - action

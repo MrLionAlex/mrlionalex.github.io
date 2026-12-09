@@ -11,7 +11,7 @@ playtime: 6.5
 last_played: 2017-05-03
 positive: 17996
 negative: 2191
-release_date: 17 мая. 2016 г.
+release_date: 2016-05-17
 genre: Action, Indie, RPG
 tags:
   - souls-like

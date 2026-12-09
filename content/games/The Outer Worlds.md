@@ -11,7 +11,7 @@ playtime: 27
 last_played: 2020-10-28
 positive: 21727
 negative: 4325
-release_date: 23 окт. 2020 г.
+release_date: 2020-10-23
 genre: RPG
 tags:
   - open_world

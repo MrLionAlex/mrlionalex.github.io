@@ -11,7 +11,7 @@ playtime: 4.9
 last_played: 2024-12-01
 positive: 9617
 negative: 522
-release_date: 10 сен. 2018 г.
+release_date: 2018-09-10
 genre: Action, Casual, Indie, Simulation, Strategy
 tags:
   - 2d_platformer

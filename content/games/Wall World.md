@@ -11,7 +11,7 @@ playtime: 21.1
 last_played: 2023-05-24
 positive: 9127
 negative: 874
-release_date: 5 апр. 2023 г.
+release_date: 2023-04-05
 genre: Action, Adventure, Indie, Strategy
 tags:
   - rogue-lite

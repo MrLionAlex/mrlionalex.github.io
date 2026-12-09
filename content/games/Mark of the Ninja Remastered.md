@@ -11,7 +11,7 @@ playtime: 1.5
 last_played: 2025-05-30
 positive: 5913
 negative: 241
-release_date: 9 окт. 2018 г.
+release_date: 2018-10-09
 genre: Action, Indie
 tags:
   - stealth

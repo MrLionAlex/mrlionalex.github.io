@@ -11,7 +11,7 @@ playtime: 25.6
 last_played: 2025-04-06
 positive: 15221
 negative: 905
-release_date: 4 апр. 2019 г.
+release_date: 2019-04-04
 genre: Casual, Indie, Strategy
 tags:
   - relaxing

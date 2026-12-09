@@ -11,7 +11,7 @@ playtime: 1.3
 last_played: 2025-01-01
 positive: 3065
 negative: 350
-release_date: 12 сен. 2024 г.
+release_date: 2024-09-12
 genre: Action, Casual
 tags:
   - casual

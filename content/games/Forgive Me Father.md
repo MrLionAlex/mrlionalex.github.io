@@ -11,7 +11,7 @@ playtime: 2.7
 last_played: 2024-09-23
 positive: 4083
 negative: 742
-release_date: 7 апр. 2022 г.
+release_date: 2022-04-07
 genre: Action, Indie
 tags:
   - fps

@@ -11,7 +11,7 @@ playtime: 11.6
 last_played: 2025-04-06
 positive: 1987
 negative: 167
-release_date: 22 июн. 2023 г.
+release_date: 2023-06-22
 genre: Adventure, Indie
 tags:
   - adventure

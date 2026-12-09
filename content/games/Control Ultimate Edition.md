@@ -11,7 +11,7 @@ playtime: 18.5
 last_played: 2024-05-11
 positive: 46066
 negative: 7130
-release_date: 27 авг. 2020 г.
+release_date: 2020-08-27
 genre: Action, Adventure
 tags:
   - action

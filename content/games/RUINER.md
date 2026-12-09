@@ -11,7 +11,7 @@ playtime: 0.5
 last_played: 2026-03-28
 positive: 9272
 negative: 1146
-release_date: 26 сен. 2017 г.
+release_date: 2017-09-26
 genre: Action, Indie
 tags:
   - cyberpunk

@@ -11,7 +11,7 @@ playtime: 22.6
 last_played: 2026-10-23
 positive: 18212
 negative: 1065
-release_date: 4 авг. 2022 г.
+release_date: 2022-08-04
 genre: Action, Casual, Indie, Strategy
 tags:
   - co-op

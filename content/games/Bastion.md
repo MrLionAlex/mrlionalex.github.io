@@ -11,7 +11,7 @@ playtime: 1.5
 last_played: 2013-07-14
 positive: 26855
 negative: 1412
-release_date: 16 авг. 2011 г.
+release_date: 2011-08-16
 genre: Action, Indie, RPG
 tags:
   - great_soundtrack

@@ -11,7 +11,7 @@ playtime: 108.3
 last_played: 2026-01-06
 positive: 12240
 negative: 1148
-release_date: 9 мар. 2023 г.
+release_date: 2023-03-09
 genre: Action, Indie, RPG, Strategy
 tags:
   - turn-based_strategy

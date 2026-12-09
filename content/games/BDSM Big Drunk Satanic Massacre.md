@@ -11,7 +11,7 @@ playtime: 5.4
 last_played: 2020-11-13
 positive: 1011
 negative: 148
-release_date: 10 окт. 2019 г.
+release_date: 2019-10-10
 genre: Action, Adventure, Indie, RPG
 tags:
   - violent

@@ -11,7 +11,7 @@ playtime: 1.7
 last_played: 2020-01-02
 positive: 497
 negative: 59
-release_date: 23 авг. 2019 г.
+release_date: 2019-08-23
 genre: Indie, Strategy
 tags:
   - wargame

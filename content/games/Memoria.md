@@ -11,7 +11,7 @@ playtime: 13.6
 last_played: 2016-12-06
 positive: 1884
 negative: 217
-release_date: 29 авг. 2013 г.
+release_date: 2013-08-29
 genre: Adventure, Indie
 tags:
   - adventure

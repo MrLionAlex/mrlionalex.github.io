@@ -11,7 +11,7 @@ playtime: 3.8
 last_played: 2019-03-08
 positive: 59085
 negative: 1073
-release_date: 8 дек. 2016 г.
+release_date: 2016-12-08
 genre: Adventure, Casual, Indie
 tags:
   - story_rich

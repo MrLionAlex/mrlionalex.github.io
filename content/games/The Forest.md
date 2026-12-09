@@ -11,7 +11,7 @@ playtime: 27.4
 last_played: 2024-08-27
 positive: 559865
 negative: 25919
-release_date: 30 апр. 2018 г.
+release_date: 2018-04-30
 genre: Action, Adventure, Indie, Simulation
 tags:
   - open_world_survival_craft

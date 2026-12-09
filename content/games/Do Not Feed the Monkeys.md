@@ -11,7 +11,7 @@ playtime: 9.9
 last_played: 2025-02-07
 positive: 9853
 negative: 651
-release_date: 23 окт. 2018 г.
+release_date: 2018-10-23
 genre: Indie, Simulation, Strategy
 tags:
   - point_&_click

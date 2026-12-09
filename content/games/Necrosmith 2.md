@@ -11,7 +11,7 @@ playtime: 10.9
 last_played: 2024-05-22
 positive: 932
 negative: 259
-release_date: 27 мар. 2024 г.
+release_date: 2024-03-27
 genre: Adventure, Indie, Simulation, Strategy
 tags:
   - tower_defense

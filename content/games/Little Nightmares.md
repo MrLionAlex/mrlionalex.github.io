@@ -11,7 +11,7 @@ playtime: 0.6
 last_played: 2020-12-18
 positive: 49750
 negative: 2703
-release_date: 27 апр. 2017 г.
+release_date: 2017-04-27
 genre: Adventure
 tags:
   - horror

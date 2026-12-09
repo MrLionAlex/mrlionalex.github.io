@@ -11,7 +11,7 @@ playtime: 1.4
 last_played: 2023-11-30
 positive: 3986
 negative: 23
-release_date: 9 ноя. 2022 г.
+release_date: 2022-11-09
 genre: Adventure, Casual
 tags:
   - cats

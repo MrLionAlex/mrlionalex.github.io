@@ -11,7 +11,7 @@ playtime: 5.4
 last_played: 2019-12-24
 positive: 16642
 negative: 654
-release_date: 12 июл. 2019 г.
+release_date: 2019-07-12
 genre: Action, Adventure, Indie, RPG
 tags:
   - rogue-lite

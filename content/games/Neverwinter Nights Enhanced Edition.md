@@ -11,7 +11,7 @@ playtime: 11.3
 last_played: 2024-11-27
 positive: 7717
 negative: 850
-release_date: 27 мар. 2018 г.
+release_date: 2018-03-27
 genre: RPG
 tags:
   - rpg

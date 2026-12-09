@@ -11,7 +11,7 @@ playtime: 43
 last_played: 2024-01-25
 positive: 77296
 negative: 13939
-release_date: 8 мар. 2018 г.
+release_date: 2018-03-08
 genre: Action, Indie, RPG
 tags:
   - co-op

@@ -11,7 +11,7 @@ playtime: 8.8
 last_played: 2016-04-24
 positive: 75852
 negative: 3860
-release_date: 5 апр. 2016 г.
+release_date: 2016-04-05
 genre: Action, Adventure, Indie
 tags:
   - bullet_hell

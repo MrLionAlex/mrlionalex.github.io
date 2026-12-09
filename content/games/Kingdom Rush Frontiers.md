@@ -11,7 +11,7 @@ playtime: 8
 last_played: 2018-07-28
 positive: 9103
 negative: 305
-release_date: 25 июл. 2016 г.
+release_date: 2016-07-25
 genre: Strategy
 tags:
   - tower_defense

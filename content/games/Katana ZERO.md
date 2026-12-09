@@ -11,7 +11,7 @@ playtime: 6.5
 last_played: 2019-06-30
 positive: 65341
 negative: 1359
-release_date: 18 апр. 2019 г.
+release_date: 2019-04-18
 genre: Action, Indie
 tags:
   - pixel_graphics

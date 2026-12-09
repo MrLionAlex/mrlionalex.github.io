@@ -11,7 +11,7 @@ playtime: 17.3
 last_played: 2020-08-15
 positive: 228133
 negative: 14793
-release_date: 11 авг. 2020 г.
+release_date: 2020-08-11
 genre: Action, Indie
 tags:
   - third-person_shooter

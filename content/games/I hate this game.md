@@ -11,7 +11,7 @@ playtime: 4
 last_played: 2020-01-08
 positive: 2099
 negative: 163
-release_date: 7 мар. 2019 г.
+release_date: 2019-03-07
 genre: Indie
 tags:
   - indie
