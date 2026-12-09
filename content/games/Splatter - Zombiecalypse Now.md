@@ -12,7 +12,10 @@ last_played: 2018-07-13
 positive: 1887
 negative: 225
 release_date: 2014-06-04
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - action
   - top-down_shooter
@@ -31,7 +34,3 @@ cover: /static/games/covers/281920.jpg
 ---
 ## Описание
 You like top-down-shooter with a film-noir singleplayer campaign, challenging fights against zombies and monsters, gory splatter effects and destructible level environments? Fight your way through an apocalyptic city in the single player story mode, and test your skills in the survival mode.
-
-## Отзыв
-
-## Ссылки

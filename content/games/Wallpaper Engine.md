@@ -12,7 +12,13 @@ last_played: 2026-09-14
 positive: 932618
 negative: 23471
 release_date: 2018-11-16
-genre: Casual, Indie, Animation & Modeling, Design & Illustration, Photo Editing, Utilities
+genre:
+  - Casual
+  - Indie
+  - Animation & Modeling
+  - Design & Illustration
+  - Photo Editing
+  - Utilities
 tags:
   - utilities
   - anime
@@ -31,7 +37,3 @@ cover: /static/games/covers/431960.jpg
 ---
 ## Описание
 Устанавливайте шикарные живые обои на рабочий стол. Анимируйте собственные изображения для создания новых обоев или импортируйте видео/веб-сайты и делитесь ими в Мастерской Steam!
-
-## Отзыв
-
-## Ссылки

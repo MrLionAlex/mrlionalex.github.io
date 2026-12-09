@@ -12,7 +12,8 @@ last_played: 2018-07-15
 positive: 2349
 negative: 197
 release_date: 
-genre: Adventure
+genre:
+  - Adventure
 tags:
   - adventure
   - point_and_click
@@ -26,7 +27,3 @@ platform:
 cover: /static/games/covers/228360.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

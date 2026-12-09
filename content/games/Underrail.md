@@ -12,7 +12,9 @@ last_played: 2019-10-04
 positive: 5566
 negative: 874
 release_date: 2015-12-18
-genre: Indie, RPG
+genre:
+  - Indie
+  - RPG
 tags:
   - rpg
   - post-apocalyptic
@@ -31,7 +33,3 @@ cover: /static/games/covers/250520.jpg
 ---
 ## Описание
 UnderRail is an old-school turn-based isometric role-playing game that features a large open post-apocalyptic world, deep and challenging combat and an intricate storyline.
-
-## Отзыв
-
-## Ссылки

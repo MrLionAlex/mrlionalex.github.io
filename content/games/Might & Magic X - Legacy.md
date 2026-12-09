@@ -12,7 +12,8 @@ last_played: 2019-03-24
 positive: 2096
 negative: 1093
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - rpg
   - turn-based
@@ -29,7 +30,3 @@ rating:
 platform:
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2024-06-20
 positive: 303139
 negative: 10655
 release_date: 2015-09-15
-genre: Indie, RPG
+genre:
+  - Indie
+  - RPG
 tags:
   - great_soundtrack
   - story_rich
@@ -31,7 +33,3 @@ cover: /static/games/covers/391540.jpg
 ---
 ## Описание
 UNDERTALE! The RPG game where you don't have to destroy anyone.
-
-## Отзыв
-
-## Ссылки

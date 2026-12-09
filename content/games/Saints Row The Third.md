@@ -12,7 +12,8 @@ last_played: 2025-09-06
 positive: 46789
 negative: 2181
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - open_world
   - action
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/55230.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

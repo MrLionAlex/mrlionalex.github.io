@@ -12,7 +12,10 @@ last_played: 2018-01-03
 positive: 26284
 negative: 1763
 release_date: 2014-05-20
-genre: Action, Indie, RPG
+genre:
+  - Action
+  - Indie
+  - RPG
 tags:
   - great_soundtrack
   - female_protagonist
@@ -31,7 +34,3 @@ cover: /static/games/covers/237930.jpg
 ---
 ## Описание
 Откройте для себя мир Transistor — научно-фантастической игры в жанре Action RPG от создателей Bastion.
-
-## Отзыв
-
-## Ссылки

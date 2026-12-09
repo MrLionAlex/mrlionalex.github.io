@@ -12,7 +12,10 @@ last_played: 2015-11-08
 positive: 20682
 negative: 2140
 release_date: 2015-10-21
-genre: Indie, Simulation, Strategy
+genre:
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - free_to_play
   - strategy
@@ -31,7 +34,3 @@ cover: /static/games/covers/368230.jpg
 ---
 ## Описание
 Kingdom is a 2D sidescrolling strategy/resource management hybrid with a minimalist feel wrapped in a beautiful, modern pixel art aesthetic.
-
-## Отзыв
-
-## Ссылки

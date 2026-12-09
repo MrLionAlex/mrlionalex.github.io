@@ -12,7 +12,11 @@ last_played: 2019-12-24
 positive: 16642
 negative: 654
 release_date: 2019-07-12
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - rogue-lite
   - action_roguelike
@@ -31,7 +35,3 @@ cover: /static/games/covers/512900.jpg
 ---
 ## Описание
 Покоряй случайно сгенерированные города: грубой силой, скрытностью или хакерством — решать только тебе! Эта игра — коктейль из Nuclear Throne и Deus Ex с изрядной примесью анархии в духе GTA. В ней облегченный роглайк скрестили с симулятором в отлично проработанном мире и замешали все это на чистом безумии.
-
-## Отзыв
-
-## Ссылки

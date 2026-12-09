@@ -12,7 +12,12 @@ last_played: 2025-08-21
 positive: 288121
 negative: 6459
 release_date: 
-genre: Action, Indie, Simulation, Strategy, Early Access
+genre:
+  - Action
+  - Indie
+  - Simulation
+  - Strategy
+  - Early Access
 tags:
   - simulation
   - crime
@@ -30,7 +35,3 @@ platform:
 cover: /static/games/covers/3164500.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

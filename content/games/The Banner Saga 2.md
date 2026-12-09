@@ -12,7 +12,10 @@ last_played: 2023-02-03
 positive: 2869
 negative: 325
 release_date: 2016-04-19
-genre: Indie, RPG, Strategy
+genre:
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - rpg
   - story_rich
@@ -31,7 +34,3 @@ cover: /static/games/covers/281640.jpg
 ---
 ## Описание
 Игра The Banner Saga 2 – это продолжение захватывающей саги, получившей множество наград и номинированной на премию BAFTA. Игра начинается вскоре после событий The Banner Saga.
-
-## Отзыв
-
-## Ссылки

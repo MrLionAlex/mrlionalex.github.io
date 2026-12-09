@@ -12,7 +12,9 @@ last_played: 2025-07-03
 positive: 10217
 negative: 1092
 release_date: 2016-07-05
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - bullet_hell
   - hack_and_slash
@@ -31,7 +33,3 @@ cover: /static/games/covers/423230.jpg
 ---
 ## Описание
 Тюремщик — путь на волю. Убей его, и ты свободен.
-
-## Отзыв
-
-## Ссылки

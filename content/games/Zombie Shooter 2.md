@@ -12,7 +12,10 @@ last_played: 2019-03-08
 positive: 448
 negative: 108
 release_date: 2009-11-18
-genre: Action, Indie, RPG
+genre:
+  - Action
+  - Indie
+  - RPG
 tags:
   - action
   - zombies
@@ -31,7 +34,3 @@ cover: /static/games/covers/33180.jpg
 ---
 ## Описание
 Just choose a character to the liking, get experience to develop skills, earn money and spend it at weapons, medications and useful devices. All of this will be used against thousands of enemies. The zombies fill the game screen, never letting you rest, even for a minute.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,8 @@ last_played: 2024-11-27
 positive: 7717
 negative: 850
 release_date: 2018-03-27
-genre: RPG
+genre:
+  - RPG
 tags:
   - rpg
   - dungeons_&_dragons
@@ -31,7 +32,3 @@ cover: /static/games/covers/704450.jpg
 ---
 ## Описание
 Return to the Forgotten Realms in this bestselling Dungeons &amp; Dragons roleplaying game. Combines all the content of Neverwinter Nights Diamond Edition with all-new enhanced features. Includes 100+ hours of award-winning adventures and the tools to create your own!
-
-## Отзыв
-
-## Ссылки

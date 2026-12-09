@@ -12,7 +12,9 @@ last_played: 2023-11-23
 positive: 656
 negative: 46
 release_date: 2018-11-02
-genre: Adventure, Casual
+genre:
+  - Adventure
+  - Casual
 tags:
   - adventure
   - casual
@@ -31,7 +33,3 @@ cover: /static/games/covers/935580.jpg
 ---
 ## Описание
 Найти выход из лечебницы, в продолжении одной из лучших игр жанра квест и ужасы!
-
-## Отзыв
-
-## Ссылки

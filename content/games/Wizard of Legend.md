@@ -12,7 +12,10 @@ last_played: 2025-06-02
 positive: 15826
 negative: 1532
 release_date: 
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - action_roguelike
   - pixel_graphics
@@ -30,7 +33,3 @@ platform:
 cover: /static/games/covers/445980.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

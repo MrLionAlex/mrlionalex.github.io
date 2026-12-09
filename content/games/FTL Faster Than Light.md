@@ -12,7 +12,10 @@ last_played: 2020-02-22
 positive: 59835
 negative: 3274
 release_date: 2012-09-14
-genre: Indie, Simulation, Strategy
+genre:
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - rogue-like
   - space
@@ -31,7 +34,3 @@ cover: /static/games/covers/212680.jpg
 ---
 ## Описание
 Этот «двумерный симулятор космического корабля» отправит ваш корабль и экипаж в полное славы и горьких поражений путешествие через случайным образом генерируемую галактику.
-
-## Отзыв
-
-## Ссылки

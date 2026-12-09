@@ -12,7 +12,11 @@ last_played: 2020-08-05
 positive: 87504
 negative: 6274
 release_date: 2016-02-25
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - action_rpg
   - hack_and_slash
@@ -31,7 +35,3 @@ cover: /static/games/covers/219990.jpg
 ---
 ## Описание
 Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting and quests with choice &amp; consequence.
-
-## Отзыв
-
-## Ссылки

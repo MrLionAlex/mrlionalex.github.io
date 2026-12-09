@@ -12,7 +12,9 @@ last_played: 2025-05-30
 positive: 5913
 negative: 241
 release_date: 2018-10-09
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - stealth
   - ninja
@@ -31,7 +33,3 @@ cover: /static/games/covers/860950.jpg
 ---
 ## Описание
 В игре Mark of the Ninja Remastered вы узнаете, что значит быть настоящим ниндзя.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,10 @@ last_played: 2025-03-05
 positive: 22388
 negative: 913
 release_date: 2024-10-11
-genre: Action, Indie, Strategy
+genre:
+  - Action
+  - Indie
+  - Strategy
 tags:
   - tower_defense
   - strategy
@@ -31,7 +34,3 @@ cover: /static/games/covers/2239150.jpg
 ---
 ## Описание
 Минималистичная игра о строительстве и защите вашего маленького королевства.
-
-## Отзыв
-
-## Ссылки

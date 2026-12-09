@@ -12,7 +12,9 @@ last_played: 2023-01-07
 positive: 45897
 negative: 2324
 release_date: 2020-02-18
-genre: Indie, Simulation
+genre:
+  - Indie
+  - Simulation
 tags:
   - simulation
   - sandbox
@@ -31,7 +33,3 @@ cover: /static/games/covers/346010.jpg
 ---
 ## Описание
 Besiege — это основанная на физике игра, в которой вы строите машины и уничтожаете с их помощью замки, целые армии и хитроумные преграды. Проходите кампанию или сражайтесь бок о бок с друзьями в многопользовательской игре!
-
-## Отзыв
-
-## Ссылки

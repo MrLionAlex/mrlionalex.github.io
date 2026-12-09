@@ -12,7 +12,11 @@ last_played: 2025-02-04
 positive: 13316
 negative: 1483
 release_date: 2021-11-18
-genre: Adventure, Casual, Indie, RPG
+genre:
+  - Adventure
+  - Casual
+  - Indie
+  - RPG
 tags:
   - idler
   - rpg
@@ -31,7 +35,3 @@ cover: /static/games/covers/1267910.jpg
 ---
 ## Описание
 Melvor Idle — это приключенческая игра в стиле RuneScape, в которой было отброшено все лишнее, но сохранена суть! Это богатая на возможности пассивная игра, сочетающая классические элементы с новым игровым процессом. Прокачайте более 20 навыков и познайте истинный дзен.
-
-## Отзыв
-
-## Ссылки

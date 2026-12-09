@@ -12,7 +12,8 @@ last_played: 2020-07-09
 positive: 29029
 negative: 6700
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - fps
   - action
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/612880.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

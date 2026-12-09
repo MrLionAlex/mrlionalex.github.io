@@ -12,7 +12,9 @@ last_played: 2026-08-05
 positive: 60258
 negative: 4474
 release_date: 2019-05-14
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - adventure
   - stealth

@@ -12,7 +12,13 @@ last_played: 2026-08-28
 positive: 2506
 negative: 662
 release_date: 2018-03-06
-genre: Animation & Modeling, Audio Production, Design & Illustration, Photo Editing, Software Training, Video Production
+genre:
+  - Animation & Modeling
+  - Audio Production
+  - Design & Illustration
+  - Photo Editing
+  - Software Training
+  - Video Production
 tags:
   - video_production
   - audio_production
@@ -31,7 +37,3 @@ cover: /static/games/covers/795630.jpg
 ---
 ## Описание
 Коллекция лучших приложений от Movavi поможет вам с легкостью работать с мультимедиа: монтируйте видео и слайд-шоу, записывайте экран со звуком, оцифровывайте старые видеокассеты, конвертируйте файлы между 180+ форматами и многое другое.
-
-## Отзыв
-
-## Ссылки

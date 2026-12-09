@@ -12,7 +12,9 @@ last_played: 2024-08-04
 positive: 4434
 negative: 1378
 release_date: 2017-12-07
-genre: RPG, Strategy
+genre:
+  - RPG
+  - Strategy
 tags:
   - rpg
   - strategy
@@ -31,7 +33,3 @@ cover: /static/games/covers/311290.jpg
 ---
 ## Описание
 SpellForce 3 — идеальный гибрид RTS и RPG!
-
-## Отзыв
-
-## Ссылки

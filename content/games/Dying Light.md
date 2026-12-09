@@ -12,7 +12,10 @@ last_played: 2023-01-31
 positive: 359493
 negative: 17969
 release_date: 
-genre: Action, Adventure, RPG
+genre:
+  - Action
+  - Adventure
+  - RPG
 tags:
   - zombies
   - survival_horror
@@ -30,7 +33,3 @@ platform:
 cover: /static/games/covers/239140.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

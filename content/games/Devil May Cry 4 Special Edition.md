@@ -12,7 +12,8 @@ last_played: 2017-09-02
 positive: 15080
 negative: 2163
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - hack_and_slash
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/329050.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

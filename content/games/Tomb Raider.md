@@ -12,7 +12,9 @@ last_played: 2015-04-26
 positive: 168724
 negative: 7125
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - adventure
   - action
@@ -31,7 +33,3 @@ cover: /static/games/covers/203160.jpg
 ---
 ## Описание
 Tomb Raider explores the intense origin story of Lara Croft and her ascent from a young woman to a hardened survivor.
-
-## Отзыв
-
-## Ссылки

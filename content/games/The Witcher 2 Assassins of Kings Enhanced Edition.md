@@ -12,7 +12,8 @@ last_played: 2018-01-05
 positive: 73019
 negative: 8388
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - rpg
   - fantasy
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/20920.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

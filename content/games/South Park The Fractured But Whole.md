@@ -12,7 +12,8 @@ last_played: 2019-04-30
 positive: 27804
 negative: 4797
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - rpg
   - comedy
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/488790.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

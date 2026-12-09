@@ -20,7 +20,3 @@ platform:
 ---
 ## Описание
 Explore an alien logographic writing system with over 1,000 glyphs, from their number system to their culture and thought.
-
-## Отзыв
-
-## Ссылки

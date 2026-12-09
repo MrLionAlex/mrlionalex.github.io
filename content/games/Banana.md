@@ -21,7 +21,3 @@ cover: /static/games/covers/2923300.jpg
 ---
 ## Описание
 Banana is a clicker Game, in which you click a Banana! In Banana you click the Banana to gain even more Bananas! Every 3 hours, you get dropped a banana. Each banana is also made by the community in discord. Come hang out with us and let's grow into something awesome !
-
-## Отзыв
-
-## Ссылки

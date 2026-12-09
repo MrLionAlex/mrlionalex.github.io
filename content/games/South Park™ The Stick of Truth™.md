@@ -12,7 +12,10 @@ last_played: 2014-12-13
 positive: 59991
 negative: 1531
 release_date: 
-genre: Action, Adventure, RPG
+genre:
+  - Action
+  - Adventure
+  - RPG
 tags:
   - rpg
   - comedy
@@ -30,7 +33,3 @@ platform:
 cover: /static/games/covers/213670.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

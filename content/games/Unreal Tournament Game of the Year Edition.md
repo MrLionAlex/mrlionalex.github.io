@@ -12,7 +12,8 @@ last_played: 2025-11-21
 positive: 4139
 negative: 149
 release_date: 2008-03-17
-genre: Action
+genre:
+  - Action
 tags:
   - classic
   - fps
@@ -31,7 +32,3 @@ cover: /static/games/covers/13240.jpg
 ---
 ## Описание
 Unreal Tournament is the original King of the Hill in the frag-or-be-fragged multiplayer gaming world. As the undisputed 1999 Game of the Year, Unreal Tournament grabbed the first person shooter genre by the soiled seat of its pants and knocked it around the room with its never-before-seen graphics, brutal edge-of-your-seat gameplay and...
-
-## Отзыв
-
-## Ссылки

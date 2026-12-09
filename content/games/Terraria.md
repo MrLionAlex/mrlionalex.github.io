@@ -12,7 +12,11 @@ last_played: 2024-09-28
 positive: 1220016
 negative: 30792
 release_date: 2011-05-16
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - open_world_survival_craft
   - sandbox
@@ -31,7 +35,3 @@ cover: /static/games/covers/105600.jpg
 ---
 ## Описание
 Копайте, сражайтесь, исследуйте, стройте! Нет ничего невозможного в этой насыщенной событиями приключенческой игре. Также доступен комплект для четверых!
-
-## Отзыв
-
-## Ссылки

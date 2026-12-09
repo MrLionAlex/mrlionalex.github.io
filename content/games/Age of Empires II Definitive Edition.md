@@ -12,7 +12,8 @@ last_played: 2026-05-01
 positive: 152481
 negative: 8062
 release_date: 
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - strategy
   - rts
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/813780.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

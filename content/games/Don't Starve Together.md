@@ -12,7 +12,13 @@ last_played: 2019-05-06
 positive: 359524
 negative: 19269
 release_date: 2016-04-21
-genre: Action, Adventure, Indie, RPG, Simulation, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Simulation
+  - Strategy
 tags:
   - survival
   - open_world_survival_craft
@@ -31,7 +37,3 @@ cover: /static/games/covers/322330.jpg
 ---
 ## Описание
 Fight, Farm, Build and Explore Together in the standalone multiplayer expansion to the uncompromising wilderness survival game, Don't Starve.
-
-## Отзыв
-
-## Ссылки

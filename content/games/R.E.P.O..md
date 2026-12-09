@@ -12,7 +12,9 @@ last_played: 2026-05-16
 positive: 336950
 negative: 13818
 release_date: 2025-02-26
-genre: Action, Early Access
+genre:
+  - Action
+  - Early Access
 tags:
   - horror
   - online_co-op
@@ -31,7 +33,3 @@ cover: /static/games/covers/3241660.jpg
 ---
 ## Описание
 An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.
-
-## Отзыв
-
-## Ссылки

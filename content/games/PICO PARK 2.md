@@ -12,7 +12,9 @@ last_played: 2025-01-01
 positive: 3065
 negative: 350
 release_date: 2024-09-12
-genre: Action, Casual
+genre:
+  - Action
+  - Casual
 tags:
   - casual
   - multiplayer
@@ -31,7 +33,3 @@ cover: /static/games/covers/2644470.jpg
 ---
 ## Описание
 PICO PARK is back with all new levels! Play with 2-8 players locally or online in this co-op action-puzzle game!
-
-## Отзыв
-
-## Ссылки

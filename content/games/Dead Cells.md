@@ -12,7 +12,10 @@ last_played: 2025-01-25
 positive: 152909
 negative: 4726
 release_date: 2018-08-06
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - adventure
   - rogue-like
@@ -31,7 +34,3 @@ cover: /static/games/covers/588650.jpg
 ---
 ## Описание
 Dead Cells — это экшен-платформер и метроидвания с элементами рогалика. Вас ждет огромный, постоянно меняющийся замок... Если, конечно, вы сможете победить его стражей. Никаких сохранений. Убивайте, умирайте, учитесь и пробуйте снова.
-
-## Отзыв
-
-## Ссылки

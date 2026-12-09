@@ -12,7 +12,8 @@ last_played: 2016-10-28
 positive: 170923
 negative: 10027
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - open_world
   - rpg
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/72850.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

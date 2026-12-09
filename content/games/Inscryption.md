@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 23:28
-updated:
+created: 2025-05-19T23:28:00
+updated: 2026-12-09T07:23:00
 type: Game
-draft: true
+draft: false
 title: Inscryption
 aliases:
 category:
@@ -12,7 +12,10 @@ last_played: 2025-05-19
 positive: 132134
 negative: 4351
 release_date: 2021-10-19
-genre: Adventure, Indie, Strategy
+genre:
+  - Adventure
+  - Indie
+  - Strategy
 tags:
   - card_game
   - horror
@@ -20,14 +23,14 @@ tags:
   - puzzle
   - rogue-lite
   - story
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1092790.jpg
 ---
 ## Описание
 Inscryption – мрачное карточное приключение, в котором roguelike с составлением колод, головоломки в духе квест-комнат и психологический хоррор смешались в пропитанный кровью коктейль. А тайны написанного на картах еще мрачнее...
-
-## Отзыв
-
-## Ссылки

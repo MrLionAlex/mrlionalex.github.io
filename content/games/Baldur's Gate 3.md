@@ -12,7 +12,10 @@ last_played: 2026-07-17
 positive: 737260
 negative: 24290
 release_date: 2023-08-03
-genre: Adventure, RPG, Strategy
+genre:
+  - Adventure
+  - RPG
+  - Strategy
 tags:
   - rpg
   - character_customization

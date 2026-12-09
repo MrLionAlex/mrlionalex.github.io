@@ -12,7 +12,8 @@ last_played: 2024-08-12
 positive: 5108
 negative: 685
 release_date: 2022-11-17
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - fps
@@ -31,7 +32,3 @@ cover: /static/games/covers/2096610.jpg
 ---
 ## Описание
 В Crysis 3 Remastered вы сможете вновь пережить события классического боевика Crysis 3, оптимизированного для современных систем.
-
-## Отзыв
-
-## Ссылки

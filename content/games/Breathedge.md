@@ -12,7 +12,11 @@ last_played: 2025-08-03
 positive: 12319
 negative: 2615
 release_date: 2021-02-25
-genre: Action, Adventure, Indie, Simulation
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Simulation
 tags:
   - open_world_survival_craft
   - space
@@ -31,7 +35,3 @@ cover: /static/games/covers/738520.jpg
 ---
 ## Описание
 Погрузитесь в историю простого мужика с простыми потребностями, пытающегося выжить в пучинах открытого космоса. Исследуйте, стройте, пинайте трупы и тычьте во всё курицей.
-
-## Отзыв
-
-## Ссылки

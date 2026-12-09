@@ -21,7 +21,3 @@ cover: /static/games/covers/249050.jpg
 ---
 ## Описание
 Dungeon of the ENDLESS™ is a Rogue-Like Dungeon-Defense game, in which the player and their team of heroes must protect the generator of their crashed ship while exploring an ever-expanding dungeon, all while facing waves of monsters and special events as they try to find their way out...
-
-## Отзыв
-
-## Ссылки

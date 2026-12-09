@@ -12,7 +12,8 @@ last_played: 2025-02-28
 positive: 343287
 negative: 9772
 release_date: 2018-12-17
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - tower_defense
   - strategy
@@ -31,7 +32,3 @@ cover: /static/games/covers/960090.jpg
 ---
 ## Описание
 Игра-боевик в стиле «оборона крепости»
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,8 @@ last_played: 2022-01-02
 positive: 795823
 negative: 111382
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - cyberpunk
   - open_world
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/1091500.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

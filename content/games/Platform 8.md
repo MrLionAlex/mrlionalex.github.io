@@ -12,7 +12,10 @@ last_played: 2024-06-14
 positive: 1725
 negative: 249
 release_date: 2024-05-31
-genre: Adventure, Indie, Simulation
+genre:
+  - Adventure
+  - Indie
+  - Simulation
 tags:
   - psychological_horror
   - adventure
@@ -31,7 +34,3 @@ cover: /static/games/covers/2903560.jpg
 ---
 ## Описание
 You are trapped on a train that runs forever. Keep an eye out for anomalies and find a way out.
-
-## Отзыв
-
-## Ссылки

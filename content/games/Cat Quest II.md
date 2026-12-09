@@ -12,7 +12,11 @@ last_played: 2024-04-28
 positive: 6092
 negative: 273
 release_date: 2019-09-24
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - adventure
   - exploration
@@ -31,7 +35,3 @@ cover: /static/games/covers/914710.jpg
 ---
 ## Описание
 На волне успеха теперь уже всем известного CAT QUEST разработчики – The Gentlebros – возвращаются в Фелингард, добавив еще больше взрывных заклинаний, еще больше вариантов оружия, великолепную механику смены персонажа и совместную локальную игру!
-
-## Отзыв
-
-## Ссылки

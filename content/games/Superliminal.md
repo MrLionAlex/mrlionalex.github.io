@@ -12,7 +12,9 @@ last_played: 2024-11-03
 positive: 27292
 negative: 1507
 release_date: 2020-11-05
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - puzzle
   - first-person
@@ -31,7 +33,3 @@ cover: /static/games/covers/1049410.jpg
 ---
 ## Описание
 Восприятие – это реальность. В этой умопомрачительной головоломке от первого лица вам предстоит сбежать из сюрреалистического мира снов, решая невозможные загадки при помощи перспективы.
-
-## Отзыв
-
-## Ссылки

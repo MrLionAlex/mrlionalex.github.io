@@ -12,7 +12,8 @@ last_played: 2024-06-11
 positive: 172041
 negative: 15998
 release_date: 2020-03-20
-genre: Action
+genre:
+  - Action
 tags:
   - gore
   - fps

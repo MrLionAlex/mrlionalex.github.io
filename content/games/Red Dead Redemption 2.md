@@ -12,7 +12,9 @@ last_played: 2022-07-06
 positive: 798350
 negative: 63791
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - open_world
   - story_rich
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/1174180.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

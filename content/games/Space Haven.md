@@ -12,7 +12,11 @@ last_played: 2025-04-25
 positive: 7778
 negative: 1231
 release_date: 2026-05-13
-genre: Indie, RPG, Simulation, Strategy
+genre:
+  - Indie
+  - RPG
+  - Simulation
+  - Strategy
 tags:
   - base-building
   - space
@@ -31,7 +35,3 @@ cover: /static/games/covers/979110.jpg
 ---
 ## Описание
 Соберите команду и отправляйтесь в космос на поиски нового дома. Стройте космические корабли, заботьтесь об оптимизации экосистемы, следите за нуждами экипажа и исследуйте Вселенную в этом симуляторе космической колонии!
-
-## Отзыв
-
-## Ссылки

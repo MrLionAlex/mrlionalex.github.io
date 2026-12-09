@@ -12,7 +12,8 @@ last_played: 2020-12-30
 positive: 264587
 negative: 15717
 release_date: 2016-04-11
-genre: Action
+genre:
+  - Action
 tags:
   - souls-like
   - dark_fantasy
@@ -31,7 +32,3 @@ cover: /static/games/covers/374320.jpg
 ---
 ## Описание
 Dark Souls продолжит испытывать игроков на прочность в новой главе знаменитой серии, собравшей множество наград и определившей лицо жанра. Соберитесь с духом и погрузитесь во тьму!
-
-## Отзыв
-
-## Ссылки

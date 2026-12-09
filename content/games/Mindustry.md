@@ -12,7 +12,8 @@ last_played: 2023-10-05
 positive: 24085
 negative: 1060
 release_date: 2019-09-26
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - automation
   - base-building
@@ -31,7 +32,3 @@ cover: /static/games/covers/1127400.jpg
 ---
 ## Описание
 Безграничная игра в жанре «башенная защита» с упором на управление ресурсами.
-
-## Отзыв
-
-## Ссылки

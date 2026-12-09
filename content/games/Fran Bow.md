@@ -12,7 +12,9 @@ last_played: 2017-06-26
 positive: 20452
 negative: 532
 release_date: 2015-08-27
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - point_and_click
   - story
@@ -29,7 +31,3 @@ cover: /static/games/covers/362680.jpg
 ---
 ## Описание
 Fran Bow is a creepy adventure game that tells the story of Fran, a young girl struggling with a mental disorder and an unfair destiny.
-
-## Отзыв
-
-## Ссылки

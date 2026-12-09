@@ -12,7 +12,9 @@ last_played: 2020-01-03
 positive: 12011
 negative: 867
 release_date: 2018-01-22
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - cyberpunk
   - pixel_graphics
@@ -31,7 +33,3 @@ cover: /static/games/covers/589780.jpg
 ---
 ## Описание
 The Red Strings Club — киберпанковая история о судьбе и счастье, в которой вам предстоит заняться гончарным и барменским делом, а также подделывать голоса людей по телефону, чтобы не дать свершиться преступным планам корпорации.
-
-## Отзыв
-
-## Ссылки

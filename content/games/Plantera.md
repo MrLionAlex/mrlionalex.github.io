@@ -12,7 +12,10 @@ last_played: 2018-12-01
 positive: 5131
 negative: 654
 release_date: 2016-01-28
-genre: Casual, Indie, Simulation
+genre:
+  - Casual
+  - Indie
+  - Simulation
 tags:
   - clicker
   - idler
@@ -31,7 +34,3 @@ cover: /static/games/covers/421040.jpg
 ---
 ## Описание
 В Plantera вы создаёте собственный сад и наблюдаете, как он наполняется новыми растениями, кустами, деревьями и животными. Расширяя сад, вы привлекаете помощников — круглых синих существ, которые помогают собирать ресурсы и урожай.
-
-## Отзыв
-
-## Ссылки

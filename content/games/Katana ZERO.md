@@ -12,7 +12,9 @@ last_played: 2019-06-30
 positive: 65341
 negative: 1359
 release_date: 2019-04-18
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - pixel_graphics
   - action
@@ -31,7 +33,3 @@ cover: /static/games/covers/460950.jpg
 ---
 ## Описание
 Katana ZERO представляет из себя ураганный неонуарный экшн-платформер с мгновенной смертью. Рубите, уворачивайтесь и управляйте временем, разгадывая секреты собственного прошлого.
-
-## Отзыв
-
-## Ссылки

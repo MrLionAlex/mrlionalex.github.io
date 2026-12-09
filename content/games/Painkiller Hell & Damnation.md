@@ -12,7 +12,8 @@ last_played: 2022-07-10
 positive: 2329
 negative: 628
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - fps
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/214870.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

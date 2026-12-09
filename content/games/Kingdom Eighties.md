@@ -12,7 +12,9 @@ last_played: 2025-04-13
 positive: 2169
 negative: 769
 release_date: 2023-06-26
-genre: Action, Strategy
+genre:
+  - Action
+  - Strategy
 tags:
   - exploration
   - side_scroller
@@ -31,7 +33,3 @@ cover: /static/games/covers/1956040.jpg
 ---
 ## Описание
 Kingdom Eighties – новый сюжет в серии микростратегий Kingdom. Продумайте план, обустройте базу, соберите друзей на защиту родного города от орд Жадности и узнайте больше о семейных тайнах в этом крутейшем приключении!
-
-## Отзыв
-
-## Ссылки

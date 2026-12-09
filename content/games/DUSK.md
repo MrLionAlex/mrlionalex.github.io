@@ -12,7 +12,9 @@ last_played: 2023-01-04
 positive: 21548
 negative: 653
 release_date: 2018-12-10
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - boomer_shooter
   - fps
@@ -31,7 +33,3 @@ cover: /static/games/covers/519860.jpg
 ---
 ## Описание
 Battle through an onslaught of mystical backwater cultists, possessed militants &amp; even darker forces as you attempt to discover just what lurks beneath the Earth in this retro FPS inspired by the '90s legends.
-
-## Отзыв
-
-## Ссылки

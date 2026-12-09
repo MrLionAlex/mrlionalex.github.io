@@ -12,7 +12,9 @@ last_played: 2026-07-07
 positive: 388035
 negative: 5012
 release_date: 2011-04-18
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - platformer
   - puzzle

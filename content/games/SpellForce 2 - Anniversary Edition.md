@@ -12,7 +12,9 @@ last_played: 2023-11-11
 positive: 786
 negative: 274
 release_date: 
-genre: RPG, Strategy
+genre:
+  - RPG
+  - Strategy
 tags:
   - rpg
   - strategy
@@ -28,7 +30,3 @@ cover: /static/games/covers/39550.jpg
 ---
 ## Описание
 SpellForce 2 - Anniversary Edition presents the award-winning SpellForce saga hits: &quot;SpellForce 2 – Shadow Wars&quot; and the add-on &quot;SpellForce 2 – Dragon Storm&quot; for a spectacular game experience!
-
-## Отзыв
-
-## Ссылки

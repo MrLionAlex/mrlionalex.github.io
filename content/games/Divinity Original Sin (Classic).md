@@ -12,7 +12,11 @@ last_played: 2015-08-09
 positive: 10798
 negative: 987
 release_date: 2014-06-30
-genre: Adventure, Indie, RPG, Strategy
+genre:
+  - Adventure
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - rpg
   - turn-based
@@ -31,7 +35,3 @@ cover: /static/games/covers/230230.jpg
 ---
 ## Описание
 Divinity: Original Sin – это новая RPG в духе старой школы. Здесь можно обсуждать свои решения с напарниками; сражаться в тактических пошаговых боях; исследовать огромный открытый мир и взаимодействовать с любыми предметами и персонажами.
-
-## Отзыв
-
-## Ссылки

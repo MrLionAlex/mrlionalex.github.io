@@ -12,7 +12,9 @@ last_played: 2021-07-04
 positive: 21943
 negative: 6361
 release_date: 2018-09-25
-genre: Adventure, RPG
+genre:
+  - Adventure
+  - RPG
 tags:
   - rpg
   - party-based_rpg
@@ -31,7 +33,3 @@ cover: /static/games/covers/640820.jpg
 ---
 ## Описание
 Первая изометрическая партийная ролевая игра во вселенной Pathfinder. Насладитесь классическим игровым процессом, вдохновлённым такими играми, как Baldur's Gate и Neverwinter Nights. Исследуйте земли, завоюйте их и сделайте своим королевством!
-
-## Отзыв
-
-## Ссылки

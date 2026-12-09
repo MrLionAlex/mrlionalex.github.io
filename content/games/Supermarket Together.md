@@ -12,7 +12,11 @@ last_played: 2024-10-07
 positive: 95807
 negative: 5766
 release_date: 2024-08-09
-genre: Casual, Indie, Simulation, Free To Play
+genre:
+  - Casual
+  - Indie
+  - Simulation
+  - Free To Play
 tags:
   - simulation
   - online_co-op
@@ -31,7 +35,3 @@ cover: /static/games/covers/2709570.jpg
 ---
 ## Описание
 Многопользовательский супермаркет бесплатно прибыл в ваш район! Заполните свое торговое пространство, откройте льготы и франшизы, наймите сотрудников или преследуйте надоедливых воров. Чем больше игроков, тем больше действий!
-
-## Отзыв
-
-## Ссылки

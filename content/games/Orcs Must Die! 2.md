@@ -12,7 +12,12 @@ last_played: 2023-04-22
 positive: 11917
 negative: 1028
 release_date: 2012-07-30
-genre: Action, Adventure, Indie, RPG, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - tower_defense
   - co-op
@@ -31,7 +36,3 @@ cover: /static/games/covers/201790.jpg
 ---
 ## Описание
 Are We There Yeti? уже доступна! Доставайте свои варежки, ведь боевые маги и волшебницы уже готовы защитить крепости великого снежного севера!
-
-## Отзыв
-
-## Ссылки

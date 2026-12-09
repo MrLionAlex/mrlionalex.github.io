@@ -12,7 +12,9 @@ last_played: 2020-08-06
 positive: 1894
 negative: 328
 release_date: 
-genre: Action, RPG
+genre:
+  - Action
+  - RPG
 tags:
   - rpg
   - hack_and_slash
@@ -29,7 +31,3 @@ rating:
 platform:
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

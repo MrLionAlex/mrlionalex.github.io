@@ -12,7 +12,10 @@ last_played: 2024-04-29
 positive: 7846
 negative: 548
 release_date: 2023-11-29
-genre: Adventure, Indie, Simulation
+genre:
+  - Adventure
+  - Indie
+  - Simulation
 tags:
   - psychological_horror
   - walking_simulator
@@ -31,7 +34,3 @@ cover: /static/games/covers/2653790.jpg
 ---
 ## Описание
 You are trapped in an endless underground passageway. Observe your surroundings carefully to reach &quot;The Exit 8&quot;.
-
-## Отзыв
-
-## Ссылки

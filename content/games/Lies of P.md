@@ -12,7 +12,10 @@ last_played: 2026-09-22
 positive: 54632
 negative: 5076
 release_date: 2023-09-18
-genre: Action, Adventure, RPG
+genre:
+  - Action
+  - Adventure
+  - RPG
 tags:
   - souls-like
   - dark_fantasy

@@ -12,7 +12,13 @@ last_played: 2024-06-27
 positive: 62434
 negative: 4980
 release_date: 
-genre: Action, Adventure, Casual, RPG, Simulation, Strategy
+genre:
+  - Action
+  - Adventure
+  - Casual
+  - RPG
+  - Simulation
+  - Strategy
 tags:
   - god_game
   - open_world
@@ -30,7 +36,3 @@ platform:
 cover: /static/games/covers/17390.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

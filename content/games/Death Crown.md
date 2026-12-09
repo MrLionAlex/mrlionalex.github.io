@@ -12,7 +12,9 @@ last_played: 2020-01-02
 positive: 497
 negative: 59
 release_date: 2019-08-23
-genre: Indie, Strategy
+genre:
+  - Indie
+  - Strategy
 tags:
   - wargame
   - pixel_graphics
@@ -31,7 +33,3 @@ cover: /static/games/covers/814530.jpg
 ---
 ## Описание
 Death Crown это минималистичная RTS в 1bit стиле, где Вам предстоит побыть самой Смертью, командовать ее легионами, и покарать королевство людей за самоуверенность.
-
-## Отзыв
-
-## Ссылки

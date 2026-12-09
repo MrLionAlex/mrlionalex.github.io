@@ -12,7 +12,8 @@ last_played: 2025-05-25
 positive: 1571
 negative: 52
 release_date: 2018-02-13
-genre: Indie
+genre:
+  - Indie
 tags:
   - indie
   - local_co-op
@@ -31,7 +32,3 @@ cover: /static/games/covers/791470.jpg
 ---
 ## Описание
 DYO - Это кооперативный платформер для одного или двух игроков, в котором возможно перемещаться из одного сплитскрина в другой.
-
-## Отзыв
-
-## Ссылки

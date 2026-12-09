@@ -12,7 +12,9 @@ last_played: 2025-12-02
 positive: 93740
 negative: 3858
 release_date: 2017-09-30
-genre: Audio Production, Utilities
+genre:
+  - Audio Production
+  - Utilities
 tags:
   - utilities
   - audio_production
@@ -31,7 +33,3 @@ cover: /static/games/covers/629520.jpg
 ---
 ## Описание
 Качественное воспроизведение звуков в голосовых чатах (используется цифровое преобразование). Добавляйте звуки и музыку к микрофонному сигналу, чтобы их слышали и другие.
-
-## Отзыв
-
-## Ссылки

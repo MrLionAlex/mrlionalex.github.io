@@ -12,7 +12,10 @@ last_played: 2019-03-08
 positive: 59085
 negative: 1073
 release_date: 2016-12-08
-genre: Adventure, Casual, Indie
+genre:
+  - Adventure
+  - Casual
+  - Indie
 tags:
   - story_rich
   - pixel_graphics
@@ -31,7 +34,3 @@ cover: /static/games/covers/420530.jpg
 ---
 ## Описание
 OneShot – это сюрреалистическая приключенческая игра-головоломка с видом сверху и уникальными игровыми возможностями. Вам предстоит провести ребенка по загадочному миру с целью возродить давно погибшее солнце. Мир знает о вашем существовании.
-
-## Отзыв
-
-## Ссылки

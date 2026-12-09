@@ -12,7 +12,9 @@ last_played: 2018-01-07
 positive: 36068
 negative: 2004
 release_date: 
-genre: Action, RPG
+genre:
+  - Action
+  - RPG
 tags:
   - atmospheric
   - post-apocalyptic
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/4500.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

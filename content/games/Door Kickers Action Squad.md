@@ -12,7 +12,12 @@ last_played: 2024-12-01
 positive: 9617
 negative: 522
 release_date: 2018-09-10
-genre: Action, Casual, Indie, Simulation, Strategy
+genre:
+  - Action
+  - Casual
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - 2d_platformer
   - pixel_graphics
@@ -31,7 +36,3 @@ cover: /static/games/covers/686200.jpg
 ---
 ## Описание
 Спасайте заложников, обезвреживайте бомбы и становитесь настоящими героями в этом олдскульном 2D-экшне с ретро-графикой и атмосферой ностальгии. Включает в себя Сетевой и локальный кооператив.
-
-## Отзыв
-
-## Ссылки

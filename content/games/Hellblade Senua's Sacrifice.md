@@ -12,7 +12,10 @@ last_played: 2023-10-14
 positive: 60384
 negative: 6664
 release_date: 2017-08-08
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - atmospheric
   - psychological

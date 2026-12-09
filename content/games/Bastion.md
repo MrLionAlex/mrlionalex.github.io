@@ -12,7 +12,10 @@ last_played: 2013-07-14
 positive: 26855
 negative: 1412
 release_date: 2011-08-16
-genre: Action, Indie, RPG
+genre:
+  - Action
+  - Indie
+  - RPG
 tags:
   - great_soundtrack
   - indie
@@ -31,7 +34,3 @@ cover: /static/games/covers/107100.jpg
 ---
 ## Описание
 Откройте секреты Бедствия, таинственной катастрофы, разделившей мир на части.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2025-05-06
 positive: 121958
 negative: 7447
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - adventure
   - action
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/391220.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

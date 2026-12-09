@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:33
-updated:
+---
+created: 2026-03-19T23:33:00
+updated: 2026-12-09T07:26:00
 type: Game
-draft: true
+draft: false
 title: The Mortuary Assistant
 aliases:
 category:
@@ -12,26 +12,24 @@ last_played: 2026-03-19
 positive: 6867
 negative: 579
 release_date: 2022-08-02
-genre: Adventure, Indie, Simulation
+genre:
+  - Indie
+  - Simulation
 tags:
   - horror
   - supernatural
   - demons
   - mystery
   - atmospheric
-  - surreal
   - simulation
-  - first-person
-  - singleplayer
-  - adventure
-status:
-rating:
+status: Пройдено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1295920.jpg
 ---
 ## Описание
 Alone with the dead... Embalm corpses, banish demons, save your soul.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,11 @@ last_played: 2025-10-22
 positive: 7021
 negative: 535
 release_date: 2022-09-23
-genre: Action, Adventure, Casual, Indie
+genre:
+  - Action
+  - Adventure
+  - Casual
+  - Indie
 tags:
   - boomer_shooter
   - fps
@@ -31,7 +35,3 @@ cover: /static/games/covers/964800.jpg
 ---
 ## Описание
 Prodeus — привычный шутер от первого лица, переосмысленный с помощью современных техник и технологий отрисовки. Качество ААА-игры, эстетика ретро и игровой процесс, заставляющий вспомнить технические ограничения старых компьютеров.
-
-## Отзыв
-
-## Ссылки

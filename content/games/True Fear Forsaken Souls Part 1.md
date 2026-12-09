@@ -12,7 +12,9 @@ last_played: 2023-11-22
 positive: 957
 negative: 83
 release_date: 2016-10-19
-genre: Adventure, Casual
+genre:
+  - Adventure
+  - Casual
 tags:
   - exploration
   - hidden_object
@@ -31,7 +33,3 @@ cover: /static/games/covers/440420.jpg
 ---
 ## Описание
 &quot;True Fear: Forsaken Souls” берет лучшее из арсенала психологического триллера. Кинематографические пассажи, загадки и сцены с поиском объектов проработаны с высочайшей тщательностью и погружены в мрачную атмосферу. Это первая часть трилогии.
-
-## Отзыв
-
-## Ссылки

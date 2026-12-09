@@ -12,7 +12,11 @@ last_played: 2020-11-13
 positive: 1011
 negative: 148
 release_date: 2019-10-10
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - violent
   - sexual_content
@@ -31,7 +35,3 @@ cover: /static/games/covers/669950.jpg
 ---
 ## Описание
 BDSM - первый сатирический экшн-РПГ, в котором ты сможешь поиграть за Лу, сына Сатаны! Бухай, мочи предателей, спасай Ад и вызволяй самую горячую дьяволицу из лап этих мерзких людишек и мегакорпораций!
-
-## Отзыв
-
-## Ссылки

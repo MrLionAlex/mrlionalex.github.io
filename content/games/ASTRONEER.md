@@ -12,7 +12,9 @@ last_played: 2024-03-14
 positive: 109802
 negative: 9565
 release_date: 2019-02-05
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - multiplayer
   - open_world_survival_craft
@@ -31,7 +33,3 @@ cover: /static/games/covers/361420.jpg
 ---
 ## Описание
 Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями.
-
-## Отзыв
-
-## Ссылки

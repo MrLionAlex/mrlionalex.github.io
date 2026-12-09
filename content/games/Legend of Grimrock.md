@@ -12,7 +12,10 @@ last_played: 2012-11-25
 positive: 4540
 negative: 328
 release_date: 2012-04-11
-genre: Adventure, Indie, RPG
+genre:
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - dungeon_crawler
   - rpg
@@ -30,7 +33,3 @@ platform:
 ---
 ## Описание
 Используйте Dungeon Editor, чтобы создавать совершенно новые приключения и испытания для игроков по всему миру.
-
-## Отзыв
-
-## Ссылки

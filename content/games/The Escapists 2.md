@@ -12,7 +12,10 @@ last_played: 2020-01-01
 positive: 24167
 negative: 2417
 release_date: 
-genre: Indie, Simulation, Strategy
+genre:
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - multiplayer
   - strategy
@@ -30,7 +33,3 @@ platform:
 cover: /static/games/covers/641990.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

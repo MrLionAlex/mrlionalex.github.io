@@ -12,7 +12,9 @@ last_played: 2024-08-05
 positive: 21098
 negative: 3104
 release_date: 2016-10-13
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - action
   - gore
@@ -31,7 +33,3 @@ cover: /static/games/covers/324800.jpg
 ---
 ## Описание
 Shadow Warrior 2 — потрясающее продолжение оригинального шутера от первого лица, созданное компанией Flying Wild Hog.
-
-## Отзыв
-
-## Ссылки

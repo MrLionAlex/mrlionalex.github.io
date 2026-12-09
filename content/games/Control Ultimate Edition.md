@@ -12,7 +12,9 @@ last_played: 2024-05-11
 positive: 46066
 negative: 7130
 release_date: 2020-08-27
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - action
   - supernatural
@@ -31,7 +33,3 @@ cover: /static/games/covers/870780.jpg
 ---
 ## Описание
 Полное издание игры CONTROL содержит основную игру и ранее выпущенные расширения «Основание» и «АМС» - в одном пакете по выгодной цене.
-
-## Отзыв
-
-## Ссылки

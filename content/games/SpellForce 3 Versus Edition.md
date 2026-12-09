@@ -12,7 +12,10 @@ last_played: 2024-08-04
 positive: 1132
 negative: 373
 release_date: 2020-11-03
-genre: RPG, Strategy, Free To Play
+genre:
+  - RPG
+  - Strategy
+  - Free To Play
 tags:
   - strategy
   - rpg
@@ -31,7 +34,3 @@ cover: /static/games/covers/1416260.jpg
 ---
 ## Описание
 Бесплатная SpellForce 3: Versus Edition предлагает вам выйти на поля сражений Эо и испытать свои навыки стратега, сразившись в реальном времени против компьютерных противников – или других игроков.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,11 @@ last_played: 2025-06-28
 positive: 13867
 negative: 559
 release_date: 2020-06-07
-genre: Casual, Indie, Simulation, Strategy
+genre:
+  - Casual
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - automation
   - base-building
@@ -31,7 +35,3 @@ cover: /static/games/covers/1318690.jpg
 ---
 ## Описание
 shapez — это минималистичная игра про строительство фабрик, в которой нужно добывать фигуры и обрабатывать их на конвейере. Адаптируйте производство для все более сложных фигур и расширяйте свою фабрику. Вас может остановить только ваше воображение!
-
-## Отзыв
-
-## Ссылки

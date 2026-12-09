@@ -12,7 +12,10 @@ last_played: 2026-07-24
 positive: 189075
 negative: 4738
 release_date: 2020-08-14
-genre: Indie, Simulation, Strategy
+genre:
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - automation
   - base-building
@@ -21,7 +24,7 @@ tags:
   - crafting
   - strategy
 status: Пройдено
-rating: 8
+rating: 9
 platform:
   - fullpc
   - kb

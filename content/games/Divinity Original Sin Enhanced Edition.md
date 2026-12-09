@@ -12,7 +12,11 @@ last_played: 2025-03-26
 positive: 24791
 negative: 3131
 release_date: 2015-10-27
-genre: Adventure, Indie, RPG, Strategy
+genre:
+  - Adventure
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - rpg
   - turn-based
@@ -31,7 +35,3 @@ cover: /static/games/covers/373420.jpg
 ---
 ## Описание
 Gather your party and get ready for the kick-ass new version of GameSpot's PC Game of the Year 2014. With hours of new content, new game modes, full voiceovers, split-screen multiplayer, and thousands of improvements, there's never been a better time to explore the epic world of Rivellon!
-
-## Отзыв
-
-## Ссылки

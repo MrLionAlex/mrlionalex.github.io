@@ -12,7 +12,12 @@ last_played: 2019-12-29
 positive: 24874
 negative: 12130
 release_date: 2014-01-29
-genre: Action, Adventure, Indie, Massively Multiplayer, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Massively Multiplayer
+  - RPG
 tags:
   - action_rpg
   - pixel_graphics
@@ -31,7 +36,3 @@ cover: /static/games/covers/269210.jpg
 ---
 ## Описание
 Hero Siege is a fast paced Pixel Art ARPG featuring an expansive roster of unique classes, deep build experimentation, and a player driven economy.
-
-## Отзыв
-
-## Ссылки

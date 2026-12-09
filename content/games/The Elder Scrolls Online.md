@@ -12,7 +12,11 @@ last_played: 2021-08-21
 positive: 110811
 negative: 23974
 release_date: 
-genre: Action, Adventure, Massively Multiplayer, RPG
+genre:
+  - Action
+  - Adventure
+  - Massively Multiplayer
+  - RPG
 tags:
   - rpg
   - mmorpg
@@ -30,7 +34,3 @@ platform:
 cover: /static/games/covers/306130.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

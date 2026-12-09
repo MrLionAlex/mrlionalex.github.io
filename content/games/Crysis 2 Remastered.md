@@ -12,7 +12,8 @@ last_played: 2024-08-10
 positive: 6022
 negative: 731
 release_date: 2022-11-17
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - fps
@@ -31,7 +32,3 @@ cover: /static/games/covers/2096600.jpg
 ---
 ## Описание
 В Crysis 2 Remastered вы сможете вновь окунуться в мир легендарного боевика Crysis 2, оптимизированный для современных систем.
-
-## Отзыв
-
-## Ссылки

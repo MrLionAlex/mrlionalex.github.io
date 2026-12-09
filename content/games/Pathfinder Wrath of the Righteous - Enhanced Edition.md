@@ -12,7 +12,12 @@ last_played: 2023-07-30
 positive: 28829
 negative: 5905
 release_date: 2021-09-02
-genre: Action, Adventure, Indie, RPG, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - rpg
   - choices_matter
@@ -31,7 +36,3 @@ cover: /static/games/covers/1184370.jpg
 ---
 ## Описание
 Исследуйте захваченный демонами мир в новой эпической ролевой игре от создателей культовой Pathfinder: Kingmaker. Познайте суть добра и зла, узнайте истинную цену власти и станьте Мифическим Героем, способным на подвиги, превосходящие ожидания смертных.
-
-## Отзыв
-
-## Ссылки

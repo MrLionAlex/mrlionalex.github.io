@@ -12,7 +12,9 @@ last_played: 2019-06-12
 positive: 15150
 negative: 2546
 release_date: 
-genre: Action, RPG
+genre:
+  - Action
+  - RPG
 tags:
   - open_world
   - atmospheric
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/20510.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

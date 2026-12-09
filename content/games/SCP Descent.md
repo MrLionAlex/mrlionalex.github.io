@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:47
-updated:
+---
+created: 2024-06-12T23:47:00
+updated: 2026-12-09T07:08:00
 type: Game
-draft: true
+draft: false
 title: "SCP: Descent"
 aliases:
 category:
@@ -12,26 +12,20 @@ last_played: 2024-06-12
 positive: 54
 negative: 44
 release_date: 2024-03-20
-genre: Indie
+genre:
+  - Indie
 tags:
   - horror
   - puzzle
-  - lovecraftian
-  - 1980s
   - atmospheric
-  - 3d
-  - action
-  - first-person
-  - realistic
-  - conspiracy
-status:
-rating:
+status: Пройдено
+rating: 3
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/2757220.jpg
 ---
 ## Описание
 Inspired by SCP-087, step into the shoes of an unfortunate student long before the stairwell became legend. Follow the clues left by those who came before, your only choice is to descend.
-
-## Отзыв
-
-## Ссылки

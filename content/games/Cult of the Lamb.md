@@ -12,7 +12,11 @@ last_played: 2024-12-29
 positive: 108825
 negative: 4770
 release_date: 2022-08-11
-genre: Action, Adventure, Indie, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Strategy
 tags:
   - base-building
   - co-op

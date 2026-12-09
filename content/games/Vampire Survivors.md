@@ -12,7 +12,11 @@ last_played: 2022-12-13
 positive: 248763
 negative: 4162
 release_date: 2022-10-20
-genre: Action, Casual, Indie, RPG
+genre:
+  - Action
+  - Casual
+  - Indie
+  - RPG
 tags:
   - action_roguelike
   - bullet_hell
@@ -31,7 +35,3 @@ cover: /static/games/covers/1794680.jpg
 ---
 ## Описание
 Пачками косить порождений ночи и дожить до рассвета! Vampire Survivors — казуальная игра в стиле готического хоррора с элементами упрощенного рогалика. Здесь каждое ваше решение может вызвать лавину последствий для орд монстров, с которыми вам предстоит столкнуться.
-
-## Отзыв
-
-## Ссылки

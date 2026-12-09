@@ -12,7 +12,8 @@ last_played: 2014-07-30
 positive: 37715
 negative: 2797
 release_date: 
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - turn-based_strategy
   - tactical
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/200510.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

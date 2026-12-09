@@ -12,7 +12,9 @@ last_played: 2021-07-12
 positive: 8312
 negative: 394
 release_date: 2013-10-21
-genre: Simulation, Strategy
+genre:
+  - Simulation
+  - Strategy
 tags:
   - real_time_tactics
   - city_builder
@@ -31,7 +33,3 @@ cover: /static/games/covers/40950.jpg
 ---
 ## Описание
 Stronghold HD, являясь самым знаменитым замковым симулятором, позволит вам строить и разрушать исторические замки. Начните средневековую войну против ИИ и в онлайне с 8 игроками.
-
-## Отзыв
-
-## Ссылки

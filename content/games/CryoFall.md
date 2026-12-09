@@ -12,7 +12,14 @@ last_played: 2023-06-24
 positive: 4856
 negative: 1311
 release_date: 2021-04-29
-genre: Action, Adventure, Indie, Massively Multiplayer, RPG, Simulation, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Massively Multiplayer
+  - RPG
+  - Simulation
+  - Strategy
 tags:
   - colony_sim
   - crafting
@@ -31,7 +38,3 @@ cover: /static/games/covers/829590.jpg
 ---
 ## Описание
 CryoFall — это симулятор выживания в жанре научной фантастики, который перенесет вас на затерянную планету в далеком будущем. Исследуйте мир, развивайте технологии, торговлю, промышленность, сельское хозяйство и многое другое!
-
-## Отзыв
-
-## Ссылки

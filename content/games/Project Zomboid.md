@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:36
-updated:
+---
+created: 2023-06-07T07:36:00
+updated: 2026-12-09T07:09:00
 type: Game
-draft: true
+draft: false
 title: Project Zomboid
 aliases:
 category:
@@ -12,26 +12,27 @@ last_played: 2023-06-07
 positive: 352594
 negative: 21573
 release_date: 2013-11-08
-genre: Indie, RPG, Simulation, Early Access
+genre:
+  - Indie
+  - RPG
+  - Simulation
+  - Early Access
 tags:
   - survival
   - zombies
   - open_world
   - multiplayer
-  - open_world_survival_craft
   - sandbox
   - post-apocalyptic
   - co-op
   - crafting
-  - building
-status:
-rating:
+status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/108600.jpg
 ---
 ## Описание
 Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite..
-
-## Отзыв
-
-## Ссылки

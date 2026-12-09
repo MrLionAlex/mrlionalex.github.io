@@ -12,7 +12,8 @@ last_played: 2026-04-08
 positive: 77987
 negative: 14416
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - zombies
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/952060.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,8 @@ last_played: 2013-12-21
 positive: 17278
 negative: 1412
 release_date: 2011-09-05
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - third-person_shooter
@@ -31,7 +32,3 @@ cover: /static/games/covers/55150.jpg
 ---
 ## Описание
 В игре Warhammer 40,000 Space Marine вам отводится роль капитана Титуса, космодесантника ордена Ультрамаринов, закаленного в огне бесчисленных сражений.
-
-## Отзыв
-
-## Ссылки

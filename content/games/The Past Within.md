@@ -12,7 +12,9 @@ last_played: 2023-05-02
 positive: 13996
 negative: 804
 release_date: 2022-11-02
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - co-op
   - puzzle
@@ -31,7 +33,3 @@ cover: /static/games/covers/1515210.jpg
 ---
 ## Описание
 The Past Within — новый кооперативный опыт от Rusty Lake! Играйте вместе с надежным человеком: один будет в Прошлом, другой — в Будущем. Изучайте окружение и передавайте информацию партнеру. Решайте головоломки и раскройте план Альберта Вандербума.
-
-## Отзыв
-
-## Ссылки

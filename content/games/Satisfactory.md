@@ -12,7 +12,11 @@ last_played: 2023-07-02
 positive: 231297
 negative: 6295
 release_date: 2024-09-10
-genre: Adventure, Indie, Simulation, Strategy
+genre:
+  - Adventure
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - base-building
   - automation
@@ -31,7 +35,3 @@ cover: /static/games/covers/526870.jpg
 ---
 ## Описание
 Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!
-
-## Отзыв
-
-## Ссылки

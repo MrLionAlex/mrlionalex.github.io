@@ -21,7 +21,3 @@ cover: /static/games/covers/2334730.jpg
 ---
 ## Описание
 Descend the nether in search of Death himself! Choose from God-given powers to slay his hordes of minions. Unlock new heroes, collect powerful items and create game-breaking synergies in this roguelite hack and slash survivors game.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2022-12-19
 positive: 1104
 negative: 277
 release_date: 2012-11-16
-genre: RPG, Strategy
+genre:
+  - RPG
+  - Strategy
 tags:
   - strategy
   - rpg
@@ -31,7 +33,3 @@ cover: /static/games/covers/215930.jpg
 ---
 ## Описание
 Even if the regime is totally inept and corrupt, don't suppose for a moment that you as the liberator will be greeted with open arms.JAGGED ALLIANCE 2: WILDFIRE brings you back to Arulco. The population is being terrorized by a reckless army; in the meantime the main export goods are drugs.
-
-## Отзыв
-
-## Ссылки
