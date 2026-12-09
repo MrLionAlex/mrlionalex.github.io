@@ -17,21 +17,16 @@ genre:
   - Indie
   - Simulation
 tags:
-  - multiplayer
   - dark
   - gambling
   - horror
-  - first-person
-  - strategy
-  - singleplayer
   - indie
   - psychological
-  - 3d
 status: Пройдено
 rating: 5
 platform:
-  - pc
   - tv
+  - pc
   - controller
 cover: /static/games/covers/2835570.jpg
 ---

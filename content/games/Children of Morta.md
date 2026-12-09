@@ -28,8 +28,8 @@ tags:
 status: Пройдено
 rating: 5
 platform:
-  - pc
   - tv
+  - pc
   - controller
   - co-op
 cover: /static/games/covers/330020.jpg
