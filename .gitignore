@@ -1,0 +1,15 @@
+# Зависимости (ставятся через npm ci)
+node_modules/
+
+# Сгенерированный сайт (собирается в CI при деплое на GitHub Pages)
+public/
+
+# Кэш сборки Quartz
+.quartz-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Логи
+npm-debug.log*
+yarn-error.log*
