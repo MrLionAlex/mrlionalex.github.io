@@ -12,7 +12,8 @@ last_played: 2026-03-05
 positive: 18448
 negative: 3318
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - horror
   - survival_horror
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/268050.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

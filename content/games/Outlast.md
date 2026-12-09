@@ -12,7 +12,10 @@ last_played: 2019-03-16
 positive: 103574
 negative: 3481
 release_date: 2013-09-04
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - horror
   - first-person
@@ -31,7 +34,3 @@ cover: /static/games/covers/238320.jpg
 ---
 ## Описание
 Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.
-
-## Отзыв
-
-## Ссылки

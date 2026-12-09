@@ -12,7 +12,11 @@ last_played: 2026-08-24
 positive: 19238
 negative: 1486
 release_date: 2021-07-20
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - souls-like
   - cute

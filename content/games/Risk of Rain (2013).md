@@ -12,7 +12,10 @@ last_played: 2019-11-04
 positive: 19329
 negative: 1453
 release_date: 
-genre: Action, Indie, RPG
+genre:
+  - Action
+  - Indie
+  - RPG
 tags:
   - action_roguelike
   - rogue-like
@@ -30,7 +33,3 @@ platform:
 cover: /static/games/covers/248820.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

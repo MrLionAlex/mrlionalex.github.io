@@ -12,7 +12,14 @@ last_played: 2021-04-10
 positive: 55732
 negative: 6483
 release_date: 2015-05-13
-genre: Adventure, Casual, Indie, RPG, Simulation, Strategy, Free To Play
+genre:
+  - Adventure
+  - Casual
+  - Indie
+  - RPG
+  - Simulation
+  - Strategy
+  - Free To Play
 tags:
   - incremental
   - idler
@@ -31,7 +38,3 @@ cover: /static/games/covers/363970.jpg
 ---
 ## Описание
 Знаете, что такое квадриллион урона в секунду? Отправляйтесь в путешествие, и узнаете!
-
-## Отзыв
-
-## Ссылки

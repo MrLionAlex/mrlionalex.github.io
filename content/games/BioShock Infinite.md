@@ -12,7 +12,8 @@ last_played: 2021-06-11
 positive: 102829
 negative: 7217
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - action
   - shooter

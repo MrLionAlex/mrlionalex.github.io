@@ -12,7 +12,10 @@ last_played: 2014-03-02
 positive: 2190
 negative: 313
 release_date: 2009-12-10
-genre: Adventure, Casual, Indie
+genre:
+  - Adventure
+  - Casual
+  - Indie
 tags:
   - point_and_click
   - exploration
@@ -27,7 +30,3 @@ cover: /static/games/covers/40720.jpg
 ---
 ## Описание
 Samorost 2 — это милая сюрреалистическая история о космическом путешествии Гнома, чью собаку похитили злобные инопланетяне. Посетите удивительные места, познакомьтесь с их странными обитателями и спасите песика — все под изумительную музыку Томаша Дворжака (Floex).
-
-## Отзыв
-
-## Ссылки

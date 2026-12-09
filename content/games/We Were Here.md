@@ -12,7 +12,11 @@ last_played: 2023-05-08
 positive: 29995
 negative: 3662
 release_date: 2017-02-03
-genre: Action, Adventure, Indie, Free To Play
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Free To Play
 tags:
   - free_to_play
   - co-op
@@ -31,7 +35,3 @@ cover: /static/games/covers/582500.jpg
 ---
 ## Описание
 Вы заблудились в ледяной пустоши и оказались в заброшенном замке без своего спутника. Единственное, что у вас осталось, — это рация и знакомый голос в ней. Сможете ли вы вдвоем вовремя найти выход?
-
-## Отзыв
-
-## Ссылки

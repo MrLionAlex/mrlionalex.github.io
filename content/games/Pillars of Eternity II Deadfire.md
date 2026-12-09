@@ -12,7 +12,8 @@ last_played: 2020-03-03
 positive: 12896
 negative: 1842
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - rpg
   - party-based_rpg
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/560130.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

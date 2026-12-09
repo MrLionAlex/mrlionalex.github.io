@@ -12,7 +12,11 @@ last_played: 2024-05-22
 positive: 932
 negative: 259
 release_date: 2024-03-27
-genre: Adventure, Indie, Simulation, Strategy
+genre:
+  - Adventure
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - tower_defense
   - strategy
@@ -31,7 +35,3 @@ cover: /static/games/covers/2277320.jpg
 ---
 ## Описание
 Словно мертвец, оживлённый тёмной магией, симулятор некроманта возвращается! Даруйте мертвецам способность перелетать горы и переплывать реки, исследуйте генерируемый мир ночью и отбивайтесь от орд врагов днём. Начните, хм… новую жизнь.
-
-## Отзыв
-
-## Ссылки

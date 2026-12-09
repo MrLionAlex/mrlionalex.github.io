@@ -12,7 +12,9 @@ last_played: 2024-03-02
 positive: 11891
 negative: 782
 release_date: 2017-10-13
-genre: Simulation, Strategy
+genre:
+  - Simulation
+  - Strategy
 tags:
   - strategy
   - villain_protagonist
@@ -31,7 +33,3 @@ cover: /static/games/covers/493900.jpg
 ---
 ## Описание
 Наконец-то Лорду Подземелья удалось объединить под своим началом все силы тьмы и основать империю зла. Пришло время сделать следующий шаг – расширить границы своих владений!
-
-## Отзыв
-
-## Ссылки

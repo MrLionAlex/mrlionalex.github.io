@@ -12,7 +12,12 @@ last_played: 2024-05-25
 positive: 78994
 negative: 8463
 release_date: 2016-07-22
-genre: Action, Adventure, Casual, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Casual
+  - Indie
+  - RPG
 tags:
   - open_world_survival_craft
   - sandbox
@@ -31,7 +36,3 @@ cover: /static/games/covers/211820.jpg
 ---
 ## Описание
 You’ve fled your home, only to find yourself lost in space with a damaged ship. Your only option is to beam down to the planet below, repair your ship and set off to explore the universe...
-
-## Отзыв
-
-## Ссылки

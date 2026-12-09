@@ -20,7 +20,3 @@ platform:
 ---
 ## Описание
 Librarian: Tidy Up the Arcane Library! is a single-player simulation. You need return scattered books to proper places in an Arcane Library. As completed rows of bookshelves, you can learn ability to improve your efficiency. Use your skills and strategies to shelve 3,072 books as quick as you can.
-
-## Отзыв
-
-## Ссылки

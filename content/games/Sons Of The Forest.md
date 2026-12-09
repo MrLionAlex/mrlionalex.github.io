@@ -12,7 +12,9 @@ last_played: 2026-11-06
 positive: 256869
 negative: 32941
 release_date: 2024-02-22
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - survival
   - open_world

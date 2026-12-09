@@ -12,7 +12,8 @@ last_played: 2022-11-29
 positive: 239611
 negative: 38098
 release_date: 
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - strategy
   - turn-based_strategy
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/289070.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

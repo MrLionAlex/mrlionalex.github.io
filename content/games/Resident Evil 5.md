@@ -12,7 +12,9 @@ last_played: 2026-08-16
 positive: 43708
 negative: 6262
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - co-op
   - action
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/21690.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

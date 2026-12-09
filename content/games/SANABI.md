@@ -12,7 +12,10 @@ last_played: 2026-04-26
 positive: 41051
 negative: 1162
 release_date: 2023-11-08
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - pixel_graphics
   - story_rich
@@ -31,7 +34,3 @@ cover: /static/games/covers/1562700.jpg
 ---
 ## Описание
 SANABI — это увлекательный экшен-платформер, действие которого разворачивается в антиутопическом мире. Вы — легендарный ветеран с механической рукой, которая поможет прыгать с утесов и небоскребов, уворачиваться от пуль и побеждать противников.
-
-## Отзыв
-
-## Ссылки

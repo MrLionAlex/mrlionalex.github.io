@@ -12,7 +12,10 @@ last_played: 2017-05-03
 positive: 17996
 negative: 2191
 release_date: 2016-05-17
-genre: Action, Indie, RPG
+genre:
+  - Action
+  - Indie
+  - RPG
 tags:
   - souls-like
   - metroidvania
@@ -31,7 +34,3 @@ cover: /static/games/covers/283640.jpg
 ---
 ## Описание
 Explore a haunting, punishing island in this stylized 2D action RPG. Salt and Sanctuary combines fast and brutal 2D combat with richly developed RPG mechanics in a cursed realm of forgotten cities, blood-soaked dungeons, and desecrated monuments.
-
-## Отзыв
-
-## Ссылки

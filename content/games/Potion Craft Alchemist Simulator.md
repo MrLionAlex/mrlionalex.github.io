@@ -12,7 +12,9 @@ last_played: 2024-12-13
 positive: 35656
 negative: 2734
 release_date: 2022-12-13
-genre: Indie, Simulation
+genre:
+  - Indie
+  - Simulation
 tags:
   - crafting
   - singleplayer
@@ -31,7 +33,3 @@ cover: /static/games/covers/1210320.jpg
 ---
 ## Описание
 Potion Craft – симулятор алхимика, в котором вы физически взаимодействуете с ингредиентами и инструментами в процессе варки зелий. Придумывайте новые рецепты, привлекайте клиентов и экспериментируйте! На вас рассчитывает весь город!
-
-## Отзыв
-
-## Ссылки

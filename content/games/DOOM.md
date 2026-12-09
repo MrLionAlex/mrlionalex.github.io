@@ -20,7 +20,3 @@ platform:
 cover: /static/games/covers/379720.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,12 @@ last_played: 2019-11-10
 positive: 1333
 negative: 490
 release_date: 2018-09-26
-genre: Action, Adventure, Indie, RPG, Simulation
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Simulation
 tags:
   - mythology
   - co-op
@@ -31,7 +36,3 @@ cover: /static/games/covers/351100.jpg
 ---
 ## Описание
 Твой герой - славный воин, павший в бою. Но вместо заслуженного отдыха в Асгарде его душа оказывается в суровом мире Нифльхейм. Выживи в этом мире, возведи себе крепость, грабь соседей, исследуй опасные подземелья и найди свой путь в Вальхаллу.
-
-## Отзыв
-
-## Ссылки

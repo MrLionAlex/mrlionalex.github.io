@@ -12,7 +12,9 @@ last_played: 2017-01-06
 positive: 1105
 negative: 292
 release_date: 2012-04-16
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - adventure
   - indie
@@ -31,7 +33,3 @@ cover: /static/games/covers/204060.jpg
 ---
 ## Описание
 Traverse a mythic little realm, use a sword to do battle &amp; evoke sworcery to solve mystical musical mysteries.
-
-## Отзыв
-
-## Ссылки

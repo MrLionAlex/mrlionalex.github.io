@@ -20,7 +20,3 @@ platform:
 ---
 ## Описание
 A sci-fi management game where you build and optimize your computer's system from the ground up. Connect and configure interconnected nodes to efficiently download, process, and upload files. Manage your setup, solve system challenges, and become the ultimate system architect
-
-## Отзыв
-
-## Ссылки

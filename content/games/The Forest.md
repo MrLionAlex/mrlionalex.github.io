@@ -12,7 +12,11 @@ last_played: 2024-08-27
 positive: 559865
 negative: 25919
 release_date: 2018-04-30
-genre: Action, Adventure, Indie, Simulation
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Simulation
 tags:
   - open_world_survival_craft
   - survival
@@ -31,7 +35,3 @@ cover: /static/games/covers/242760.jpg
 ---
 ## Описание
 As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive in this terrifying first person survival horror simulator.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2020-04-01
 positive: 8668
 negative: 2352
 release_date: 2017-05-25
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - space
   - action_roguelike
@@ -31,7 +33,3 @@ cover: /static/games/covers/396750.jpg
 ---
 ## Описание
 EVERSPACE™ — сочетание стремительных схваток с элементами Rogue-подобных игр, чудесной графикой и захватывающим сюжетом. В непростом путешествии по изменчивой и прекрасной вселенной вас ждет множество сюрпризов.
-
-## Отзыв
-
-## Ссылки

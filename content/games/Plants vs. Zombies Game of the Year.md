@@ -12,7 +12,8 @@ last_played: 2017-08-20
 positive: 141574
 negative: 3353
 release_date: 
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - tower_defense
   - zombies
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/3590.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

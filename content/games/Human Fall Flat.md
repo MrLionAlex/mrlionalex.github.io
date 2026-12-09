@@ -12,7 +12,11 @@ last_played: 2026-09-25
 positive: 166348
 negative: 9522
 release_date: 2016-07-22
-genre: Adventure, Casual, Indie, Simulation
+genre:
+  - Adventure
+  - Casual
+  - Indie
+  - Simulation
 tags:
   - co-op
   - funny
@@ -31,7 +35,3 @@ cover: /static/games/covers/477160.jpg
 ---
 ## Описание
 Human Fall Flat — это уморительно смешной платформер в изменчивом мире снов. Играть можно одному или позвать до семи друзей, а бесплатные новые уровни станут настоящим подарком для фанатов!
-
-## Отзыв
-
-## Ссылки

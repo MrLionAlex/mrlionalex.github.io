@@ -21,7 +21,3 @@ cover: /static/games/covers/2524930.jpg
 ---
 ## Описание
 A two-player co-op horror escape. Trapped in a haunted manor, you’ll need to solve puzzles, work together, and trust each other to make it out alive.
-
-## Отзыв
-
-## Ссылки

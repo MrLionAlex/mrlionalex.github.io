@@ -12,7 +12,9 @@ last_played: 2015-01-07
 positive: 50451
 negative: 7142
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - open_world
   - action
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/206420.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

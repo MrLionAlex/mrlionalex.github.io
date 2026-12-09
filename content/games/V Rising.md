@@ -12,7 +12,10 @@ last_played: 2025-09-21
 positive: 99357
 negative: 11846
 release_date: 2024-05-08
-genre: Action, Adventure, Massively Multiplayer
+genre:
+  - Action
+  - Adventure
+  - Massively Multiplayer
 tags:
   - survival
   - open_world
@@ -31,7 +34,3 @@ cover: /static/games/covers/1604030.jpg
 ---
 ## Описание
 Восстань из теней, вампир! Охота начинается.
-
-## Отзыв
-
-## Ссылки

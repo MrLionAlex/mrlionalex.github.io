@@ -12,7 +12,8 @@ last_played: 2026-11-22
 positive: 6518
 negative: 893
 release_date: 2023-03-23
-genre: Indie
+genre:
+  - Indie
 tags:
   - puzzle
   - point_and_click

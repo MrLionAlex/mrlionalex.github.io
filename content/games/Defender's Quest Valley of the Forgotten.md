@@ -12,7 +12,10 @@ last_played: 2025-04-25
 positive: 2583
 negative: 144
 release_date: 2012-10-30
-genre: Indie, RPG, Strategy
+genre:
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - tower_defense
   - female_protagonist
@@ -31,7 +34,3 @@ cover: /static/games/covers/218410.jpg
 ---
 ## Описание
 Defender's Quest это гибрид жанров Tower-Defense и RPG. Геймплей сфокусирован на трех вещах: широте тактических возможностей, кастомизации и сюжете.
-
-## Отзыв
-
-## Ссылки

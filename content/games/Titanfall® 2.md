@@ -12,7 +12,8 @@ last_played: 2023-12-10
 positive: 246827
 negative: 11136
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - fps
   - mechs
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/1237970.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

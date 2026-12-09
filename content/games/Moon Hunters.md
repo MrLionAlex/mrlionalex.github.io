@@ -12,7 +12,10 @@ last_played: 2017-01-02
 positive: 3113
 negative: 812
 release_date: 2016-03-10
-genre: Adventure, Indie, RPG
+genre:
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - relaxing
   - rogue-lite
@@ -31,7 +34,3 @@ cover: /static/games/covers/320040.jpg
 ---
 ## Описание
 Играйте в одиночку или с друзьями! Эта кооперативная RPG является одновременно и личностным тестом, а ее древний мир каждый раз меняется. Каким вас запомнит история?
-
-## Отзыв
-
-## Ссылки

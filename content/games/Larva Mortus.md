@@ -12,7 +12,9 @@ last_played: 2019-03-16
 positive: 389
 negative: 122
 release_date: 2009-03-19
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - action_roguelike
   - bullet_hell
@@ -30,7 +32,3 @@ platform:
 ---
 ## Описание
 Larva Mortus - быстро развивающаяся игра ужасов действия, в которой вы охотитесь за монстрами сверхъестественного в темной и зловещей атмосфере, полной нежити, ужасающих и демонических кошмаров.
-
-## Отзыв
-
-## Ссылки

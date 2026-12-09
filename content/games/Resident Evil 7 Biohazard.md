@@ -12,7 +12,9 @@ last_played: 2025-12-27
 positive: 85918
 negative: 4116
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - horror
   - survival_horror
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/418370.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

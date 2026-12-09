@@ -12,7 +12,11 @@ last_played: 2016-10-02
 positive: 14639
 negative: 1039
 release_date: 2016-03-31
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - pixel_graphics
   - great_soundtrack
@@ -31,7 +35,3 @@ cover: /static/games/covers/257850.jpg
 ---
 ## Описание
 Explore a beautiful, vast and ruined world riddled with dangers and lost technologies.
-
-## Отзыв
-
-## Ссылки

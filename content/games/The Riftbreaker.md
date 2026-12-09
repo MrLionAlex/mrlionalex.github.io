@@ -12,7 +12,13 @@ last_played: 2025-07-02
 positive: 20277
 negative: 2086
 release_date: 2021-10-14
-genre: Action, Adventure, Indie, RPG, Simulation, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Simulation
+  - Strategy
 tags:
   - base-building
   - online_co-op
@@ -31,7 +37,3 @@ cover: /static/games/covers/780310.jpg
 ---
 ## Описание
 The Riftbreaker — динамичная игра в жанре выживания с элементами ролевого боевика и строительством базы. Играйте в одиночку или в кооперативе до 4 человек. Стройте свою базу, создавайте мощное оружие и исследуйте новые технологии, чтобы выжить.
-
-## Отзыв
-
-## Ссылки

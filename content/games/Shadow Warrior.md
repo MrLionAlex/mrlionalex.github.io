@@ -12,7 +12,9 @@ last_played: 2023-04-27
 positive: 14786
 negative: 1241
 release_date: 2013-09-26
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - action
   - fps
@@ -31,7 +33,3 @@ cover: /static/games/covers/233130.jpg
 ---
 ## Описание
 Shadow Warrior is a bold reimagining of the classic 3D Realms’ shooter from independent developer Flying Wild Hog (Hard Reset) starring the legendary and quick-witted warrior Lo Wang.
-
-## Отзыв
-
-## Ссылки

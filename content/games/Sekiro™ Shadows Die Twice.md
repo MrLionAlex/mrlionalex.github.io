@@ -12,7 +12,9 @@ last_played: 2025-01-22
 positive: 249277
 negative: 13007
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - souls-like
   - difficult
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/814380.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

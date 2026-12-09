@@ -12,7 +12,14 @@ last_played: 2023-10-07
 positive: 87346
 negative: 5573
 release_date: 2018-05-17
-genre: Action, Adventure, Casual, Indie, Massively Multiplayer, Simulation, Strategy
+genre:
+  - Action
+  - Adventure
+  - Casual
+  - Indie
+  - Massively Multiplayer
+  - Simulation
+  - Strategy
 tags:
   - cleaning
   - simulation
@@ -31,7 +38,3 @@ cover: /static/games/covers/613100.jpg
 ---
 ## Описание
 House Flipper это уникальная возможность стать командой по ремонту в лице одного человека. Покупай, ремонтируй и переделывай брошенные дома. Вдохни в них вторую жизнь и продавай для получения прибыли!
-
-## Отзыв
-
-## Ссылки

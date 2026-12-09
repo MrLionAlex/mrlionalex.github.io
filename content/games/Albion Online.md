@@ -12,7 +12,10 @@ last_played: 2024-10-10
 positive: 74243
 negative: 20542
 release_date: 2018-05-16
-genre: Massively Multiplayer, RPG, Free To Play
+genre:
+  - Massively Multiplayer
+  - RPG
+  - Free To Play
 tags:
   - mmorpg
   - free_to_play
@@ -31,7 +34,3 @@ cover: /static/games/covers/761890.jpg
 ---
 ## Описание
 Albion Online - это MMORPG-песочница в фэнтезийном сеттинге, где присутствует управляемая игроками экономика, боевая система без привязки к классам и постоянные PvP-сражения.
-
-## Отзыв
-
-## Ссылки

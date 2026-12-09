@@ -12,7 +12,8 @@ last_played: 2026-07-03
 positive: 2722
 negative: 372
 release_date: 2019-06-28
-genre: Utilities
+genre:
+  - Utilities
 tags:
   - utilities
   - vr
@@ -24,7 +25,3 @@ cover: /static/games/covers/1068820.jpg
 ---
 ## Описание
 OVR Toolkit is a utility application designed to make viewing the desktop in VR simple and fast, it allows for viewing the desktop within VR, mouse input, typing with a virtual keyboard, and quickly switching between windows. You can also control your media, see time, and more!
-
-## Отзыв
-
-## Ссылки

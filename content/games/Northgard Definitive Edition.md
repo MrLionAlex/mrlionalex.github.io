@@ -12,7 +12,11 @@ last_played: 2025-07-10
 positive: 46518
 negative: 8112
 release_date: 2018-03-07
-genre: Adventure, Indie, Simulation, Strategy
+genre:
+  - Adventure
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - strategy
   - city_builder
@@ -31,7 +35,3 @@ cover: /static/games/covers/466560.jpg
 ---
 ## Описание
 Northgard: Definitive Edition — тепло принятая критиками стратегия в реальном времени, вдохновлённая скандинавской мифологией. Возглавьте свой клан, откройте тайны загадочного нового континента и победите врагов, чтобы завоевать трон!
-
-## Отзыв
-
-## Ссылки

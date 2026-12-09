@@ -12,7 +12,9 @@ last_played: 2012-11-17
 positive: 514
 negative: 239
 release_date: 
-genre: Indie, Strategy
+genre:
+  - Indie
+  - Strategy
 tags:
   - strategy
   - indie
@@ -27,7 +29,3 @@ platform:
 ---
 ## Описание
 Test your skills in this light-hearted battle between friends! Heroic teams have gathered to engage in friendly contests on the Academy playfields. Will your team emerge triumphant?
-
-## Отзыв
-
-## Ссылки

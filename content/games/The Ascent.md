@@ -12,7 +12,11 @@ last_played: 2026-08-16
 positive: 14724
 negative: 5035
 release_date: 2021-07-29
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - top-down_shooter
   - cyberpunk
@@ -31,7 +35,3 @@ cover: /static/games/covers/979690.jpg
 ---
 ## Описание
 The Ascent — экшн-RPG в духе киберпанка с режимами одиночной и кооперативной игры. Владеющая всем (и вами) мегакорпорация «Асцент Груп» внезапно прекращает свое существование. Сумеете выжить без нее?
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2015-06-12
 positive: 10884
 negative: 1215
 release_date: 2012-01-31
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - action
   - fps
@@ -31,7 +33,3 @@ cover: /static/games/covers/204340.jpg
 ---
 ## Описание
 Serious Sam II — инъекция адреналина прямо в сердце всем любителям стрельбы от первого лица. Серьезно!
-
-## Отзыв
-
-## Ссылки

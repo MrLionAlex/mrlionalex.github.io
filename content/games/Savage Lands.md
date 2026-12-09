@@ -12,7 +12,12 @@ last_played: 2015-05-10
 positive: 2376
 negative: 1802
 release_date: 2021-12-16
-genre: Action, Adventure, Indie, RPG, Simulation
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Simulation
 tags:
   - open_world_survival_craft
   - survival
@@ -31,7 +36,3 @@ cover: /static/games/covers/307880.jpg
 ---
 ## Описание
 Your fight for survival begins on the frozen shores of Tarvhas, where bitter cold and vicious creatures conspire to defeat the unprepared. Uncover the land’s dark history as you and fellow explorers traverse an unforgiving and hostile world to tame the Savage Lands.
-
-## Отзыв
-
-## Ссылки

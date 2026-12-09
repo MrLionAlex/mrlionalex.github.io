@@ -12,7 +12,10 @@ last_played: 2024-05-25
 positive: 282180
 negative: 5808
 release_date: 2020-09-17
-genre: Action, Indie, RPG
+genre:
+  - Action
+  - Indie
+  - RPG
 tags:
   - action_roguelike
   - rogue-lite
@@ -31,7 +34,3 @@ cover: /static/games/covers/1145360.jpg
 ---
 ## Описание
 Бросьте вызов богу мёртвых и прорубите себе путь из Подземного мира в игре в жанрах «рогалик» и «данжен-кроулер» от создателей Bastion, Transistor и Pyre.
-
-## Отзыв
-
-## Ссылки

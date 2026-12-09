@@ -12,7 +12,9 @@ last_played: 2023-06-14
 positive: 14469
 negative: 1584
 release_date: 
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - boomer_shooter
   - fps
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/2005010.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

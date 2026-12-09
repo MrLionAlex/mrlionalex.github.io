@@ -12,7 +12,10 @@ last_played: 2023-07-25
 positive: 23977
 negative: 1254
 release_date: 2023-03-08
-genre: Action, Adventure, Simulation
+genre:
+  - Action
+  - Adventure
+  - Simulation
 tags:
   - open_world
   - simulation
@@ -26,7 +29,3 @@ cover: /static/games/covers/756800.jpg
 ---
 ## Описание
 Выполняйте обязанности инспектора пограничной службы в коммунистическом государстве 1980-х годов, где контрабанда, коррупция и подделки документов – в порядке вещей. Будьте бдительны и добейтесь благосклонности начальства.
-
-## Отзыв
-
-## Ссылки

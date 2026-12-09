@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:15
-updated:
+---
+created: 2026-08-31T23:15:00
+updated: 2026-12-09T07:24:00
 type: Game
-draft: true
+draft: false
 title: Kingdom Two Crowns
 aliases:
 category:
@@ -12,26 +12,28 @@ last_played: 2026-08-31
 positive: 6244
 negative: 819
 release_date: 2018-12-11
-genre: Adventure, Indie, Simulation, Strategy
+genre:
+  - Adventure
+  - Indie
+  - Simulation
+  - Strategy
 tags:
   - tower_defense
   - minimalist
-  - city_builder
   - building
-  - singleplayer
   - medieval
   - fantasy
-  - strategy
-  - base-building
   - atmospheric
-status:
-rating:
+  - pixel
+status: Пройдено
+rating: 8
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - twitch
 cover: /static/games/covers/701160.jpg
 ---
 ## Описание
 Собирайте монеты, укрепляйте оборону и в одиночку или на пару с приятелем отвоюйте свое королевство. Раскрывайте древние тайны, осваивайте новые технологии и отбивайте ночные нападения орд Жадности в пиксельном мире игры Kingdom, сочетающей в себе элементы микростратегии и «башенок».
-
-## Отзыв
-
-## Ссылки

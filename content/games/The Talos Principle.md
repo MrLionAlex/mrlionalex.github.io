@@ -12,7 +12,10 @@ last_played: 2023-05-18
 positive: 27973
 negative: 1430
 release_date: 2014-12-11
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - puzzle
   - philosophical
@@ -31,7 +34,3 @@ cover: /static/games/covers/257510.jpg
 ---
 ## Описание
 The Talos Principle - головоломка от первого лица в лучших традициях научно-философской фантастики. Разработана Croteam, создателями Serious Sam, в соавторстве с Томом Жубертом (FTL, The Swapper) и Йонасом Киратзесом (The Sea Will Claim Everything).
-
-## Отзыв
-
-## Ссылки

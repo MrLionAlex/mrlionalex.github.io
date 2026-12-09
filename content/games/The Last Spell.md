@@ -12,7 +12,11 @@ last_played: 2026-01-06
 positive: 12240
 negative: 1148
 release_date: 2023-03-09
-genre: Action, Indie, RPG, Strategy
+genre:
+  - Action
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - turn-based_strategy
   - strategy
@@ -31,7 +35,3 @@ cover: /static/games/covers/1105670.jpg
 ---
 ## Описание
 Защитите последний бастион человечества вместе с вашим отрядом героев! Уничтожайте злобных чудовищ с помощью магии и грубой силы ночью, а днём восстанавливайте разрушенную городскую оборону ​​в этой тактической ролевой игре с механикой rogue-lite.
-
-## Отзыв
-
-## Ссылки

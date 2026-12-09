@@ -12,7 +12,10 @@ last_played: 2016-04-24
 positive: 75852
 negative: 3860
 release_date: 2016-04-05
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - bullet_hell
   - action_roguelike
@@ -31,7 +34,3 @@ cover: /static/games/covers/311690.jpg
 ---
 ## Описание
 Enter the Gungeon - игра жанра “пулевая завеса в подземелье”, в которой ищущие спасения неудачники стреляют, грабят, перекатываются и опрокидывают столы, чтобы добраться до легендарного сокровища Оружелья: оружия, которое может убить прошлое.
-
-## Отзыв
-
-## Ссылки

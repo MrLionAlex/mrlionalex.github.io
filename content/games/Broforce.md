@@ -12,7 +12,11 @@ last_played: 2024-01-01
 positive: 48146
 negative: 1496
 release_date: 2015-10-15
-genre: Action, Adventure, Casual, Indie
+genre:
+  - Action
+  - Adventure
+  - Casual
+  - Indie
 tags:
   - action
   - pixel_graphics
@@ -31,7 +35,3 @@ cover: /static/games/covers/274190.jpg
 ---
 ## Описание
 Broforce — это ода свободе и динамичный сайд-скроллер, где тебе предстоит управлять хорошо вооруженной, но плохо финансируемой околовоенной организацией, которая привыкла решать вопросы исключительно силой.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2023-12-20
 positive: 109021
 negative: 15728
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - open_world
   - fps
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/220240.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

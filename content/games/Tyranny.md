@@ -12,7 +12,9 @@ last_played: 2019-01-06
 positive: 8635
 negative: 1286
 release_date: 2016-11-10
-genre: Adventure, RPG
+genre:
+  - Adventure
+  - RPG
 tags:
   - rpg
   - choices_matter
@@ -31,7 +33,3 @@ cover: /static/games/covers/362960.jpg
 ---
 ## Описание
 Сыграйте в ролевую игру, в которой из-за вашего выбора меняется сам игровой мир.
-
-## Отзыв
-
-## Ссылки

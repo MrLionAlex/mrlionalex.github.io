@@ -12,7 +12,9 @@ last_played: 2020-11-12
 positive: 24801
 negative: 1956
 release_date: 
-genre: Indie, Simulation
+genre:
+  - Indie
+  - Simulation
 tags:
   - simulation
   - management
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/535930.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

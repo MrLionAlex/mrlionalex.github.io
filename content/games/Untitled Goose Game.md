@@ -12,7 +12,9 @@ last_played: 2025-03-02
 positive: 22132
 negative: 935
 release_date: 2020-09-23
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - funny
   - villain_protagonist
@@ -31,7 +33,3 @@ cover: /static/games/covers/837470.jpg
 ---
 ## Описание
 Это прекрасный день в деревне, а вы — ужасный гусь.
-
-## Отзыв
-
-## Ссылки

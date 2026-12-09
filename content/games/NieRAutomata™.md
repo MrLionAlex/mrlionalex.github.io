@@ -12,7 +12,9 @@ last_played: 2020-03-02
 positive: 102914
 negative: 13554
 release_date: 
-genre: Action, RPG
+genre:
+  - Action
+  - RPG
 tags:
   - hack_and_slash
   - rpg
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/524220.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

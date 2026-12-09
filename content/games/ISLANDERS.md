@@ -12,7 +12,10 @@ last_played: 2025-04-06
 positive: 15221
 negative: 905
 release_date: 2019-04-04
-genre: Casual, Indie, Strategy
+genre:
+  - Casual
+  - Indie
+  - Strategy
 tags:
   - relaxing
   - city_builder
@@ -31,7 +34,3 @@ cover: /static/games/covers/1046030.jpg
 ---
 ## Описание
 ISLANDERS – это минималистичная стратегия про строительство городов на красочных островах.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,8 @@ last_played: 2023-02-01
 positive: 60404
 negative: 3252
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - atmospheric
   - metroidvania
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/387290.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

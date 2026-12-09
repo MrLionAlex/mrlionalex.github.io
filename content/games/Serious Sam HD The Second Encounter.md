@@ -12,7 +12,8 @@ last_played: 2024-01-08
 positive: 261
 negative: 20
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - fps
   - action
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/41010.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

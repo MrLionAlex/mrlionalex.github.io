@@ -12,7 +12,8 @@ last_played: 2024-08-08
 positive: 16764
 negative: 847
 release_date: 2008-03-05
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - warhammer_40k
   - strategy
@@ -31,7 +32,3 @@ cover: /static/games/covers/9450.jpg
 ---
 ## Описание
 Третье, заключительное дополнение к общепризнанному лидеру жанра стратегии в реальном времени - Dawn of War. В Soulstorm появляются две новые армии: Сестры Битвы и Темные Эльдары, общее число доступных армий возрастает до девяти.
-
-## Отзыв
-
-## Ссылки

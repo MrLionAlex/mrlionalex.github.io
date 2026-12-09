@@ -12,7 +12,9 @@ last_played: 2026-05-18
 positive: 2615
 negative: 220
 release_date: 2025-03-27
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - walking_simulator
   - psychological_horror

@@ -12,7 +12,8 @@ last_played: 2024-09-04
 positive: 110628
 negative: 8835
 release_date: 2019-10-15
-genre: RPG
+genre:
+  - RPG
 tags:
   - rpg
   - choices_matter

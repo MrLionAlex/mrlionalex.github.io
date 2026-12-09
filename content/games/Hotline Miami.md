@@ -12,7 +12,9 @@ last_played: 2018-10-07
 positive: 107627
 negative: 3506
 release_date: 2012-10-23
-genre: Action, Indie
+genre:
+  - Action
+  - Indie
 tags:
   - violent
   - action
@@ -30,7 +32,3 @@ cover: /static/games/covers/219150.jpg
 ---
 ## Описание
 Hotline Miami — это адреналиновый боевик, полный первобытной жестокости, смертельно опасных перестрелок и крышесносящих драк.
-
-## Отзыв
-
-## Ссылки

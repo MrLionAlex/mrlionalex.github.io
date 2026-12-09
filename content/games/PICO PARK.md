@@ -12,7 +12,10 @@ last_played: 2026-03-10
 positive: 21766
 negative: 2040
 release_date: 2021-05-07
-genre: Action, Casual, Indie
+genre:
+  - Action
+  - Casual
+  - Indie
 tags:
   - multiplayer
   - online_co-op
@@ -31,7 +34,3 @@ cover: /static/games/covers/1509960.jpg
 ---
 ## Описание
 PICO PARK is a cooperative local/online multiplay action puzzle game for 2-8 players.
-
-## Отзыв
-
-## Ссылки

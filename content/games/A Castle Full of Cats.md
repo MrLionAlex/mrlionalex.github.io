@@ -12,7 +12,9 @@ last_played: 2023-11-30
 positive: 3986
 negative: 23
 release_date: 2022-11-09
-genre: Adventure, Casual
+genre:
+  - Adventure
+  - Casual
 tags:
   - cats
   - hidden_object
@@ -31,7 +33,3 @@ cover: /static/games/covers/2070550.jpg
 ---
 ## Описание
 Замок, полный кошек – это игра со скрытыми предметами в жанре «catvania hidden object», в которой вам нужно найти всех проклятых кошек в замке. Спасите каждого кота и высвободите силу любви! ♥
-
-## Отзыв
-
-## Ссылки

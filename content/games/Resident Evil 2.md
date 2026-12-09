@@ -12,7 +12,8 @@ last_played: 2025-12-18
 positive: 156400
 negative: 4682
 release_date: 
-genre: Action
+genre:
+  - Action
 tags:
   - zombies
   - survival_horror
@@ -30,5 +31,3 @@ platform:
 cover: /static/games/covers/883710.jpg
 ---
 ## Описание
-
-## Отзыв

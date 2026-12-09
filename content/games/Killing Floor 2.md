@@ -12,7 +12,8 @@ last_played: 2023-10-01
 positive: 77725
 negative: 9693
 release_date: 2016-11-18
-genre: Action
+genre:
+  - Action
 tags:
   - gore
   - zombies
@@ -31,7 +32,3 @@ cover: /static/games/covers/232090.jpg
 ---
 ## Описание
 Совместная мясорубка на шестерых против мутантов. А теперь и режим «Выживание VS» на 12 игроков — почувствуйте себя в шкуре мутанта!
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2025-04-29
 positive: 301
 negative: 21
 release_date: 2025-04-21
-genre: Adventure, Casual
+genre:
+  - Adventure
+  - Casual
 tags:
   - exploration
   - casual
@@ -31,7 +33,3 @@ cover: /static/games/covers/3168310.jpg
 ---
 ## Описание
 True Fear: Forsaken Souls Part 3 - заключительная глава трилогии психологического триллера. Благодаря механике point-and-click, сложным головоломкам и кинематографическим вставкам, погрузитесь в мрачную атмосферу ужаса, которая переосмысливает жанр.
-
-## Отзыв
-
-## Ссылки

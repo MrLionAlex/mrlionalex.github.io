@@ -12,7 +12,9 @@ last_played: 2014-08-21
 positive: 7560
 negative: 675
 release_date: 2011-09-01
-genre: Simulation, Strategy
+genre:
+  - Simulation
+  - Strategy
 tags:
   - city_builder
   - simulation
@@ -31,7 +33,3 @@ cover: /static/games/covers/57690.jpg
 ---
 ## Описание
 ...включает эксклюзивный остров (Исла Нублар), костюм для Эль Президенте (Истребитель), и 50 достижений Steam. Эль Президенте вернулся, чтобы править всем!
-
-## Отзыв
-
-## Ссылки

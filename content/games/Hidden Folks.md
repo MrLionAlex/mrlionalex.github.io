@@ -12,7 +12,10 @@ last_played: 2023-08-24
 positive: 8952
 negative: 309
 release_date: 2017-02-15
-genre: Adventure, Casual, Indie
+genre:
+  - Adventure
+  - Casual
+  - Indie
 tags:
   - hidden_object
   - casual
@@ -31,7 +34,3 @@ cover: /static/games/covers/435400.jpg
 ---
 ## Описание
 Ищите спрятанных человечков в интерактивных областях, нарисованных от руки. Залезайте в палатки, дразните крокодилов, пробирайтесь через кусты, и делайте многое другое! А-р-р-р-р-р-р-р-р-р!!!!!
-
-## Отзыв
-
-## Ссылки

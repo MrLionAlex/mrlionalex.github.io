@@ -12,7 +12,8 @@ last_played: 2013-01-09
 positive: 7002
 negative: 1171
 release_date: 2009-02-18
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - strategy
   - rts
@@ -31,7 +32,3 @@ cover: /static/games/covers/15620.jpg
 ---
 ## Описание
 Полный набор для Warhammer 40,000: Dawn of War II в одном издании. Сыграйте в удостоившуюся наград стратегию во всем ее великолепии. В издание входят 3 кампании, 6 фракций для сетевой игры и режим «Last Stand» для совместной игры с 8 героями.
-
-## Отзыв
-
-## Ссылки

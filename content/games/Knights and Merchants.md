@@ -12,7 +12,9 @@ last_played: 2018-01-03
 positive: 2448
 negative: 360
 release_date: 2013-10-14
-genre: Simulation, Strategy
+genre:
+  - Simulation
+  - Strategy
 tags:
   - strategy
   - colony_sim
@@ -31,7 +33,3 @@ cover: /static/games/covers/253900.jpg
 ---
 ## Описание
 KNIGHTS and MERCHANTS recreates the era of the Middle Ages. Apart from the purely fictitious geography of our world, all game elements and scenes are based on the Anglo-Saxon period, 1200 A.D. And we haven't used imaginary elements like fabled creatures, either. The player takes on the role of an ordinary captain in the Palace Guard.
-
-## Отзыв
-
-## Ссылки

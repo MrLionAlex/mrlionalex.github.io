@@ -21,7 +21,3 @@ cover: /static/games/covers/2793370.jpg
 ---
 ## Описание
 Shinkansen 0 | 新幹線 0号 is a game set in Japan where players are tasked with finding anomalies in the Shinkansen. (Japanese bullet train)
-
-## Отзыв
-
-## Ссылки

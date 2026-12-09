@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-11-15 22:49
 updated:
 type: Game
-draft: true
+draft: false
 title: Armello
 aliases:
 category:
@@ -12,7 +12,10 @@ last_played: 2025-05-30
 positive: 9112
 negative: 1915
 release_date: 2015-09-01
-genre: Adventure, Indie, RPG, Strategy
+genre:
+  - Adventure
+  - Indie
+  - Strategy
 tags:
   - board_game
   - pvp
@@ -24,14 +27,13 @@ tags:
   - dark_fantasy
   - 3d
   - atmospheric
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/290340.jpg
 ---
 ## Описание
 Armello — игра в жанре фэнтези на базе настольных игр. Это стратегия, карточная тактика с элементами RPG и куча приключений. Воюйте, нанимайте агентов, используйте магию, яды и уловки на пути к трону!
-
-## Отзыв
-
-## Ссылки

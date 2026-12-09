@@ -12,7 +12,12 @@ last_played: 2023-09-17
 positive: 14556
 negative: 734
 release_date: 2013-06-06
-genre: Action, Adventure, Casual, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Casual
+  - Indie
+  - RPG
 tags:
   - puzzle-platformer
   - action-adventure
@@ -31,7 +36,3 @@ cover: /static/games/covers/35720.jpg
 ---
 ## Описание
 Трем героям предстоит совершить полное опасностей путешествие в фантастическом сказочном мире. Решайте задачки, наслаждайтесь графикой и не забудьте про друзей!
-
-## Отзыв
-
-## Ссылки

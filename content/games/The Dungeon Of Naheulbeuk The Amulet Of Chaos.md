@@ -12,7 +12,12 @@ last_played: 2024-11-04
 positive: 6538
 negative: 931
 release_date: 2020-09-17
-genre: Action, Adventure, Indie, RPG, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - rpg
   - turn-based_tactics
@@ -31,7 +36,3 @@ cover: /static/games/covers/970830.jpg
 ---
 ## Описание
 Добро пожаловать в слегка поехавшую головой вселенную героического фэнтези Le Donjon de Naheulbeuk! В этой эпической тактической ролёвке вам предстоит возглавить группу сомнительных и неуклюжих личностей. Вас ждёт приключение, полное юмора, неожиданностей и нелепых событий!
-
-## Отзыв
-
-## Ссылки

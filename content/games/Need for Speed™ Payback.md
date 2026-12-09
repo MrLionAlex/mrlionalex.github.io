@@ -12,7 +12,12 @@ last_played: 2021-08-05
 positive: 23737
 negative: 3996
 release_date: 
-genre: Action, Adventure, Racing, Sports, Strategy
+genre:
+  - Action
+  - Adventure
+  - Racing
+  - Sports
+  - Strategy
 tags:
   - racing
   - open_world
@@ -30,7 +35,3 @@ platform:
 cover: /static/games/covers/1262580.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

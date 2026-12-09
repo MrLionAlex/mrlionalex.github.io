@@ -21,7 +21,3 @@ cover: /static/games/covers/361300.jpg
 ---
 ## Описание
 An old-fashioned beat 'em up with big doses of adrenaline and trippiness, somewhere between the classic style of Streets of Rage and the ultra-violence of Hotline Miami. Set in a cold, ruthless Soviet Union, Mother Russia Bleeds aims to conjure up anxiety, unease, and drug-addled frenzy.
-
-## Отзыв
-
-## Ссылки

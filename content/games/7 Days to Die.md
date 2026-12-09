@@ -12,7 +12,13 @@ last_played: 2025-08-03
 positive: 239957
 negative: 35378
 release_date: 2024-07-25
-genre: Action, Adventure, Indie, RPG, Simulation, Strategy
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
+  - Simulation
+  - Strategy
 tags:
   - survival
   - zombies

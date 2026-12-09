@@ -12,7 +12,10 @@ last_played: 2023-01-29
 positive: 6709
 negative: 448
 release_date: 2019-06-20
-genre: Action, Adventure, Indie
+genre:
+  - Action
+  - Adventure
+  - Indie
 tags:
   - old_school
   - boomer_shooter
@@ -31,7 +34,3 @@ cover: /static/games/covers/673130.jpg
 ---
 ## Описание
 A retro FPS for the ages! Once branded a HERETIC. Now YOU have been chosen as our champion! Reclaim our sacred weapons. Take back our ancient lands. If you can stand... AMID EVIL.
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2024-12-24
 positive: 12101
 negative: 2335
 release_date: 2014-09-18
-genre: RPG, Strategy
+genre:
+  - RPG
+  - Strategy
 tags:
   - strategy
   - 4x
@@ -31,7 +33,3 @@ cover: /static/games/covers/289130.jpg
 ---
 ## Описание
 Endless Legend — глобальная пошаговая стратегия от создателей Endless Space и Dungeon of the Endless. Спасите свой родной мир, Ауригу, управляя всеми аспектами развития своей цивилизации. Создайте собственную легенду!
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,10 @@ last_played: 2019-12-25
 positive: 77077
 negative: 5099
 release_date: 2014-11-14
-genre: Adventure, Indie, Simulation
+genre:
+  - Adventure
+  - Indie
+  - Simulation
 tags:
   - survival
   - war
@@ -31,7 +34,3 @@ cover: /static/games/covers/282070.jpg
 ---
 ## Описание
 В «This War of Mine» вы играете не за солдата элитных войск, а за группу мирных жителей, пытающихся выжить в осажденном городе, испытывая нехватку еды, лекарств и постоянную опасность со стороны снайперов и мародеров.
-
-## Отзыв
-
-## Ссылки

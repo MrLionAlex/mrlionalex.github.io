@@ -12,7 +12,9 @@ last_played: 2024-05-27
 positive: 11701
 negative: 3354
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - parkour
   - female_protagonist
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/1233570.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

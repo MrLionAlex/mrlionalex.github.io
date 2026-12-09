@@ -12,7 +12,9 @@ last_played: 2020-11-13
 positive: 20654
 negative: 525
 release_date: 
-genre: Adventure, Indie
+genre:
+  - Adventure
+  - Indie
 tags:
   - puzzle
   - mystery
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/425580.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

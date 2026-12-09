@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-11-15 22:36
 updated:
 type: Game
@@ -12,7 +12,9 @@ last_played: 2025-05-04
 positive: 41889
 negative: 4876
 release_date: 2012-02-16
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - action
   - horror
@@ -22,7 +24,7 @@ tags:
   - atmospheric
   - soundtrack
 status: Пройдено
-rating: 
+rating: 6
 platform:
   - tv
   - pc

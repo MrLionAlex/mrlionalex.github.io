@@ -12,7 +12,8 @@ last_played: 2020-11-18
 positive: 3566
 negative: 489
 release_date: 2009-03-05
-genre: Action
+genre:
+  - Action
 tags:
   - fps
   - action
@@ -31,7 +32,3 @@ cover: /static/games/covers/13210.jpg
 ---
 ## Описание
 Now includes the free Titan Pack expansion! The Titan Pack gives players a substantial amount of enhanced features and new content, including many original environments, new gametypes, the namesake Titan mutator, powerful deployables and weapons, new characters, and the Stealthbender.
-
-## Отзыв
-
-## Ссылки

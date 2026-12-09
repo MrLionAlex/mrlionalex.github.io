@@ -12,7 +12,11 @@ last_played: 2012-11-01
 positive: 2051
 negative: 188
 release_date: 2011-08-15
-genre: Action, Indie, RPG, Strategy
+genre:
+  - Action
+  - Indie
+  - RPG
+  - Strategy
 tags:
   - space
   - action
@@ -31,7 +35,3 @@ cover: /static/games/covers/107200.jpg
 ---
 ## Описание
 Исследуйте случайно генерируемую галактику, заполненную группировками, противниками, заданиями и предметами, которая предлагает вам уникальный опыт каждый раз, когда вы начинаете игру.
-
-## Отзыв
-
-## Ссылки

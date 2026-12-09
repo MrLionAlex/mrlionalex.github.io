@@ -12,7 +12,11 @@ last_played: 2012-12-01
 positive: 46644
 negative: 2737
 release_date: 2011-09-28
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - action_roguelike
   - rogue-like
@@ -31,7 +35,3 @@ cover: /static/games/covers/113200.jpg
 ---
 ## Описание
 Теперь на 20% больше зла, добавленного с бесплатным хеллоуинским обновлением!
-
-## Отзыв
-
-## Ссылки

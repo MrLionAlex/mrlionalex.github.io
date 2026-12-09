@@ -12,7 +12,9 @@ last_played: 2026-04-11
 positive: 779062
 negative: 57028
 release_date: 2022-02-24
-genre: Action, RPG
+genre:
+  - Action
+  - RPG
 tags:
   - souls-like
   - open_world

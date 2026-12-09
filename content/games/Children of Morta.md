@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:53
-updated:
+---
+created: 2025-01-08T22:53:00
+updated: 2026-12-09T07:14:00
 type: Game
-draft: true
+draft: false
 title: Children of Morta
 aliases:
 category:
@@ -12,26 +12,27 @@ last_played: 2025-01-08
 positive: 16488
 negative: 2102
 release_date: 2019-09-03
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - multiplayer
   - rogue-like
-  - pixel_graphics
-  - online_co-op
   - hack_and_slash
-  - action_roguelike
-  - local_co-op
-  - rpg
-  - rogue-lite
   - dungeon_crawler
-status:
-rating:
+  - co-op
+  - local_co-op
+  - pixel
+status: Пройдено
+rating: 5
 platform:
+  - pc
+  - tv
+  - controller
+  - co-op
 cover: /static/games/covers/330020.jpg
 ---
 ## Описание
 Children of Morta - это сюжетная RPG-игра о необычной семье героев. Веди Бергсонов со всеми их недостатками и достоинствами против предстоящей коррупции. Сможете ли вы пожертвовать всем, чтобы спасти тех, о ком вы заботитесь?
-
-## Отзыв
-
-## Ссылки

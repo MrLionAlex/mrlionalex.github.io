@@ -12,7 +12,8 @@ last_played: 2025-06-27
 positive: 122696
 negative: 5813
 release_date: 
-genre: Strategy
+genre:
+  - Strategy
 tags:
   - turn-based_strategy
   - strategy
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/8930.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

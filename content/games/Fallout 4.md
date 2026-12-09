@@ -12,7 +12,8 @@ last_played: 2020-04-30
 positive: 239406
 negative: 52884
 release_date: 
-genre: RPG
+genre:
+  - RPG
 tags:
   - open_world
   - post-apocalyptic
@@ -30,7 +31,3 @@ platform:
 cover: /static/games/covers/377160.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

@@ -12,7 +12,9 @@ last_played: 2026-09-08
 positive: 190236
 negative: 5096
 release_date: 
-genre: Action, Adventure
+genre:
+  - Action
+  - Adventure
 tags:
   - horror
   - action
@@ -30,7 +32,3 @@ platform:
 cover: /static/games/covers/2050650.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

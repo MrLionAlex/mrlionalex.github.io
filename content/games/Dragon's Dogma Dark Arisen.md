@@ -12,7 +12,10 @@ last_played: 2020-12-20
 positive: 33386
 negative: 4334
 release_date: 
-genre: Action, Adventure, RPG
+genre:
+  - Action
+  - Adventure
+  - RPG
 tags:
   - rpg
   - open_world
@@ -30,7 +33,3 @@ platform:
 cover: /static/games/covers/367500.jpg
 ---
 ## Описание
-
-## Отзыв
-
-## Ссылки

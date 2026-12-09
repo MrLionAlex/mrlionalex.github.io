@@ -12,7 +12,11 @@ last_played: 2019-12-13
 positive: 32066
 negative: 3576
 release_date: 2019-04-18
-genre: Action, Adventure, Indie, Simulation
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - Simulation
 tags:
   - open_world_survival_craft
   - pixel_graphics
@@ -31,7 +35,3 @@ cover: /static/games/covers/751780.jpg
 ---
 ## Описание
 Крайне популярный забавный «кликер, в который хочется играть непрерывно». Исследуйте все вокруг, создавайте предметы, добывайте и используйте ресурсы, раскрывайте тайны и стройте базы буквально из ничего! Больше земли — больше приключений!
-
-## Отзыв
-
-## Ссылки

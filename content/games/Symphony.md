@@ -12,7 +12,10 @@ last_played: 2017-06-12
 positive: 721
 negative: 116
 release_date: 2012-08-06
-genre: Action, Casual, Indie
+genre:
+  - Action
+  - Casual
+  - Indie
 tags:
   - music
   - indie
@@ -30,7 +33,3 @@ platform:
 ---
 ## Описание
 A mysterious entity is absorbing and corrupting your music before your very eyes. You must battle through your own song collection and fight to reclaim your music!
-
-## Отзыв
-
-## Ссылки

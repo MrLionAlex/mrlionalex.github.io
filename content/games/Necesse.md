@@ -12,7 +12,11 @@ last_played: 2023-06-19
 positive: 23022
 negative: 1743
 release_date: 2025-10-16
-genre: Action, Adventure, Indie, RPG
+genre:
+  - Action
+  - Adventure
+  - Indie
+  - RPG
 tags:
   - open_world_survival_craft
   - pixel_graphics
@@ -31,7 +35,3 @@ cover: /static/games/covers/1169040.jpg
 ---
 ## Описание
 Стройте, выполняйте задания и покоряйте бескрайний процедурно генерируемый мир в одиночку или с друзьями. Развивайте поселение, исследуйте подземелья, сражайтесь с монстрами, добывайте руду, создавайте снаряжение, нанимайте мастеров – и это далеко не все!
-
-## Отзыв
-
-## Ссылки
