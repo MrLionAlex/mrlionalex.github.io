@@ -51,7 +51,7 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   afterBody: [
     Component.ConditionalRender({
-      component: Component.GameRecent(),
+      component: Component.CarouselSections(),
       condition: (page) => page.fileData.slug === "index",
     }),
   ],

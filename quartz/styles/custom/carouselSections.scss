@@ -1,0 +1,41 @@
+/* ---------- Карусели секций ---------- */
+
+.carousel-sections {
+    margin: 2rem 0;
+}
+
+.carousel-section {
+    h2 {
+        margin-bottom: 1rem;
+    }
+}
+
+.carousel-track {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 1rem; // место под скроллбар
+    -webkit-overflow-scrolling: touch;
+}
+
+.carousel-track .game-card {
+    flex: 0 0 160px;          // фиксированная ширина карточки в полосе
+    scroll-snap-align: start; // прилипание к началу
+}
+
+
+.carousel-divider {
+    width: 100%;
+    margin: 2rem auto;
+    height: 1px;
+    border: none;
+    background-color: var(--lightgray);
+}
+
+/* На главной: скрыть маркеры (они содержат wiki-link внутри,
+   но сам рендерит компонент в page-footer) */
+body[data-slug="index"] article.popover-hint .carousel-marker {
+    display: none;
+}

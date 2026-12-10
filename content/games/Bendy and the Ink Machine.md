@@ -34,8 +34,9 @@ cover: /static/games/covers/622650.jpg
 ## Описание
 Bendy and the Ink Machine® is the first person puzzle action horror game that will forever ruin your childhood love of cartoons.
 
+---
 ## Отзыв
-Bendy and the Ink Machine — это стиль. Стиль старых мультфильмов, стиль 1930х-40х. Если искать ключевую особенность, то именно стиль тащит всё и это уже создает какую-никакую атмосферу.
+**Bendy and the Ink Machine** — это стиль. Стиль старых мультфильмов, стиль 1930х-40х. Если искать ключевую особенность, то именно стиль тащит всё и это уже создает какую-никакую атмосферу.
 
 Субъективно минусов много:
 - Невнятная подача сюжета через аудиозаписи.

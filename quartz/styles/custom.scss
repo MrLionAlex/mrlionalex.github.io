@@ -4,7 +4,7 @@
 @use "./custom/gameStatus.scss";
 @use "./custom/gameGrid.scss";
 @use "./custom/gameSummary.scss";
-@use "./custom/gameRecent.scss";
+@use "./custom/carouselSections.scss";
 
 /* ---------- Заголовки ---------- */
 h1, h2 {color: var(--tertiary)}
@@ -26,24 +26,6 @@ body[data-slug="games/index"] .page-listing {
     color: var(--darkgray);
     justify-content: flex-end;   /* по умолчанию справа, на витрине */
 }
-
-/* Inline-бейдж статуса в саммари */
-.status-badge-inline {
-    display: inline-block;
-    align-self: flex-start;
-    padding: .25em .55em;
-    border-radius: 4px;
-    font-size: .75rem;
-    font-weight: 600;
-    letter-spacing: .02em;
-    text-transform: uppercase;
-    color: #fff;
-}
-
-/* ---------- Оценки ---------- */
-.review-positive { color: var(--aurora-green); }
-.review-negative { color: var(--aurora-red); }
-.review-sep      { color: var(--lightgray); margin: 0 .35em; }
 
 /* ---------- Адаптив ---------- */
 
