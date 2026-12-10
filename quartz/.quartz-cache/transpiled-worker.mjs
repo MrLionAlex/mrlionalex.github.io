@@ -13234,52 +13234,113 @@ var GameGrid = /* @__PURE__ */ __name(({ allFiles, fileData }) => {
 }, "GameGrid");
 var GameGrid_default = /* @__PURE__ */ __name((() => GameGrid), "default");
 
-// quartz/components/GameRecent.tsx
+// quartz/components/CarouselSections.tsx
 var ICON_KEYS3 = {
-  "fullpc": "\u041F\u041A + \u043C\u043E\u043D\u0438\u0442\u043E\u0440",
-  "pc": "\u041F\u041A",
-  "kb": "\u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
-  "mouse": "\u043C\u044B\u0448\u044C",
-  "controller": "\u043A\u043E\u043D\u0442\u0440\u043E\u043B\u043B\u0435\u0440",
-  "switch": "Nintendo Switch",
-  "pad": "\u043A\u043E\u043D\u0441\u043E\u043B\u044C",
-  "twitch": "\u043D\u0430 \u0441\u0442\u0440\u0438\u043C\u0435",
-  "tv": "\u0442\u0435\u043B\u0435\u0432\u0438\u0437\u043E\u0440",
+  fullpc: "\u041F\u041A + \u043C\u043E\u043D\u0438\u0442\u043E\u0440",
+  pc: "\u041F\u041A",
+  kb: "\u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
+  mouse: "\u043C\u044B\u0448\u044C",
+  controller: "\u043A\u043E\u043D\u0442\u0440\u043E\u043B\u043B\u0435\u0440",
+  switch: "Nintendo Switch",
+  pad: "\u043A\u043E\u043D\u0441\u043E\u043B\u044C",
+  twitch: "\u043D\u0430 \u0441\u0442\u0440\u0438\u043C\u0435",
+  tv: "\u0442\u0435\u043B\u0435\u0432\u0438\u0437\u043E\u0440",
   "co-op": "\u043A\u043E\u043E\u043F\u0435\u0440\u0430\u0442\u0438\u0432"
 };
+function parseMarker(node) {
+  const cls = node.properties?.className ?? [];
+  if (!cls.includes("carousel-marker")) return null;
+  const props = node.properties ?? {};
+  const get = /* @__PURE__ */ __name((...keys) => {
+    for (const k of keys) if (props[k] != null) return String(props[k]);
+    return void 0;
+  }, "get");
+  const type = get("dataType", "data-type") ?? "";
+  if (!type) return null;
+  return {
+    type,
+    folder: get("dataFolder", "data-folder") || void 0,
+    order: get("dataOrder", "data-order") || void 0,
+    limit: Number(get("dataLimit", "data-limit") ?? 10)
+  };
+}
+__name(parseMarker, "parseMarker");
+function textOf(node) {
+  if ("value" in node && typeof node.value === "string") return node.value;
+  if (!("children" in node)) return "";
+  return node.children.map((c) => textOf(c)).join("");
+}
+__name(textOf, "textOf");
+function findExternalLink(node) {
+  if (!("children" in node)) return void 0;
+  for (const child of node.children) {
+    if (child.type === "element" && child.tagName === "a") {
+      const href = child.properties?.href;
+      if (typeof href === "string" && !href.startsWith("#")) return href;
+    }
+    const nested = findExternalLink(child);
+    if (nested) return nested;
+  }
+  return void 0;
+}
+__name(findExternalLink, "findExternalLink");
+function extractSections(tree) {
+  const sections = [];
+  for (const node of tree.children) {
+    if (node.type === "element" && (node.properties?.className ?? []).includes("carousel-marker")) {
+      const parsed = parseMarker(node);
+      if (parsed) {
+        const link = findExternalLink(node);
+        const title = textOf(node).trim() || void 0;
+        sections.push({ ...parsed, title: title ?? "", link });
+      }
+    }
+  }
+  return sections.filter((s) => s.type);
+}
+__name(extractSections, "extractSections");
 function renderPlatform3(raw) {
   if (!raw) return null;
   const tokens = Array.isArray(raw) ? raw.map(String) : String(raw).trim().split(/\s+/);
   if (tokens.length === 0) return null;
   return /* @__PURE__ */ React.createElement("div", { class: "game-platform" }, tokens.map((t) => {
     const key = t.toLowerCase();
-    return /* @__PURE__ */ React.createElement(
-      "span",
-      {
-        class: `badge badge-${key}`,
-        title: ICON_KEYS3[key]
-      }
-    );
+    return /* @__PURE__ */ React.createElement("span", { class: `badge badge-${key}`, title: ICON_KEYS3[key] });
   }));
 }
 __name(renderPlatform3, "renderPlatform");
-var GameRecent = /* @__PURE__ */ __name(({ allFiles, fileData }) => {
+function renderGameCard(g, currentSlug) {
+  const fm = g.frontmatter ?? {};
+  const rating = Number(fm.rating ?? 0);
+  return /* @__PURE__ */ React.createElement("a", { class: "game-card", href: resolveRelative(currentSlug, g.slug) }, /* @__PURE__ */ React.createElement("div", { class: "game-cover" }, /* @__PURE__ */ React.createElement("img", { src: String(fm.cover ?? ""), alt: String(fm.title ?? ""), loading: "lazy" }), rating > 0 && /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating))), /* @__PURE__ */ React.createElement("div", { class: "game-card-body" }, /* @__PURE__ */ React.createElement("h3", null, String(fm.title ?? "")), renderPlatform3(fm.platform)));
+}
+__name(renderGameCard, "renderGameCard");
+function isAbsolute(href) {
+  return href.startsWith("./") || href.startsWith("/") || href.startsWith("http");
+}
+__name(isAbsolute, "isAbsolute");
+var CarouselSections = /* @__PURE__ */ __name(({ tree, allFiles, fileData }) => {
   if (fileData.slug !== "index") return null;
-  const games = allFiles.filter((f) => f.slug?.startsWith("games/") && f.slug !== "games/index").sort((a, b) => {
-    const da = Date.parse(String(a.frontmatter?.last_played ?? ""));
-    const db = Date.parse(String(b.frontmatter?.last_played ?? ""));
-    const va = Number.isNaN(da) ? -Infinity : da;
-    const vb = Number.isNaN(db) ? -Infinity : db;
-    return vb - va;
-  }).slice(0, 10);
-  if (games.length === 0) return null;
-  return /* @__PURE__ */ React.createElement("div", { class: "game-recent" }, /* @__PURE__ */ React.createElement("h2", null, "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435 \u0438\u0433\u0440\u044B"), /* @__PURE__ */ React.createElement("div", { class: "game-recent-track" }, games.map((g) => {
-    const fm = g.frontmatter ?? {};
-    const rating = fm.rating;
-    return /* @__PURE__ */ React.createElement("a", { class: "game-card", href: resolveRelative(fileData.slug, g.slug) }, /* @__PURE__ */ React.createElement("div", { class: "game-cover" }, /* @__PURE__ */ React.createElement("img", { src: String(fm.cover ?? ""), alt: String(fm.title ?? ""), loading: "lazy" }), rating > 0 && /* @__PURE__ */ React.createElement("span", { class: "rating" }, "\u2605".repeat(rating))), /* @__PURE__ */ React.createElement("div", { class: "game-card-body" }, /* @__PURE__ */ React.createElement("h3", null, String(fm.title ?? "")), renderPlatform3(fm.platform)));
-  })));
-}, "GameRecent");
-var GameRecent_default = /* @__PURE__ */ __name((() => GameRecent), "default");
+  const sections = extractSections(tree);
+  if (sections.length === 0) return null;
+  return /* @__PURE__ */ React.createElement("div", { class: "carousel-sections" }, sections.map((s, i) => {
+    const folder = s.folder ?? s.type.toLowerCase();
+    const orderField = s.order ?? "";
+    const items = allFiles.filter(
+      (f) => f.slug?.startsWith(`${folder}/`) && f.frontmatter?.type === s.type
+    ).sort((a, b) => {
+      const da = Date.parse(String(a.frontmatter?.[orderField] ?? ""));
+      const db = Date.parse(String(b.frontmatter?.[orderField] ?? ""));
+      const va = Number.isNaN(da) ? -Infinity : da;
+      const vb = Number.isNaN(db) ? -Infinity : db;
+      return vb - va;
+    }).slice(0, s.limit ?? 10);
+    if (items.length === 0) return null;
+    const linkTarget = s.link ?? `${folder}/index`;
+    return /* @__PURE__ */ React.createElement("section", { class: "carousel-section", "data-type": s.type }, /* @__PURE__ */ React.createElement("h2", null, /* @__PURE__ */ React.createElement("a", { href: isAbsolute(linkTarget) ? linkTarget : resolveRelative(fileData.slug, linkTarget) }, s.title)), /* @__PURE__ */ React.createElement("div", { class: "carousel-track" }, items.map((g) => renderGameCard(g, fileData.slug))), /* @__PURE__ */ React.createElement("hr", { class: "carousel-divider" }));
+  }));
+}, "CarouselSections");
+var CarouselSections_default = /* @__PURE__ */ __name((() => CarouselSections), "default");
 
 // quartz/components/Spacer.tsx
 function Spacer({ displayClass }) {
@@ -13885,7 +13946,7 @@ var defaultContentPageLayout = {
   ],
   afterBody: [
     ConditionalRender_default({
-      component: GameRecent_default(),
+      component: CarouselSections_default(),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "index", "condition")
     })
   ]
@@ -14925,35 +14986,37 @@ var config = {
       },
       colors: {
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#fff23688"
-        },
-        darkMode: {
-          // light: "#161618",
-          // lightgray: "#393639",
-          // gray: "#646464",
-          // darkgray: "#d4d4d4",
-          // dark: "#ebebec",
-          // secondary: "#7b97aa",
-          // tertiary: "#8fbcbb",
-          // highlight: "rgba(143, 159, 169, 0.15)",
-          // textHighlight: "#b3aa0288",
-          light: "#2E3440",
-          lightgray: "#4C566A",
-          gray: "#D8DEE9",
-          darkgray: "#E5E9F0",
-          dark: "#ECEFF4",
+          light: "#ECEFF4",
+          lightgray: "#D8DEE9",
+          gray: "#8F9BAB",
+          darkgray: "#3B4252",
+          dark: "#2E3440",
           secondary: "#81A1C1",
           tertiary: "#88C0D0",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288"
+          highlight: "rgba(94, 129, 172, 0.15)",
+          textHighlight: "#EBCB8B"
+        },
+        darkMode: {
+          // Polar Night — фон и поверхности
+          light: "#2E3440",
+          // Nord0 — фон страницы
+          lightgray: "#3B4252",
+          // Nord1 — границы, карточки, разделители
+          gray: "#D8DEE9",
+          // Nord4 — вторичный текст
+          darkgray: "#ECEFF4",
+          // Nord6 — основной текст
+          dark: "#ECEFF4",
+          // заголовки h1/h2 в тексте
+          // Frost — акценты (контрастнее на тёмном фоне)
+          secondary: "#88C0D0",
+          // Nord8 — ссылки, hover-акценты
+          tertiary: "#8FBCBB",
+          // Nord7 — заголовки h1/h2 в CSS
+          highlight: "rgba(94, 129, 172, 0.25)",
+          // Nord10 с увеличенной прозрачностью
+          textHighlight: "#EBCB8B"
+          // Aurora yellow — выделение текста
         }
       }
     }

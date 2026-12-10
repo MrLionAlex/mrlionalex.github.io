@@ -29,35 +29,28 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#fff23688",
-        },
-        darkMode: {
-          // light: "#161618",
-          // lightgray: "#393639",
-          // gray: "#646464",
-          // darkgray: "#d4d4d4",
-          // dark: "#ebebec",
-          // secondary: "#7b97aa",
-          // tertiary: "#8fbcbb",
-          // highlight: "rgba(143, 159, 169, 0.15)",
-          // textHighlight: "#b3aa0288",
-          light: "#2E3440",
-          lightgray: "#4C566A",
-          gray: "#D8DEE9",
-          darkgray: "#E5E9F0",
-          dark: "#ECEFF4",
+          light: "#ECEFF4",
+          lightgray: "#D8DEE9",
+          gray: "#8F9BAB",
+          darkgray: "#3B4252",
+          dark: "#2E3440",
           secondary: "#81A1C1",
           tertiary: "#88C0D0",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288",
+          highlight: "rgba(94, 129, 172, 0.15)",
+          textHighlight: "#EBCB8B",
+        },
+        darkMode: {
+          // Polar Night — фон и поверхности
+          light: "#2E3440",       // Nord0 — фон страницы
+          lightgray: "#3B4252",   // Nord1 — границы, карточки, разделители
+          gray: "#D8DEE9",        // Nord4 — вторичный текст
+          darkgray: "#ECEFF4",    // Nord6 — основной текст
+          dark: "#ECEFF4",        // заголовки h1/h2 в тексте
+          // Frost — акценты (контрастнее на тёмном фоне)
+          secondary: "#88C0D0",   // Nord8 — ссылки, hover-акценты
+          tertiary: "#8FBCBB",    // Nord7 — заголовки h1/h2 в CSS
+          highlight: "rgba(94, 129, 172, 0.25)", // Nord10 с увеличенной прозрачностью
+          textHighlight: "#EBCB8B",              // Aurora yellow — выделение текста
         },
       },
     },

@@ -9,7 +9,7 @@
     border-radius: 5px;
     margin: 1rem 0 1.5rem;
     box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.35);
-    background-color: var(--polar-night-2);
+    background-color: var(--lightgray);
 }
 
 .game-summary-cover {
@@ -70,3 +70,20 @@
 .game-summary .game-platform {
     justify-content: flex-start;
 }
+
+/* Inline-бейдж статуса в саммари */
+.status-badge-inline {
+    display: inline-block;
+    align-self: flex-start;
+    padding: .25em .55em;
+    border-radius: 4px;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* ---------- Оценки ---------- */
+.review-positive { color: var(--aurora-green); }
+.review-negative { color: var(--aurora-red); }
