@@ -1,9 +1,9 @@
-﻿---
-created: 2026-11-15 23:31
-updated:
+---
+created: 2021-08-05T23:31:00
+updated: 2026-12-11T12:12:00
 type: Game
 draft: true
-title: Need for Speed™ Payback
+title: "Need for Speed: Payback"
 aliases:
 category:
   - games
@@ -11,7 +11,7 @@ playtime: 22
 last_played: 2021-08-05
 positive: 23737
 negative: 3996
-release_date: 
+release_date: 2017-11-06
 genre:
   - Action
   - Adventure
@@ -21,17 +21,13 @@ genre:
 tags:
   - racing
   - open_world
-  - multiplayer
-  - controller
-  - combat_racing
   - sports
-  - pvp
-  - sandbox
   - arcade
-  - third_person
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/1262580.jpg
 ---
 ## Описание

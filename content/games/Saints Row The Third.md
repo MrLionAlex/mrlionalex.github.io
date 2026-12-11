@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:35
-updated:
+---
+created: 2025-09-06T22:35:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Saints Row: The Third"
 aliases:
 category:
@@ -11,7 +11,7 @@ playtime: 50.2
 last_played: 2025-09-06
 positive: 46789
 negative: 2181
-release_date: 
+release_date: 2011-11-18
 genre:
   - Action
 tags:
@@ -25,9 +25,13 @@ tags:
   - sandbox
   - third_person
   - online_co-op
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/55230.jpg
 ---
 ## Описание
+Приготовьтесь стать участником самых нелепых событий из когда-либо виденных в играх, помогая Святым 3-й улицы в борьбе с Синдикатом!

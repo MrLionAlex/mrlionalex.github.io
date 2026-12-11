@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:18
-updated:
+---
+created: 2025-05-25T23:18:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: DYO
 aliases:
 category:
@@ -17,18 +17,18 @@ genre:
 tags:
   - indie
   - local_co-op
-  - free_to_play
   - co-op
-  - puzzle-platformer
   - puzzle
   - platformer
-  - local_multiplayer
-  - multiplayer
   - 2d
-status:
-rating:
+status: Брошено
+rating: 5
 platform:
+  - tv
+  - pc
+  - controller
+  - co-op
 cover: /static/games/covers/791470.jpg
 ---
 ## Описание
-DYO - Это кооперативный платформер для одного или двух игроков, в котором возможно перемещаться из одного сплитскрина в другой.
+**DYO** - Это кооперативный платформер для одного или двух игроков, в котором возможно перемещаться из одного сплитскрина в другой.

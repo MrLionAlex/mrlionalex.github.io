@@ -18,6 +18,7 @@ const STATUS_CLASS: Record<string, string> = {
     "Пройдено": "game-status-completed",
     "Играю": "game-status-playing",
     "Брошено": "game-status-dropped",
+    "Ожидает": "game-status-await",
 }
 
 function renderPlatform(raw: unknown) {

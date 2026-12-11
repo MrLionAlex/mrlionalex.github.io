@@ -1,13 +1,13 @@
-﻿---
-created: 2026-11-15 22:35
-updated:
+---
+created: 2024-09-28T22:35:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Terraria
 aliases:
 category:
   - games
-playtime: 309.8
+playtime: 535.8
 last_played: 2024-09-28
 positive: 1220016
 negative: 30792
@@ -18,19 +18,21 @@ genre:
   - Indie
   - RPG
 tags:
-  - open_world_survival_craft
   - sandbox
   - survival
-  - multiplayer
   - 2d
-  - pixel_graphics
   - adventure
   - crafting
   - building
   - exploration
-status:
-rating:
+  - pixel
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/105600.jpg
 ---
 ## Описание

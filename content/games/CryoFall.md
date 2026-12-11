@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-11-15 23:20
 updated:
 type: Game
-draft: true
+draft: false
 title: CryoFall
 aliases:
 category:
@@ -15,25 +15,22 @@ release_date: 2021-04-29
 genre:
   - Action
   - Adventure
-  - Indie
-  - Massively Multiplayer
-  - RPG
-  - Simulation
   - Strategy
 tags:
   - colony_sim
   - crafting
   - pve
   - base-building
-  - pvp
   - survival
-  - open_world_survival_craft
   - sandbox
   - mining
-  - agriculture
-status:
-rating:
+status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/829590.jpg
 ---
 ## Описание

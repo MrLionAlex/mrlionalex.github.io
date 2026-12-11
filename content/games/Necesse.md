@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:30
-updated:
+---
+created: 2023-06-19T23:30:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Necesse
 aliases:
 category:
@@ -18,9 +18,6 @@ genre:
   - Indie
   - RPG
 tags:
-  - open_world_survival_craft
-  - pixel_graphics
-  - multiplayer
   - open_world
   - sandbox
   - survival
@@ -28,9 +25,14 @@ tags:
   - adventure
   - indie
   - rpg
-status:
-rating:
+  - co-op
+status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/1169040.jpg
 ---
 ## Описание

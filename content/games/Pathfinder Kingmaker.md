@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:12
-updated:
+---
+created: 2021-07-04T23:12:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Pathfinder: Kingmaker"
 aliases:
 category:
@@ -17,18 +17,17 @@ genre:
   - RPG
 tags:
   - rpg
-  - party-based_rpg
   - fantasy
   - crpg
   - isometric
-  - character_customization
   - choices_matter
-  - strategy_rpg
-  - story_rich
-  - singleplayer
-status:
-rating:
+  - story
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/640820.jpg
 ---
 ## Описание

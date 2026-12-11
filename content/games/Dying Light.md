@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:43
-updated:
+---
+created: 2023-01-31T22:43:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Dying Light
 aliases:
 category:
@@ -11,7 +11,7 @@ playtime: 51.9
 last_played: 2023-01-31
 positive: 359493
 negative: 17969
-release_date: 
+release_date: 2015-01-26
 genre:
   - Action
   - Adventure
@@ -19,17 +19,17 @@ genre:
 tags:
   - zombies
   - survival_horror
-  - horror
-  - online_co-op
   - open_world
   - parkour
-  - first-person
   - survival
   - gore
-  - open_world_survival_craft
-status:
-rating:
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/239140.jpg
 ---
 ## Описание
+**Dying Light** - Боевик от первого лица с элементами выживания, действие которого разворачиваются в постапокалиптическом мире, кишащем кровожадными зомби. Изучите город, уничтоженный загадочным вирусом: собирайте ресурсы, создавайте оружие и сражайтесь с полчищами мутантов.

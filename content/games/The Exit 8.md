@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:46
-updated:
+---
+created: 2024-04-29T23:46:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: The Exit 8
 aliases:
 category:
@@ -27,9 +27,13 @@ tags:
   - 3d
   - surreal
   - immersive_sim
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/2653790.jpg
 ---
 ## Описание

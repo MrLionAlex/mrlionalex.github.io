@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:05
-updated:
+---
+created: 2024-03-02T23:05:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Dungeons 3
 aliases:
 category:
@@ -17,18 +17,17 @@ genre:
   - Strategy
 tags:
   - strategy
-  - villain_protagonist
   - base-building
-  - simulation
-  - rts
-  - god_game
   - management
-  - female_protagonist
   - comedy
-  - multiplayer
-status:
-rating:
+  - co-op
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/493900.jpg
 ---
 ## Описание

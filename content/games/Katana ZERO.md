@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:03
-updated:
+---
+created: 2019-06-30T23:03:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Katana ZERO
 aliases:
 category:
@@ -16,20 +16,22 @@ genre:
   - Action
   - Indie
 tags:
-  - pixel_graphics
   - action
-  - story_rich
-  - great_soundtrack
   - platformer
   - cyberpunk
-  - 2d_platformer
   - indie
   - hack_and_slash
   - 2d
-status:
-rating:
+  - pixel
+  - soundtrack
+  - story
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/460950.jpg
 ---
 ## Описание
-Katana ZERO представляет из себя ураганный неонуарный экшн-платформер с мгновенной смертью. Рубите, уворачивайтесь и управляйте временем, разгадывая секреты собственного прошлого.
+**Katana ZERO** представляет из себя ураганный неонуарный экшн-платформер с мгновенной смертью. Рубите, уворачивайтесь и управляйте временем, разгадывая секреты собственного прошлого.

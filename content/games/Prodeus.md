@@ -1,6 +1,6 @@
-﻿---
-created: 2026-11-15 23:24
-updated:
+---
+created: 2025-10-22T23:24:00
+updated: 2026-12-11T12:12:00
 type: Game
 draft: true
 title: Prodeus
@@ -14,24 +14,23 @@ negative: 535
 release_date: 2022-09-23
 genre:
   - Action
-  - Adventure
   - Casual
   - Indie
 tags:
-  - boomer_shooter
   - fps
-  - retro
   - gore
   - action
   - shooter
   - indie
   - violent
-  - adventure
-  - first-person
-status:
-rating:
+  - sci-fi
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/964800.jpg
 ---
 ## Описание
-Prodeus — привычный шутер от первого лица, переосмысленный с помощью современных техник и технологий отрисовки. Качество ААА-игры, эстетика ретро и игровой процесс, заставляющий вспомнить технические ограничения старых компьютеров.
+**Prodeus** — привычный шутер от первого лица, переосмысленный с помощью современных техник и технологий отрисовки. Качество ААА-игры, эстетика ретро и игровой процесс, заставляющий вспомнить технические ограничения старых компьютеров.

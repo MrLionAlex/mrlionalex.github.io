@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 22:41
-updated:
+created: 2018-10-07T22:41:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Hotline Miami
 aliases:
 category:
@@ -19,16 +19,19 @@ tags:
   - violent
   - action
   - indie
-  - pixel_graphics
   - top-down
   - gore
-  - 1980s
   - retro
   - soundtrack
-status:
-rating:
+  - pixel
+  - 80s
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/219150.jpg
 ---
 ## Описание
-Hotline Miami — это адреналиновый боевик, полный первобытной жестокости, смертельно опасных перестрелок и крышесносящих драк.
+**Hotline Miami** — это адреналиновый боевик, полный первобытной жестокости, смертельно опасных перестрелок и крышесносящих драк.

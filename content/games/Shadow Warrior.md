@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:42
-updated:
+---
+created: 2023-04-27T04:42:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Shadow Warrior
 aliases:
 category:
@@ -19,16 +19,16 @@ tags:
   - action
   - fps
   - gore
-  - swordplay
   - comedy
-  - first-person
   - hack_and_slash
-  - singleplayer
   - shooter
   - adventure
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/233130.jpg
 ---
 ## Описание

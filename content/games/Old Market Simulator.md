@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:48
-updated:
+---
+created: 2025-08-07T23:48:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Old Market Simulator
 aliases:
 category:
@@ -17,18 +17,15 @@ genre:
 tags:
   - simulation
   - online_co-op
-  - life_sim
   - management
-  - immersive_sim
-  - resource_management
-  - first-person
-  - exploration
-  - 3d
-  - agriculture
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/2878420.jpg
 ---
 ## Описание
-Old Market Simulator — это кооперативная игра для 1-4 игроков, где вы управляете своим рынком, заказывая товары, выращивая продукцию, разводя животных, занимаясь рыбалкой и создавая предметы в своей мастерской, нанимая сотрудников и расширяя бизнес.
+**Old Market Simulator** — это кооперативная игра для 1-4 игроков, где вы управляете своим рынком, заказывая товары, выращивая продукцию, разводя животных, занимаясь рыбалкой и создавая предметы в своей мастерской, нанимая сотрудников и расширяя бизнес.

@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:12
-updated:
+---
+created: 2024-11-15T23:12:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Cooking Simulator
 aliases:
 category:
@@ -18,17 +18,15 @@ genre:
 tags:
   - simulation
   - cooking
-  - singleplayer
   - realistic
-  - sandbox
   - funny
   - physics
-  - first-person
-  - co-op
-  - family_friendly
-status:
-rating:
+status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/641320.jpg
 ---
 ## Описание

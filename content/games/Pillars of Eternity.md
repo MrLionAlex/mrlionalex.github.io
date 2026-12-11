@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-11-15 22:50
 updated:
 type: Game
@@ -11,7 +11,7 @@ playtime: 92.5
 last_played: 2022-02-24
 positive: 15014
 negative: 2051
-release_date: 
+release_date:
 genre:
   - RPG
 tags:
@@ -25,9 +25,12 @@ tags:
   - real-time_with_pause
   - adventure
   - character_customization
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/291650.jpg
 ---
 ## Описание

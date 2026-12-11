@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:44
-updated:
+---
+created: 2023-05-24T23:44:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Wall World
 aliases:
 category:
@@ -13,24 +13,20 @@ positive: 9127
 negative: 874
 release_date: 2023-04-05
 genre:
-  - Action
-  - Adventure
   - Indie
-  - Strategy
 tags:
   - rogue-lite
   - mining
-  - pixel_graphics
   - tower_defense
   - rogue-like
-  - strategy
-  - difficult
   - exploration
-  - procedural_generation
   - mechs
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/2187290.jpg
 ---
 ## Описание

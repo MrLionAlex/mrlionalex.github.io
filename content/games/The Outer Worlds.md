@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:09
-updated:
+---
+created: 2020-10-28T23:09:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: The Outer Worlds
 aliases:
 category:
@@ -21,14 +21,16 @@ tags:
   - exploration
   - fps
   - adventure
-  - singleplayer
-  - story_rich
   - choices_matter
   - sci-fi
-status:
-rating:
+  - story
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/578650.jpg
 ---
 ## Описание
-The Outer Worlds – это отмеченная наградами научно-фантастическая ролевая игра от Obsidian Entertainment и Private Division. Создайте персонажа, исследуйте космическую колонию и влияйте на ход сюжета. В системе уравнений колонии вы - непредвиденная переменная.
+**The Outer Worlds** – это отмеченная наградами научно-фантастическая ролевая игра от Obsidian Entertainment и Private Division. Создайте персонажа, исследуйте космическую колонию и влияйте на ход сюжета. В системе уравнений колонии вы - непредвиденная переменная.

@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:36
-updated:
+---
+created: 2025-04-06T23:36:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: The Bookwalker
 aliases:
 category:
@@ -17,19 +17,21 @@ genre:
   - Indie
 tags:
   - adventure
-  - singleplayer
   - atmospheric
   - isometric
   - noir
-  - story_rich
-  - lore-rich
   - surreal
   - dark_fantasy
   - mystery
-status:
-rating:
+  - story
+  - lore
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1432100.jpg
 ---
 ## Описание
-The Bookwalker — увлекательное приключение, где вы играете за бывшего писателя Этьена Квиста, обладающего способностью погружаться в мир книг. Перемещайтесь между реальностью и страницами, чтобы выкрадывать легендарные предметы, например молот Тора и Экскалибур, и помочь герою вновь взяться за перо.
+**The Bookwalker** — увлекательное приключение, где вы играете за бывшего писателя Этьена Квиста, обладающего способностью погружаться в мир книг. Перемещайтесь между реальностью и страницами, чтобы выкрадывать легендарные предметы, например молот Тора и Экскалибур, и помочь герою вновь взяться за перо.

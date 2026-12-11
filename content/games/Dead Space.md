@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:39
-updated:
+---
+created: 2024-12-19T23:39:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Dead Space
 aliases:
 category:
@@ -11,24 +11,26 @@ playtime: 23
 last_played: 2024-12-19
 positive: 58595
 negative: 5946
-release_date: 
+release_date: 2023-01-27
 genre:
   - Action
   - Adventure
 tags:
   - horror
   - survival_horror
-  - third-person_shooter
   - space
   - sci-fi
-  - singleplayer
   - psychological_horror
-  - shooter
   - gore
   - atmospheric
-status:
-rating:
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1693980.jpg
 ---
 ## Описание
+Классический научно-фантастический хоррор с элементами выживания возвращается: погрузитесь в атмосферу космического ужаса, воссозданную с нуля в мельчайших деталях. Умопомрачительная реалистичная графика, пугающе атмосферный звук и усовершенствованный игровой процесс ремейка дополняют неповторимый дух оригинальной Dead Space

@@ -1,6 +1,6 @@
-﻿---
-created: 2026-11-15 23:00
-updated:
+---
+created: 2023-12-22T23:00:00
+updated: 2026-12-11T12:12:00
 type: Game
 draft: true
 title: "Shadow Tactics: Blades of the Shogun"
@@ -26,9 +26,12 @@ tags:
   - isometric
   - assassins
   - historical
-status:
-rating:
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/418240.jpg
 ---
 ## Описание

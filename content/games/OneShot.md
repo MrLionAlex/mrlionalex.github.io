@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:00
-updated:
+---
+created: 2019-03-08T23:00:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: OneShot
 aliases:
 category:
@@ -17,20 +17,21 @@ genre:
   - Casual
   - Indie
 tags:
-  - story_rich
-  - pixel_graphics
   - indie
-  - great_soundtrack
   - cute
   - atmospheric
-  - puzzle
-  - singleplayer
   - choices_matter
   - adventure
-status:
-rating:
+  - story
+  - soundtrack
+  - pixel
+status: Пройдено
+rating: 8
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/420530.jpg
 ---
 ## Описание
-OneShot – это сюрреалистическая приключенческая игра-головоломка с видом сверху и уникальными игровыми возможностями. Вам предстоит провести ребенка по загадочному миру с целью возродить давно погибшее солнце. Мир знает о вашем существовании.
+**OneShot** – это сюрреалистическая приключенческая игра-головоломка с видом сверху и уникальными игровыми возможностями. Вам предстоит провести ребенка по загадочному миру с целью возродить давно погибшее солнце. Мир знает о вашем существовании.

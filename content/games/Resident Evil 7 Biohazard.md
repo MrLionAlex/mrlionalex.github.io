@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:00
-updated:
+---
+created: 2025-12-27T23:00:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Resident Evil 7 Biohazard
 aliases:
 category:
@@ -11,24 +11,25 @@ playtime: 13
 last_played: 2025-12-27
 positive: 85918
 negative: 4116
-release_date: 
+release_date: 2017-01-24
 genre:
   - Action
   - Adventure
 tags:
   - horror
   - survival_horror
-  - first-person
-  - singleplayer
-  - vr
   - gore
   - zombies
   - atmospheric
-  - psychological_horror
   - action
-status:
-rating:
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/418370.jpg
 ---
 ## Описание
+Гнилые стены заброшенной фермы на американском Юге порождают чувство страха и одиночества. Жуткая «изолированная камера» — это новая страница в жанре survival horror. Движок RE Engine раздвигает границы ужаса — вы не сможете оторваться от экрана, настолько реалистичным будет изображение. Переживите новый чудовищный кошмар.

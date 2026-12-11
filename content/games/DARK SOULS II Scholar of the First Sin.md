@@ -1,9 +1,9 @@
-﻿---
-created: 2026-11-15 22:53
-updated:
+---
+created: 2020-12-07T22:53:00
+updated: 2026-12-11T12:23:00
 type: Game
-draft: true
-title: "DARK SOULS™ II: Scholar of the First Sin"
+draft: false
+title: "DARK SOULS II: Scholar of the First Sin"
 aliases:
 category:
   - games
@@ -21,14 +21,12 @@ tags:
   - rpg
   - difficult
   - action
-  - third_person
   - atmospheric
-  - action_rpg
-  - character_customization
-  - co-op
-status:
-rating:
+status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/335300.jpg
 ---
 ## Описание

@@ -1,6 +1,6 @@
-﻿---
+---
 created: 2026-11-15 22:58
-updated:
+updated: 2026-12-11T12:12:00
 type: Game
 draft: true
 title: "Ori and the Blind Forest: Definitive Edition"
@@ -11,23 +11,24 @@ playtime: 13.4
 last_played: 2023-02-01
 positive: 60404
 negative: 3252
-release_date: 
+release_date:
 genre:
   - Action
 tags:
   - atmospheric
   - metroidvania
-  - great_soundtrack
   - platformer
   - adventure
-  - story_rich
-  - singleplayer
   - cute
   - difficult
   - action
-status:
-rating:
+  - story
+  - soundtrack
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/387290.jpg
 ---
 ## Описание

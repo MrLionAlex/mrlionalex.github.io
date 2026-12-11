@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 23:40
-updated:
+created: 2025-07-14T23:40:00
+updated: 2026-12-11T05:17:00
 type: Game
-draft: true
+draft: false
 title: "Clair Obscur: Expedition 33"
 aliases:
 category:
@@ -19,13 +19,14 @@ tags:
   - fantasy
   - jrpg
   - exploration
-  - lore-rich
   - adventure
   - story
   - soundtrack
-status:
-rating:
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/1903340.jpg
 ---
 ## Описание

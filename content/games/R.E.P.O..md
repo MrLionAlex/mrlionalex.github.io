@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:51
-updated:
+---
+created: 2026-05-16T23:51:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: R.E.P.O.
 aliases:
 category:
@@ -14,21 +14,19 @@ negative: 13818
 release_date: 2025-02-26
 genre:
   - Action
-  - Early Access
 tags:
-  - horror
-  - online_co-op
-  - multiplayer
   - comedy
   - co-op
   - physics
-  - first-person
-  - 3d
   - stealth
-  - survival
-status:
-rating:
+status: Ожидает
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - twitch
 cover: /static/games/covers/3241660.jpg
 ---
 ## Описание

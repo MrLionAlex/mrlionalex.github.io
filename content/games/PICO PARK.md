@@ -1,6 +1,6 @@
-﻿---
-created: 2026-11-15 23:36
-updated:
+---
+created: 2026-03-10T23:36:00
+updated: 2026-12-11T12:12:00
 type: Game
 draft: true
 title: PICO PARK
@@ -17,19 +17,18 @@ genre:
   - Casual
   - Indie
 tags:
-  - multiplayer
-  - online_co-op
   - co-op
-  - puzzle-platformer
   - local_co-op
-  - casual
   - cute
-  - local_multiplayer
   - platformer
   - 2d
-status:
-rating:
+  - puzzle
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - co-op
 cover: /static/games/covers/1509960.jpg
 ---
 ## Описание
