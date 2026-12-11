@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 22:41
-updated:
+created: 2018-07-15T22:41:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Full Throttle Remastered
 aliases:
 category:
@@ -11,7 +11,7 @@ playtime: 4.3
 last_played: 2018-07-15
 positive: 2349
 negative: 197
-release_date: 
+release_date: 2017-04-18
 genre:
   - Adventure
 tags:
@@ -21,9 +21,12 @@ tags:
   - story
   - soundtrack
   - 90s
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/228360.jpg
 ---
 ## Описание
+Originally released by LucasArts in 1995, Full Throttle is a classic graphic adventure game from industry legend Tim Schafer, telling the story of Ben Throttle; butt-kicking leader of biker gang the Polecats, who gets caught up in a tale of Motorcycles, Mayhem and Murder.

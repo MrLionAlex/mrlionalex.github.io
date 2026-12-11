@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:44
-updated:
+---
+created: 2017-09-30T22:44:00
+updated: 2026-12-11T05:22:00
 type: Game
-draft: true
+draft: false
 title: Craft The World
 aliases:
 category:
@@ -14,7 +14,6 @@ negative: 1715
 release_date: 2014-11-24
 genre:
   - Indie
-  - RPG
   - Simulation
   - Strategy
 tags:
@@ -24,13 +23,13 @@ tags:
   - sandbox
   - building
   - survival
-  - open_world
-  - strategy
   - indie
-  - simulation
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/248390.jpg
 ---
 ## Описание

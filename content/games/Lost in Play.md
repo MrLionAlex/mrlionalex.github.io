@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:34
-updated:
+---
+created: 2023-05-22T23:34:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Lost in Play
 aliases:
 category:
@@ -17,18 +17,16 @@ genre:
   - Indie
 tags:
   - puzzle
-  - point_&_click
   - indie
-  - singleplayer
-  - mystery
-  - casual
   - hand-drawn
   - cartoon
   - adventure
-  - female_protagonist
-status:
-rating:
+  - point_and_click
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/1328840.jpg
 ---
 ## Описание

@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 22:30
-updated:
+created: 2026-11-13T22:30:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Left 4 Dead 2
 aliases:
 category:
@@ -18,15 +18,12 @@ tags:
   - zombies
   - co-op
   - fps
-  - multiplayer
   - shooter
   - online_co-op
   - action
-  - survival
-  - horror
   - gore
-status:
-rating:
+status: Пройдено
+rating: 7
 platform:
   - fullpc
   - kb
@@ -36,4 +33,5 @@ platform:
 cover: /static/games/covers/550.jpg
 ---
 ## Описание
-Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.
+В этом кооперативном хоррор-шутере от первого лица вы вместе с друзьями пройдёте пять больших кампаний сквозь города, болота и кладбища Юга США, от Саванны и до Нового Орлеана.  
+Вам предстоит сыграть за одного из четырёх новых выживших, вооружившись сокрушительным классическим и модернизированным оружием. Огнестрельным арсеналом дело не ограничится: вы сможете выместить агрессию на заражённых с помощью разнообразных и кровопролитных средств ближнего боя от бензопилы и топора до смертоносной сковороды.

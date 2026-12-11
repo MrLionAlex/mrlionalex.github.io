@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:40
-updated:
+---
+created: 2025-04-25 22:40
+updated: 2026-12-11 12:12
 type: Game
-draft: true
+draft: false
 title: "Defender's Quest: Valley of the Forgotten"
 aliases:
 category:
@@ -14,22 +14,19 @@ negative: 144
 release_date: 2012-10-30
 genre:
   - Indie
-  - RPG
   - Strategy
 tags:
   - tower_defense
   - female_protagonist
-  - tactical_rpg
   - strategy
-  - rpg
   - 2d
-  - story_rich
-  - pixel_graphics
-  - zombies
   - fantasy
-status:
-rating:
+  - pixel
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/218410.jpg
 ---
 ## Описание

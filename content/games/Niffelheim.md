@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:54
-updated:
+---
+created: 2019-11-10T22:54:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Niffelheim
 aliases:
 category:
@@ -16,22 +16,22 @@ genre:
   - Action
   - Adventure
   - Indie
-  - RPG
-  - Simulation
 tags:
   - mythology
   - co-op
-  - rpg
   - crafting
   - sandbox
   - 2d
   - survival
-  - open_world_survival_craft
   - base-building
   - online_co-op
-status:
-rating:
+status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/351100.jpg
 ---
 ## Описание

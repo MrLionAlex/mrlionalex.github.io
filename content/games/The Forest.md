@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:44
-updated:
+---
+created: 2024-08-27T22:44:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: The Forest
 aliases:
 category:
@@ -15,10 +15,7 @@ release_date: 2018-04-30
 genre:
   - Action
   - Adventure
-  - Indie
-  - Simulation
 tags:
-  - open_world_survival_craft
   - survival
   - horror
   - open_world
@@ -26,11 +23,15 @@ tags:
   - adventure
   - building
   - survival_horror
-  - first-person
   - action
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - twitch
 cover: /static/games/covers/242760.jpg
 ---
 ## Описание

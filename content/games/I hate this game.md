@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:25
-updated:
+---
+created: 2020-01-08T23:25:00
+updated: 2026-12-11T06:41:00
 type: Game
-draft: true
+draft: false
 title: I hate this game
 aliases:
 category:
@@ -17,18 +17,19 @@ genre:
 tags:
   - indie
   - puzzle
-  - pixel_graphics
-  - great_soundtrack
   - logic
   - 2d
   - minimalist
   - platformer
-  - puzzle-platformer
   - funny
-status:
-rating:
+  - pixel
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/976010.jpg
 ---
 ## Описание
-I hate this game — это логическая игра, где геймплей меняется каждый уровень. Решай мозгодробительные головоломки и используй забытые функции твоего ПК! Будь внимательным, взаимодействуй со всем, что ты видишь на экране.
+**I hate this game** — это логическая игра, где геймплей меняется каждый уровень. Решай мозгодробительные головоломки и используй забытые функции твоего ПК! Будь внимательным, взаимодействуй со всем, что ты видишь на экране.

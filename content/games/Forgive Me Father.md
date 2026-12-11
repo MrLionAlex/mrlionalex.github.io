@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:37
-updated:
+---
+created: 2024-09-23T23:37:00
+updated: 2026-12-12T12:12:00
 type: Game
-draft: true
+draft: false
 title: Forgive Me Father
 aliases:
 category:
@@ -17,19 +17,20 @@ genre:
   - Indie
 tags:
   - fps
-  - boomer_shooter
-  - lovecraftian
   - action
-  - shooter
   - retro
-  - first-person
   - indie
-  - 3d
   - stylized
-status:
-rating:
+  - lovecraft
+  - shooter
+status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1590910.jpg
 ---
 ## Описание
-Forgive Me Father - мрачный, олдскульный шутер, созданный в стилистике комиксов по мотивам романов Г.Ф. Лавкрафта. Сможете ли вы продержаться достаточно долго в охваченном безумием мире, чтобы найти ответы и искупление?
+**Forgive Me Father** - мрачный, олдскульный шутер, созданный в стилистике комиксов по мотивам романов Г.Ф. Лавкрафта. Сможете ли вы продержаться достаточно долго в охваченном безумием мире, чтобы найти ответы и искупление?

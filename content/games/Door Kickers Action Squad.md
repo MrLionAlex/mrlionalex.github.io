@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:15
-updated:
+---
+created: 2024-12-01T23:15:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Door Kickers: Action Squad"
 aliases:
 category:
@@ -29,9 +29,13 @@ tags:
   - shooter
   - simulation
   - tactical
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - tv
+  - pc
+  - controller
+  - co-op
 cover: /static/games/covers/686200.jpg
 ---
 ## Описание

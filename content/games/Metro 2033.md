@@ -1,5 +1,5 @@
-﻿---
-created: 2026-11-15 22:35
+---
+created: 2013-07-14T22:35:00
 updated:
 type: Game
 draft: true
@@ -19,15 +19,14 @@ tags:
   - post-apocalyptic
   - action
   - atmospheric
-  - horror
-  - singleplayer
-  - based_on_a_novel
   - shooter
-  - story_rich
-  - first-person
-status:
-rating:
+  - story
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/43110.jpg
 ---
 ## Описание

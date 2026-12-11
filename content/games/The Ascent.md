@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:25
-updated:
+---
+created: 2026-08-16T23:25:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: The Ascent
 aliases:
 category:
@@ -16,22 +16,22 @@ genre:
   - Action
   - Adventure
   - Indie
-  - RPG
 tags:
-  - top-down_shooter
   - cyberpunk
-  - rpg
   - co-op
   - action
   - shooter
-  - open_world
   - isometric
   - indie
   - adventure
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/979690.jpg
 ---
 ## Описание
-The Ascent — экшн-RPG в духе киберпанка с режимами одиночной и кооперативной игры. Владеющая всем (и вами) мегакорпорация «Асцент Груп» внезапно прекращает свое существование. Сумеете выжить без нее?
+**The Ascent** — экшн-RPG в духе киберпанка с режимами одиночной и кооперативной игры. Владеющая всем (и вами) мегакорпорация «Асцент Груп» внезапно прекращает свое существование. Сумеете выжить без нее?

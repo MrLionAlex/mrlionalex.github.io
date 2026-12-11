@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:05
-updated:
+---
+created: 2026-09-25T23:05:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Human Fall Flat
 aliases:
 category:
@@ -21,17 +21,15 @@ tags:
   - co-op
   - funny
   - puzzle
-  - multiplayer
   - physics
-  - adventure
-  - sandbox
-  - puzzle-platformer
-  - open_world
-  - action
-status:
-rating:
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - controller
+  - co-op
+  - twitch
 cover: /static/games/covers/477160.jpg
 ---
 ## Описание
-Human Fall Flat — это уморительно смешной платформер в изменчивом мире снов. Играть можно одному или позвать до семи друзей, а бесплатные новые уровни станут настоящим подарком для фанатов!
+**Human Fall Flat** — это уморительно смешной платформер в изменчивом мире снов. Играть можно одному или позвать до семи друзей, а бесплатные новые уровни станут настоящим подарком для фанатов!

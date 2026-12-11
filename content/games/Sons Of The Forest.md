@@ -1,8 +1,8 @@
 ---
-created: 2026-11-15 23:34
+created: 2026-11-06T23:34:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Sons Of The Forest
 aliases:
 category:
@@ -25,15 +25,17 @@ tags:
   - crafting
   - building
 status: Пройдено
-rating: "7"
+rating: 7
 platform:
-  - pc
+  - fullpc
   - kb
   - mouse
+  - co-op
 cover: /static/games/covers/1326470.jpg
 ---
 ## Описание
 Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.
 
+---
 ## Отзыв
 Прекрасное продолжение [[The Forest]]. 

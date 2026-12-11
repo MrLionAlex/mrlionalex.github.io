@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:13
-updated:
+---
+created: 2023-02-04T23:13:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Raft
 aliases:
 category:
@@ -15,21 +15,21 @@ release_date: 2022-06-20
 genre:
   - Adventure
   - Indie
-  - Simulation
 tags:
   - survival
-  - multiplayer
-  - open_world_survival_craft
   - co-op
   - crafting
   - open_world
   - building
   - base-building
-  - online_co-op
   - adventure
-status:
-rating:
+status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/648800.jpg
 ---
 ## Описание

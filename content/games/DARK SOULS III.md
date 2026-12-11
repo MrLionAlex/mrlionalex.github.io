@@ -1,9 +1,9 @@
-﻿---
-created: 2026-11-15 22:57
-updated:
+---
+created: 2020-12-30T22:57:00
+updated: 2026-12-11T12:32:00
 type: Game
-draft: true
-title: DARK SOULS™ III
+draft: false
+title: DARK SOULS III
 aliases:
 category:
   - games
@@ -20,14 +20,14 @@ tags:
   - difficult
   - rpg
   - atmospheric
-  - lore-rich
-  - third_person
   - exploration
-  - story_rich
-  - action_rpg
-status:
-rating:
+  - story
+  - lore
+status: Ожидает
+rating: 6
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/374320.jpg
 ---
 ## Описание

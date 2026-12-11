@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 22:35
-updated:
+---
+created: 2020-10-04T22:35:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Serious Sam 3: BFE"
 aliases:
 category:
@@ -22,13 +22,14 @@ tags:
   - co-op
   - comedy
   - online_co-op
-  - multiplayer
   - shooter
-  - first-person
   - aliens
-status:
-rating:
+status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/41070.jpg
 ---
 ## Описание

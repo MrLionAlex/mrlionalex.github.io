@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:28
-updated:
+---
+created: 2026-01-06T23:28:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: The Last Spell
 aliases:
 category:
@@ -14,23 +14,19 @@ negative: 1148
 release_date: 2023-03-09
 genre:
   - Action
-  - Indie
-  - RPG
   - Strategy
 tags:
-  - turn-based_strategy
   - strategy
-  - rpg
-  - singleplayer
-  - turn-based_tactics
   - tactical
   - turn-based_combat
   - turn-based
-  - tactical_rpg
-  - strategy_rpg
-status:
-rating:
+  - rogue-like
+status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1105670.jpg
 ---
 ## Описание

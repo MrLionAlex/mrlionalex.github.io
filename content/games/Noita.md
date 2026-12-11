@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:22
-updated:
+---
+created: 2024-10-23T23:22:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
+draft: false
 title: Noita
 aliases:
 category:
@@ -14,14 +14,10 @@ negative: 3982
 release_date: 2020-10-15
 genre:
   - Action
-  - Adventure
   - Indie
-  - RPG
-  - Simulation
 tags:
   - physics
   - rogue-like
-  - pixel_graphics
   - difficult
   - dungeon_crawler
   - sandbox
@@ -29,9 +25,14 @@ tags:
   - 2d
   - open_world
   - perma_death
-status:
-rating:
+  - pixel
+status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/881100.jpg
 ---
 ## Описание

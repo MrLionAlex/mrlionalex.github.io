@@ -1,8 +1,8 @@
-﻿---
-created: 2026-11-15 23:28
-updated:
+---
+created: 2022-01-02T23:28:00
+updated: 2026-12-11T20:02:00
 type: Game
-draft: true
+draft: false
 title: Cyberpunk 2077
 aliases:
 category:
@@ -11,23 +11,27 @@ playtime: 33.7
 last_played: 2022-01-02
 positive: 795823
 negative: 111382
-release_date: 
+release_date: 2022-12-10
 genre:
   - RPG
+  - Action
+  - Adventure
 tags:
   - cyberpunk
   - open_world
   - nudity
   - rpg
-  - singleplayer
-  - story_rich
   - fps
   - sci-fi
   - futuristic
-  - first-person
-status:
-rating:
+  - story
+status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1091500.jpg
 ---
 ## Описание
+**Cyberpunk 2077** — приключенческая ролевая игра с открытым миром, действие которой происходит в футуристическом мегаполисе Найт-Сити, где выше всего ценятся власть, роскошь и модификации тела.

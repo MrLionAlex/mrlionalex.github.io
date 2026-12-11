@@ -1,9 +1,9 @@
-﻿---
-created: 2026-11-15 23:37
-updated:
+---
+created: 2026-10-23T23:37:00
+updated: 2026-12-11T12:12:00
 type: Game
-draft: true
-title: "PlateUp!"
+draft: false
+title: PlateUp!
 aliases:
 category:
   - games
@@ -13,24 +13,22 @@ positive: 18212
 negative: 1065
 release_date: 2022-08-04
 genre:
-  - Action
   - Casual
   - Indie
-  - Strategy
 tags:
   - co-op
   - management
   - cooking
   - local_co-op
-  - rogue-lite
-  - building
-  - rogue-like
   - cute
-  - online_co-op
   - funny
-status:
-rating:
+status: Ожидает
+rating: 6
 platform:
+  - fullpc
+  - controller
+  - co-op
+  - twitch
 cover: /static/games/covers/1599600.jpg
 ---
 ## Описание

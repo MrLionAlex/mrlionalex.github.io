@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-11-15 22:43
 updated:
 type: Game
@@ -11,7 +11,7 @@ playtime: 17.4
 last_played: 2019-03-24
 positive: 2096
 negative: 1093
-release_date: 
+release_date:
 genre:
   - RPG
 tags:
@@ -26,7 +26,7 @@ tags:
   - first-person
   - open_world
 status:
-rating:
+rating: 2
 platform:
 ---
 ## Описание

@@ -13140,7 +13140,8 @@ var ICON_KEYS = {
 var STATUS_CLASS = {
   "\u041F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "game-status-completed",
   "\u0418\u0433\u0440\u0430\u044E": "game-status-playing",
-  "\u0411\u0440\u043E\u0448\u0435\u043D\u043E": "game-status-dropped"
+  "\u0411\u0440\u043E\u0448\u0435\u043D\u043E": "game-status-dropped",
+  "\u041E\u0436\u0438\u0434\u0430\u0435\u0442": "game-status-await"
 };
 function renderPlatform(raw) {
   if (!raw) return null;
@@ -13198,7 +13199,8 @@ var ICON_KEYS2 = {
 var STATUS_CLASS2 = {
   "\u041F\u0440\u043E\u0439\u0434\u0435\u043D\u043E": "game-status-completed",
   "\u0418\u0433\u0440\u0430\u044E": "game-status-playing",
-  "\u0411\u0440\u043E\u0448\u0435\u043D\u043E": "game-status-dropped"
+  "\u0411\u0440\u043E\u0448\u0435\u043D\u043E": "game-status-dropped",
+  "\u041E\u0436\u0438\u0434\u0430\u0435\u0442": "game-status-await"
 };
 function renderPlatform2(raw) {
   if (!raw) return null;

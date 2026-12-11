@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-11-15 23:23
 updated:
 type: Game
-draft: true
+draft: false
 title: Cat Quest II
 aliases:
 category:
@@ -20,17 +20,18 @@ genre:
 tags:
   - adventure
   - exploration
-  - action_rpg
   - hack_and_slash
   - rpg
-  - character_customization
-  - local_co-op
   - action
   - cute
   - cats
-status:
-rating:
+  - co-op
+status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - controller
+  - twitch
 cover: /static/games/covers/914710.jpg
 ---
 ## Описание
