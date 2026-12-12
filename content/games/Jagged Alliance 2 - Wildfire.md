@@ -1,13 +1,13 @@
 ﻿---
 created: 2026-11-15 22:40
-updated:
+updated: 2026-12-12T06:21
 type: Game
 draft: true
 title: Jagged Alliance 2 - Wildfire 
 aliases:
 category:
   - games
-playtime: 3
+playtime: 3.0
 last_played: 2022-12-19
 positive: 1104
 negative: 277

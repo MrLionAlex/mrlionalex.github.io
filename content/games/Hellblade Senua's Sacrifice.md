@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:00
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: false
 title: "Hellblade: Senua's Sacrifice"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.8
 last_played: 2023-10-14
-positive: 60384
-negative: 6664
+positive: 60453
+negative: 6686
 release_date: 2017-08-08
 genre:
   - Action

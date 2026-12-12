@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:06
-updated:
+updated: 2026-12-12T06:28
 type: Game
 draft: true
 title: Let Them Come
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.1
 last_played: 2026-10-23
-positive: 1102
-negative: 195
+positive: 925
+negative: 166
 release_date: 2017-10-03
 genre:
   - Action

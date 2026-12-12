@@ -1,6 +1,6 @@
 ---
 created: 2021-06-11 22:31
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:15
 draft: false
 title: BioShock Infinite
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 20.8
 last_played: 2021-06-11
-positive: 102829
-negative: 7217
+positive: 102968
+negative: 7258
 release_date: 
 genre:
   - Action

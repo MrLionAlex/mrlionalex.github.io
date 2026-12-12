@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:35
-updated:
+updated: 2026-12-12T06:19
 type: Game
 draft: true
 title: Bastion
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.5
 last_played: 2013-07-14
-positive: 26855
-negative: 1412
+positive: 26872
+negative: 1420
 release_date: 2011-08-16
 genre:
   - Action

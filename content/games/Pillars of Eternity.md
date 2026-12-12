@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:50
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:04
 draft: true
 title: Pillars of Eternity
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 92.5
 last_played: 2022-02-24
-positive: 15014
-negative: 2051
+positive: 15055
+negative: 2065
 release_date:
 genre:
   - RPG

@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:57
-updated:
+updated: 2026-12-12T06:25
 type: Game
 draft: true
 title: "Divinity: Original Sin Enhanced Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 14.8
 last_played: 2025-03-26
-positive: 24791
-negative: 3131
+positive: 24945
+negative: 3160
 release_date: 2015-10-27
 genre:
   - Adventure

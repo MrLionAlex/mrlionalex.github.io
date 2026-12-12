@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 23:00
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: true
 title: Plantera
 aliases:
 category:
   - games
-playtime: 1
+playtime: 1.1
 last_played: 2018-12-01
-positive: 5131
-negative: 654
+positive: 4018
+negative: 515
 release_date: 2016-01-28
 genre:
   - Casual

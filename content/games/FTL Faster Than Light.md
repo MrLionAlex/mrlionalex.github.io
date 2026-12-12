@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:39
-updated:
+updated: 2026-12-12T06:20
 type: Game
 draft: true
 title: "FTL: Faster Than Light"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 10.6
 last_played: 2020-02-22
-positive: 59835
-negative: 3274
+positive: 59947
+negative: 3286
 release_date: 2012-09-14
 genre:
   - Indie

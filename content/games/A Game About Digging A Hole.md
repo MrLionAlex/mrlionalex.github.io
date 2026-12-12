@@ -2,7 +2,7 @@
 created: 2026-11-15 23:51
 updated: 2026-12-12T03:50:19
 draft: false
-title: A Game About Digging A Hole™
+title: A Game About Digging A Hole
 aliases:
 category:
   - games

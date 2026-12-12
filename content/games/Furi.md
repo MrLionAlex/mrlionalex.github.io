@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 23:01
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: true
 title: Furi
 aliases:
 category:
   - games
-playtime: 1.8
+playtime: 1.9
 last_played: 2025-07-03
-positive: 10217
-negative: 1092
+positive: 10239
+negative: 1093
 release_date: 2016-07-05
 genre:
   - Action

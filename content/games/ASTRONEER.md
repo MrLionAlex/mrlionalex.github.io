@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 22:55
-updated:
+updated: 2026-12-12T06:25
 type: Game
 draft: true
 title: ASTRONEER
 aliases:
 category:
   - games
-playtime: 6.4
+playtime: 6.5
 last_played: 2024-03-14
-positive: 109802
-negative: 9565
+positive: 110210
+negative: 9589
 release_date: 2019-02-05
 genre:
   - Adventure

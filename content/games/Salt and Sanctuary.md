@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:49
-updated:
+updated: 2026-12-12T06:23
 type: Game
 draft: true
 title: Salt and Sanctuary
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.5
 last_played: 2017-05-03
-positive: 17996
-negative: 2191
+positive: 18031
+negative: 2196
 release_date: 2016-05-17
 genre:
   - Action

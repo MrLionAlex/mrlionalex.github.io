@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:49
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:04
 draft: false
 title: Armello
 aliases:

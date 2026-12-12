@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:34
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T05:59
 draft: true
 title: Samorost 2
 aliases:

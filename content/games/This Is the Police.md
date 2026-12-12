@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 23:03
-updated:
+updated: 2026-12-12T06:27
 type: Game
 draft: true
 title: This Is the Police
 aliases:
 category:
   - games
-playtime: 1
+playtime: 1.0
 last_played: 2025-07-09
-positive: 8820
-negative: 1832
+positive: 7627
+negative: 1583
 release_date: 2016-08-02
 genre:
   - Adventure

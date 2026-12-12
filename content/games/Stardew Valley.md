@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 23:00
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: true
 title: Stardew Valley
 aliases:
 category:
   - games
-playtime: 82
+playtime: 82.0
 last_played: 2022-11-06
-positive: 891619
-negative: 13322
+positive: 896894
+negative: 13361
 release_date: 2016-02-26
 genre:
   - Indie

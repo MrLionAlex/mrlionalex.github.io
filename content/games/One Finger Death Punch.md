@@ -1,15 +1,15 @@
 ﻿---
 created: 2026-11-15 22:47
-updated:
+updated: 2026-12-12T06:23
 type: Game
 draft: true
 title: One Finger Death Punch
 aliases:
 category:
   - games
-playtime: 4.4
+playtime: 4.5
 last_played: 2019-03-24
-positive: 12304
+positive: 12305
 negative: 251
 release_date: 2014-03-03
 genre:

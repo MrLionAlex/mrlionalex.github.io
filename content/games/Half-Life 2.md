@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:29
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:14
 draft: true
 title: Half-Life 2
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 8.0
 last_played: 2015-06-23
-positive: 200467
-negative: 4726
+positive: 201558
+negative: 4732
 release_date: 2004-11-16
 genre:
   - Action

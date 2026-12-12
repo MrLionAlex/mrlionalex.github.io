@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:54
-updated:
+updated: 2026-12-12T06:25
 type: Game
 draft: true
 title: Keep Talking and Nobody Explodes
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 2.8
 last_played: 2025-03-23
-positive: 14023
+positive: 14045
 negative: 382
 release_date: 2015-10-08
 genre:

@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 22:53
-updated:
+updated: 2026-12-12T06:24
 type: Game
 draft: true
 title: Shadow Warrior 2
 aliases:
 category:
   - games
-playtime: 4
+playtime: 4.0
 last_played: 2024-08-05
-positive: 21098
-negative: 3104
+positive: 21103
+negative: 3111
 release_date: 2016-10-13
 genre:
   - Action

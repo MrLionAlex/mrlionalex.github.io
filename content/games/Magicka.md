@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:35
-updated:
+updated: 2026-12-12T06:19
 type: Game
 draft: true
 title: Magicka
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 37.1
 last_played: 2023-06-01
-positive: 16260
-negative: 2956
+positive: 16262
+negative: 2969
 release_date: 2011-01-25
 genre:
   - Action

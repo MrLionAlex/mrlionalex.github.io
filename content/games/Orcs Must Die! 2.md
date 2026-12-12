@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:36
-updated:
+updated: 2026-12-12T06:20
 type: Game
 draft: true
 title: "Orcs Must Die! 2"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 19.9
 last_played: 2023-04-22
-positive: 11917
-negative: 1028
+positive: 11923
+negative: 1036
 release_date: 2012-07-30
 genre:
   - Action

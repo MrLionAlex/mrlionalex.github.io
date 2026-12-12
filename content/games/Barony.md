@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:57
-updated:
+updated: 2026-12-12T06:25
 type: Game
 draft: true
 title: Barony
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.7
 last_played: 2026-07-28
-positive: 11880
-negative: 1157
+positive: 12168
+negative: 1168
 release_date: 2015-06-23
 genre:
   - Action

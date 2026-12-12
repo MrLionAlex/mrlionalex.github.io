@@ -1,13 +1,13 @@
 ﻿---
 created: 2026-11-15 22:51
-updated:
+updated: 2026-12-12T06:24
 type: Game
 draft: true
 title: Savage Lands
 aliases:
 category:
   - games
-playtime: 6.6
+playtime: 6.7
 last_played: 2015-05-10
 positive: 2376
 negative: 1802
