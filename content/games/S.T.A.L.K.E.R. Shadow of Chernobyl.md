@@ -2,7 +2,7 @@
 created: 2026-11-15 22:31
 updated: 2026-12-12T06:15
 draft: true
-title:"S.T.A.L.K.E.R.: Shadow of Chernobyl"
+title: "S.T.A.L.K.E.R.: Shadow of Chernobyl"
 aliases:
 category:
   - games

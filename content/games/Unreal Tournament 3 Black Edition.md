@@ -3,7 +3,7 @@ created: 2026-11-15 22:32
 updated:
 type: Game
 draft: true
-title:"Unreal Tournament 3: Black Edition"
+title: "Unreal Tournament 3: Black Edition"
 aliases:
 category:
   - games

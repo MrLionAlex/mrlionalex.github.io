@@ -3,7 +3,7 @@ created: 2024-06-12T23:47:00
 updated: 2026-12-12T03:50:19
 type: Game
 draft: false
-title:"SCP: Descent"
+title: "SCP: Descent"
 aliases:
 category:
   - games

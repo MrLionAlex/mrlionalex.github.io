@@ -3,7 +3,7 @@ created: 2025-09-06T22:35:00
 updated: 2026-12-12T06:00
 type: Game
 draft: false
-title:"Saints Row: The Third"
+title: "Saints Row: The Third"
 aliases:
 category:
   - games

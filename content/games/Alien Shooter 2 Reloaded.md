@@ -2,7 +2,7 @@
 created: 2026-11-15 22:34
 updated: 2026-12-12T05:59
 draft: false
-title:"Alien Shooter 2: Reloaded"
+title: "Alien Shooter 2: Reloaded"
 aliases:
 category:
   - games

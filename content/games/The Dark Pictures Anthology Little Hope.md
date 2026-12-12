@@ -3,7 +3,7 @@ created: 2026-02-23T23:30:00
 updated: 2026-12-12T03:50:18
 type: Game
 draft: false
-title:"The Dark Pictures Anthology: Little Hope"
+title: "The Dark Pictures Anthology: Little Hope"
 aliases:
 category:
   - games

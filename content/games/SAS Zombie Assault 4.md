@@ -3,7 +3,7 @@ created: 2026-11-15 23:14
 updated:
 type: Game
 draft: true
-title:"SAS: Zombie Assault 4"
+title: "SAS: Zombie Assault 4"
 aliases:
 category:
   - games

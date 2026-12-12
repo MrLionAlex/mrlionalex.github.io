@@ -3,7 +3,7 @@ created: 2026-11-15 22:42
 updated:
 type: Game
 draft: true
-title:"Divinity: Original Sin (Classic)"
+title: "Divinity: Original Sin (Classic)"
 aliases:
 category:
   - games

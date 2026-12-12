@@ -3,7 +3,7 @@ created: 2026-11-15 22:32
 updated:
 type: Game
 draft: true
-title:"Dragon Age: Origins"
+title: "Dragon Age: Origins"
 aliases:
 category:
   - games

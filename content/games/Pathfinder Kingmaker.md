@@ -3,7 +3,7 @@ created: 2021-07-04T23:12:00
 updated: 2026-12-12T03:50:18
 type: Game
 draft: false
-title:"Pathfinder: Kingmaker"
+title: "Pathfinder: Kingmaker"
 aliases:
 category:
   - games

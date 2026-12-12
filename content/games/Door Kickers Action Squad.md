@@ -3,7 +3,7 @@ created: 2024-12-01T23:15:00
 updated: 2026-12-12T03:50:18
 type: Game
 draft: false
-title:"Door Kickers: Action Squad"
+title: "Door Kickers: Action Squad"
 aliases:
 category:
   - games

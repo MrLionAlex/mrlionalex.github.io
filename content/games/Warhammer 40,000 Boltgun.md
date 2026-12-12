@@ -3,7 +3,7 @@ created: 2026-11-15 23:41
 updated:
 type: Game
 draft: true
-title:"Warhammer 40,000: Boltgun"
+title: "Warhammer 40,000: Boltgun"
 aliases:
 category:
   - games

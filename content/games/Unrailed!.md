@@ -3,7 +3,7 @@ created: 2026-11-15 23:26
 updated:
 type: Game
 draft: true
-title:"Unrailed!"
+title: "Unrailed!"
 aliases:
 category:
   - games

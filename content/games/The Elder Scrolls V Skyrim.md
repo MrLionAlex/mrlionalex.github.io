@@ -3,7 +3,7 @@ created: 2026-11-15 22:35
 updated: 2026-12-12T06:19
 type: Game
 draft: true
-title:"The Elder Scrolls V: Skyrim"
+title: "The Elder Scrolls V: Skyrim"
 aliases:
 category:
   - games

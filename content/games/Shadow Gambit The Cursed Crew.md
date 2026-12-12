@@ -3,7 +3,7 @@ created: 2026-11-15 23:37
 updated:
 type: Game
 draft: true
-title:"Shadow Gambit: The Cursed Crew"
+title: "Shadow Gambit: The Cursed Crew"
 aliases:
 category:
   - games
