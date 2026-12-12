@@ -3,7 +3,7 @@ created: 2026-11-15 22:39
 updated: 2026-12-12T06:20
 type: Game
 draft: true
-title: "South Park™: The Stick of Truth™"
+title:""South Park™: The Stick of Truth™""
 aliases:
 category:
   - games

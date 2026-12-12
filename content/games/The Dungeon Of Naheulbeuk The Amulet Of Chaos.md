@@ -3,7 +3,7 @@ created: 2024-11-04T23:24:00
 updated: 2026-12-12T03:50:18
 type: Game
 draft: false
-title: "The Dungeon Of Naheulbeuk: The Amulet Of Chaos"
+title:""The Dungeon Of Naheulbeuk: The Amulet Of Chaos""
 aliases:
 category:
   - games

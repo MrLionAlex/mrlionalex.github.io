@@ -3,7 +3,7 @@ created: 2026-12-12 06:08
 updated:
 type: Game
 draft: true
-title: Northgard: Definitive Edition
+title: "Northgard: Definitive Edition"
 aliases:
 category:
   - games

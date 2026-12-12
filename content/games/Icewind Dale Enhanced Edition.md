@@ -3,7 +3,7 @@ created: 2026-11-15 22:51
 updated:
 type: Game
 draft: true
-title: "Icewind Dale: Enhanced Edition"
+title:""Icewind Dale: Enhanced Edition""
 aliases:
 category:
   - games

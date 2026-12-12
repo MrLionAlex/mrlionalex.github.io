@@ -3,7 +3,7 @@ created: 2026-11-15 22:54
 updated:
 type: Game
 draft: true
-title: "Death's Gambit: Afterlife"
+title:""Death's Gambit: Afterlife""
 aliases:
 category:
   - games

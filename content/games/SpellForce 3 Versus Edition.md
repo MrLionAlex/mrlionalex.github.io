@@ -3,7 +3,7 @@ created: 2026-11-15 23:36
 updated:
 type: Game
 draft: true
-title: "SpellForce 3: Versus Edition"
+title:""SpellForce 3: Versus Edition""
 aliases:
 category:
   - games

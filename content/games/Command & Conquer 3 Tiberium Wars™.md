@@ -3,7 +3,7 @@ created: 2026-12-12 06:43
 updated:
 type: Game
 draft: true
-title: Command & Conquer 3: Tiberium Wars™
+title: "Command & Conquer 3: Tiberium Wars™"
 aliases:
 category:
   - games

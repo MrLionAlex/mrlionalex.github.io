@@ -3,7 +3,7 @@ created: 2026-11-15 22:43
 updated:
 type: Game
 draft: true
-title: "Might & Magic X - Legacy "
+title:""Might & Magic X - Legacy ""
 aliases:
 category:
   - games

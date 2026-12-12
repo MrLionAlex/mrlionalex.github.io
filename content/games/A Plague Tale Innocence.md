@@ -2,7 +2,7 @@
 created: 2026-11-15 23:17
 updated: 2026-12-12T03:50:18
 draft: false
-title: "A Plague Tale: Innocence"
+title:""A Plague Tale: Innocence""
 aliases:
 category:
   - games

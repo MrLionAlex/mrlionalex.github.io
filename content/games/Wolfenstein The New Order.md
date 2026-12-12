@@ -3,7 +3,7 @@ created: 2026-12-12 06:44
 updated:
 type: Game
 draft: true
-title: Wolfenstein: The New Order
+title: "Wolfenstein: The New Order"
 aliases:
 category:
   - games

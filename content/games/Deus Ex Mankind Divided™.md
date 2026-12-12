@@ -1,0 +1,41 @@
+---
+created: 2026-12-12 07:02
+updated:
+type: Game
+draft: true
+title: "Deus Ex: Mankind Divided™"
+aliases:
+category:
+  - games
+playtime: 4.6
+last_played: 2020-04-04
+positive: 23868
+negative: 7029
+release_date: 2016-08-23
+genre:
+  - Action
+  - Rpg
+tags:
+  - cyberpunk
+  - stealth
+  - rpg
+  - scifi
+  - story_rich
+  - action
+  - atmospheric
+  - immersive_sim
+  - singleplayer
+  - firstperson
+status:
+rating:
+platform:
+cover: /static/games/covers/337000.jpg
+steamId: 337000
+---
+
+## Описание
+Став тайным агентом, Адам Дженсен вынужден действовать в мире, который презирает ему подобных. Используя обновленный арсенал современного оружия и аугментаций, он должен найти верных людей и подобрать к ним подход, чтобы раскрыть впечатляющий всемирный заговор.
+
+## Отзыв
+
+## Ссылки

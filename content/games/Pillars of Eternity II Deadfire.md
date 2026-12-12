@@ -3,7 +3,7 @@ created: 2026-11-15 23:08
 updated:
 type: Game
 draft: true
-title: "Pillars of Eternity II: Deadfire"
+title:""Pillars of Eternity II: Deadfire""
 aliases:
 category:
   - games

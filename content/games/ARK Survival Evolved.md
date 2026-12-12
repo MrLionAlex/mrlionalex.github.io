@@ -2,7 +2,7 @@
 created: 2026-12-12 05:37
 updated: 2026-12-12T06:06
 draft: true
-title: ARK: Survival Evolved
+title: "ARK: Survival Evolved"
 aliases:
 category:
   - games

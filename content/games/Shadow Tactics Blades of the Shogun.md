@@ -3,7 +3,7 @@ created: 2023-12-22T23:00:00
 updated: 2026-12-12T06:07
 type: Game
 draft: true
-title: "Shadow Tactics: Blades of the Shogun"
+title:""Shadow Tactics: Blades of the Shogun""
 aliases:
 category:
   - games

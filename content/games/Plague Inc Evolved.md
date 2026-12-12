@@ -3,7 +3,7 @@ created: 2026-11-15 22:44
 updated: 2026-12-12T06:22
 type: Game
 draft: true
-title: "Plague Inc: Evolved"
+title:""Plague Inc: Evolved""
 aliases:
 category:
   - games

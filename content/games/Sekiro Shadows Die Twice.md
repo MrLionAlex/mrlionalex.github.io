@@ -2,7 +2,7 @@
 created: 2026-11-15 23:20
 updated: 2026-12-12T03:50:18
 draft: true
-title: "Sekiro: Shadows Die Twice"
+title:""Sekiro: Shadows Die Twice""
 aliases:
 category:
   - games
