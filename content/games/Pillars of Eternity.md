@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 22:50
-updated:
-type: Game
+updated: 2026-12-12T03:50:17
 draft: true
 title: Pillars of Eternity
 aliases:
@@ -32,5 +31,6 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/291650.jpg
+steamId: 291650
 ---
 ## Описание

@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/1046030.jpg
+steamId: 1046030
 ---
 ## Описание
 ISLANDERS – это минималистичная стратегия про строительство городов на красочных островах.

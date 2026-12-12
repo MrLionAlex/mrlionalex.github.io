@@ -30,5 +30,6 @@ status:
 rating:
 platform:
 cover: /static/games/covers/391220.jpg
+steamId: 391220
 ---
 ## Описание

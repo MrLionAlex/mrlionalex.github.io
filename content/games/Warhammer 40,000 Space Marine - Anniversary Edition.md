@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/55150.jpg
+steamId: 55150
 ---
 ## Описание
 В игре Warhammer 40,000 Space Marine вам отводится роль капитана Титуса, космодесантника ордена Ультрамаринов, закаленного в огне бесчисленных сражений.

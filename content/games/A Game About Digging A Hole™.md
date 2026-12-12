@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:51
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: A Game About Digging A Hole™
 aliases:
@@ -29,6 +28,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/3244220.jpg
+steamId: 3244220
 ---
 ## Описание
 Минималистичная игра о копании ямы в саду недавно приобретенного дома. Собирайте ресурсы, продавайте их, улучшайте свое оборудование и раскройте таинственную тайну. Стоит всего одну чашку кофе!

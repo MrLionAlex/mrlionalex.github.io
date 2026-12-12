@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:23
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Cat Quest II
 aliases:
@@ -33,6 +32,7 @@ platform:
   - controller
   - twitch
 cover: /static/games/covers/914710.jpg
+steamId: 914710
 ---
 ## Описание
 На волне успеха теперь уже всем известного CAT QUEST разработчики – The Gentlebros – возвращаются в Фелингард, добавив еще больше взрывных заклинаний, еще больше вариантов оружия, великолепную механику смены персонажа и совместную локальную игру!

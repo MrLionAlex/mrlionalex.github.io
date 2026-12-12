@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/935580.jpg
+steamId: 935580
 ---
 ## Описание
 Найти выход из лечебницы, в продолжении одной из лучших игр жанра квест и ужасы!

@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 22:34
-updated:
-type: Game
+updated: 2026-12-12T03:50:17
 draft: false
 title: Machinarium
 aliases:
@@ -29,6 +28,7 @@ platform:
   - fullpc
   - mouse
 cover: /static/games/covers/40700.jpg
+steamId: 40700
 ---
 ## Описание
 Machinarium — это отмеченная наградами приключенческая игра от создателей Phonopolis, CHUCHEL и серии Samorost. Помогите роботу Йозефу спасти его подружку Берту, похищенную бандитами из Братства Чёрных Шляп!

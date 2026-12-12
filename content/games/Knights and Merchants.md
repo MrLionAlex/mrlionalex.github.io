@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/253900.jpg
+steamId: 253900
 ---
 ## Описание
 KNIGHTS and MERCHANTS recreates the era of the Middle Ages. Apart from the purely fictitious geography of our world, all game elements and scenes are based on the Anglo-Saxon period, 1200 A.D. And we haven't used imaginary elements like fabled creatures, either. The player takes on the role of an ordinary captain in the Palace Guard.

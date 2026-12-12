@@ -1,6 +1,6 @@
 ---
 created: 2026-02-23T23:30:00
-updated: 2026-12-09T12:02:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: "The Dark Pictures Anthology: Little Hope"
@@ -29,6 +29,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/1194630.jpg
+steamId: 1194630
 ---
 ## Описание
 4 студента и профессор застряли в заброшенном городе Литтл Хоуп и пытаются скрыться от демонов, которые неустанно преследуют их в непроходимом тумане.

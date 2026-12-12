@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/13230.jpg
+steamId: 13230
 ---
 ## Описание
 Unreal Tournament 2004 is a multiplayer first person shooter that combines the kill-or-be-killed experience of gladiatorial combat with cutting-edge technology. Ten game modes - both team-based and &quot;every man for himself&quot; -- provide even the most hardcore gamer with palm-sweating challenges through unbelievably detailed indoor...

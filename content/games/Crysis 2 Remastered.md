@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/2096600.jpg
+steamId: 2096600
 ---
 ## Описание
 В Crysis 2 Remastered вы сможете вновь окунуться в мир легендарного боевика Crysis 2, оптимизированный для современных систем.

@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/391540.jpg
+steamId: 391540
 ---
 ## Описание
 UNDERTALE! The RPG game where you don't have to destroy anyone.

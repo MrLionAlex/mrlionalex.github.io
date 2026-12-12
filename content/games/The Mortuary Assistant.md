@@ -1,6 +1,6 @@
 ---
 created: 2026-03-19T23:33:00
-updated: 2026-12-09T07:26:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: The Mortuary Assistant
@@ -30,6 +30,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/1295920.jpg
+steamId: 1295920
 ---
 ## Описание
 Alone with the dead... Embalm corpses, banish demons, save your soul.

@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/860950.jpg
+steamId: 860950
 ---
 ## Описание
 В игре Mark of the Ninja Remastered вы узнаете, что значит быть настоящим ниндзя.

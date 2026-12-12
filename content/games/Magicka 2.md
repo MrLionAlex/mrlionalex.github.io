@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/238370.jpg
+steamId: 238370
 ---
 ## Описание
 The world’s most irreverent co-op action adventure returns! In the next chapter of Magicka, players ascend from the ruins of Aldrheim to experience a Midgård almost wiped free of Wizards after the Wizard Wars, with the few that do remain having either gone mad or extremely hostile toward all others

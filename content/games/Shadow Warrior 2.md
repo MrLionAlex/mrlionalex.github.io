@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/324800.jpg
+steamId: 324800
 ---
 ## Описание
 Shadow Warrior 2 — потрясающее продолжение оригинального шутера от первого лица, созданное компанией Flying Wild Hog.

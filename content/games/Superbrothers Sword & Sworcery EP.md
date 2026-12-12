@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/204060.jpg
+steamId: 204060
 ---
 ## Описание
 Traverse a mythic little realm, use a sword to do battle &amp; evoke sworcery to solve mystical musical mysteries.

@@ -22,6 +22,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/1068820.jpg
+steamId: 1068820
 ---
 ## Описание
 OVR Toolkit is a utility application designed to make viewing the desktop in VR simple and fast, it allows for viewing the desktop within VR, mouse input, typing with a virtual keyboard, and quickly switching between windows. You can also control your media, see time, and more!

@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/107100.jpg
+steamId: 107100
 ---
 ## Описание
 Откройте секреты Бедствия, таинственной катастрофы, разделившей мир на части.

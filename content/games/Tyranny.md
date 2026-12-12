@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/362960.jpg
+steamId: 362960
 ---
 ## Описание
 Сыграйте в ролевую игру, в которой из-за вашего выбора меняется сам игровой мир.

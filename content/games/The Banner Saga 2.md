@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/281640.jpg
+steamId: 281640
 ---
 ## Описание
 Игра The Banner Saga 2 – это продолжение захватывающей саги, получившей множество наград и номинированной на премию BAFTA. Игра начинается вскоре после событий The Banner Saga.

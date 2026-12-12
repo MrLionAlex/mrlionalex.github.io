@@ -1,13 +1,12 @@
 ---
 created: 2026-08-24T23:23:00
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Death's Door
 aliases:
 category:
   - games
-playtime: 28
+playtime: 28.0
 last_played: 2026-08-24
 positive: 19238
 negative: 1486
@@ -35,6 +34,7 @@ platform:
   - controller
   - twitch
 cover: /static/games/covers/894020.jpg
+steamId: 894020
 ---
 ## Описание
 Сбор душ умерших от звонка до звонка — серые будни любой вороны, зарабатывающей на жизнь честным трудом. Однако работа может заиграть новыми красками, когда порученная тебе душа похищена, а отчаянный вор скрылся в краях, неподвластных смерти.

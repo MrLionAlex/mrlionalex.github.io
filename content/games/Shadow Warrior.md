@@ -1,13 +1,13 @@
 ---
 created: 2023-04-27T04:42:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: Shadow Warrior
 aliases:
 category:
   - games
-playtime: 32
+playtime: 32.0
 last_played: 2023-04-27
 positive: 14786
 negative: 1241
@@ -30,6 +30,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/233130.jpg
+steamId: 233130
 ---
 ## Описание
 Shadow Warrior is a bold reimagining of the classic 3D Realms’ shooter from independent developer Flying Wild Hog (Hard Reset) starring the legendary and quick-witted warrior Lo Wang.

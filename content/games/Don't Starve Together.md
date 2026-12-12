@@ -34,6 +34,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/322330.jpg
+steamId: 322330
 ---
 ## Описание
 Fight, Farm, Build and Explore Together in the standalone multiplayer expansion to the uncompromising wilderness survival game, Don't Starve.

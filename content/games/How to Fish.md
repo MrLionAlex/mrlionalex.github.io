@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:53
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: How to Fish
 aliases:
@@ -29,6 +28,7 @@ platform:
   - co-op
   - twitch
 cover: /static/games/covers/4001890.jpg
+steamId: 4001890
 ---
 ## Описание
 Симулятор рыбалки с физикой для 1–4 игроков. Вы плывёте себе на лодке и тут внезапно врезаетесь в небольшой островок. Чтобы найти путь домой, придется научиться рыбачить.

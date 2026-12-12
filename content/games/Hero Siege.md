@@ -33,6 +33,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/269210.jpg
+steamId: 269210
 ---
 ## Описание
 Hero Siege is a fast paced Pixel Art ARPG featuring an expansive roster of unique classes, deep build experimentation, and a player driven economy.

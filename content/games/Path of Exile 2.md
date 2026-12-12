@@ -33,6 +33,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/2694490.jpg
+steamId: 2694490
 ---
 ## Описание
 Path of Exile 2 – Action RPG следующего поколения от Grinding Gear Games, с совместным режимом до шести игроков. Спустя годы после событий оригинальной Path of Exile, вы возвратитесь в мрачный мир Рэкласта и будете искать способ положить конец разрастающейся порче.

@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:38
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Lies of P
 aliases:
@@ -32,6 +31,7 @@ platform:
   - controller
   - twitch
 cover: /static/games/covers/1627720.jpg
+steamId: 1627720
 ---
 ## Описание
 Lies of P — захватывающая игра в жанре soulslike, в которой знакомый сюжет сказки «Пиноккио» развернется в мрачных, но элегантных декорациях Прекрасной эпохи.

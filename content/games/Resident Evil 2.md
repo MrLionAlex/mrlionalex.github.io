@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:22
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: true
 title: Resident Evil 2
 aliases:
@@ -29,5 +28,6 @@ status:
 rating:
 platform:
 cover: /static/games/covers/883710.jpg
+steamId: 883710
 ---
 ## Описание

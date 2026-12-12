@@ -1,7 +1,6 @@
 ---
 created: 2026-10-23T23:53:00
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: Wanderburg
 aliases:
@@ -27,6 +26,7 @@ platform:
   - kb
   - twitch
 cover: /static/games/covers/3624140.jpg
+steamId: 3624140
 ---
 ## Описание
 Отправь свой Замок на Колёсах в бой в этом минималистичном средневековом roguelike! Поглощай целые деревни, строй модульный арсенал и становись больше с каждой крепостью, которую ты сокрушишь.

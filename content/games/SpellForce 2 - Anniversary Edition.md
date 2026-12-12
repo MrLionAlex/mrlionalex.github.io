@@ -27,6 +27,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/39550.jpg
+steamId: 39550
 ---
 ## Описание
 SpellForce 2 - Anniversary Edition presents the award-winning SpellForce saga hits: &quot;SpellForce 2 – Shadow Wars&quot; and the add-on &quot;SpellForce 2 – Dragon Storm&quot; for a spectacular game experience!

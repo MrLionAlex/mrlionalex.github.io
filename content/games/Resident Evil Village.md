@@ -1,6 +1,6 @@
 ---
 created: 2026-01-20T23:30:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: Resident Evil Village
@@ -28,6 +28,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/1196590.jpg
+steamId: 1196590
 ---
 ## Описание
 Испытайте survival horror, каким его еще не видели, в 8-й части легендарной серии — Resident Evil Village. Проработанная до мелочей графика, напряженная игра от первого лица и превосходное повествование сделают ужас как никогда реальным и неотвратимым.

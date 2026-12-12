@@ -1,6 +1,6 @@
 ---
 created: 2026-03-10T23:36:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: true
 title: PICO PARK
@@ -30,6 +30,7 @@ platform:
   - kb
   - co-op
 cover: /static/games/covers/1509960.jpg
+steamId: 1509960
 ---
 ## Описание
 PICO PARK is a cooperative local/online multiplay action puzzle game for 2-8 players.

@@ -1,6 +1,6 @@
 ---
 created: 2024-06-12T23:47:00
-updated: 2026-12-09T07:08:00
+updated: 2026-12-12T03:50:19
 type: Game
 draft: false
 title: "SCP: Descent"
@@ -26,6 +26,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/2757220.jpg
+steamId: 2757220
 ---
 ## Описание
 Inspired by SCP-087, step into the shoes of an unfortunate student long before the stairwell became legend. Follow the clues left by those who came before, your only choice is to descend.

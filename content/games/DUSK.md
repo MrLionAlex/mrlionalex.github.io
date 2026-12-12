@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/519860.jpg
+steamId: 519860
 ---
 ## Описание
 Battle through an onslaught of mystical backwater cultists, possessed militants &amp; even darker forces as you attempt to discover just what lurks beneath the Earth in this retro FPS inspired by the '90s legends.

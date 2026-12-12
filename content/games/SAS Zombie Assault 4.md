@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/678800.jpg
+steamId: 678800
 ---
 ## Описание
 Purge the undead! Intense action-shooter with deep rpg elements, including upgradeable guns and armor, unique class skills, and class special abilities. Entire game can be played single player or as a 4-player online co-op game, including PvP events like Last Man Standing.

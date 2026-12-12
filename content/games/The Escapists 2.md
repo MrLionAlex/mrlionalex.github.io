@@ -31,5 +31,6 @@ status:
 rating:
 platform:
 cover: /static/games/covers/641990.jpg
+steamId: 641990
 ---
 ## Описание

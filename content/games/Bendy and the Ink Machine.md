@@ -1,13 +1,12 @@
 ---
 created: 2026-11-15 23:11
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Bendy and the Ink Machine
 aliases:
 category:
   - games
-playtime: 5
+playtime: 5.0
 last_played: 2026-01-23
 positive: 24164
 negative: 2588
@@ -30,6 +29,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/622650.jpg
+steamId: 622650
 ---
 ## Описание
 Bendy and the Ink Machine® is the first person puzzle action horror game that will forever ruin your childhood love of cartoons.

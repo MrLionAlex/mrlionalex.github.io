@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/219990.jpg
+steamId: 219990
 ---
 ## Описание
 Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting and quests with choice &amp; consequence.

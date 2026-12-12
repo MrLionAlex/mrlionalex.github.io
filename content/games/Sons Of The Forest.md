@@ -1,7 +1,6 @@
 ---
 created: 2026-11-06T23:34:00
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Sons Of The Forest
 aliases:
@@ -32,6 +31,7 @@ platform:
   - mouse
   - co-op
 cover: /static/games/covers/1326470.jpg
+steamId: 1326470
 ---
 ## Описание
 Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.

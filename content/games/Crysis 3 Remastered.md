@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/2096610.jpg
+steamId: 2096610
 ---
 ## Описание
 В Crysis 3 Remastered вы сможете вновь пережить события классического боевика Crysis 3, оптимизированного для современных систем.

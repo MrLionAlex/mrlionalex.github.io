@@ -1,6 +1,6 @@
 ---
 created: 2024-08-27T22:44:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: The Forest
@@ -33,6 +33,7 @@ platform:
   - co-op
   - twitch
 cover: /static/games/covers/242760.jpg
+steamId: 242760
 ---
 ## Описание
 As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive in this terrifying first person survival horror simulator.

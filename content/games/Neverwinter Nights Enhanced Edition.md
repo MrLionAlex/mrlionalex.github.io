@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/704450.jpg
+steamId: 704450
 ---
 ## Описание
 Return to the Forgotten Realms in this bestselling Dungeons &amp; Dragons roleplaying game. Combines all the content of Neverwinter Nights Diamond Edition with all-new enhanced features. Includes 100+ hours of award-winning adventures and the tools to create your own!

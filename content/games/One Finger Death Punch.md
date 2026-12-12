@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/264200.jpg
+steamId: 264200
 ---
 ## Описание
 Experience cinematic kung-fu battles in the fastest, most intense brawler the indie world has ever seen! With the unique 1:1 response system of One Finger Death Punch, players will feel the immediate feedback of every bone-crunching hit. Pay tribute to the masters using five classic kung-fu styles mixed with additional weapons.

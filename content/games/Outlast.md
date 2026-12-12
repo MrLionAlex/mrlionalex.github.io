@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/238320.jpg
+steamId: 238320
 ---
 ## Описание
 Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.

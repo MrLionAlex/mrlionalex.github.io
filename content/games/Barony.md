@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/371970.jpg
+steamId: 371970
 ---
 ## Описание
 Barony is the premier first-person roguelike with cooperative play! Adventure alone, or gather a party with iconic and unusual RPG classes to face off against the brutal dungeons. Test your resourcefulness, wits, and friendships, on your quest to lift the evil lich's curse!

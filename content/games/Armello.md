@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 22:49
-updated:
-type: Game
+updated: 2026-12-12T03:50:17
 draft: false
 title: Armello
 aliases:
@@ -34,6 +33,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/290340.jpg
+steamId: 290340
 ---
 ## Описание
 Armello — игра в жанре фэнтези на базе настольных игр. Это стратегия, карточная тактика с элементами RPG и куча приключений. Воюйте, нанимайте агентов, используйте магию, яды и уловки на пути к трону!

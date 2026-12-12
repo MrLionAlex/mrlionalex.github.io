@@ -1,6 +1,6 @@
 ---
 created: 2018-10-07T22:41:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: Hotline Miami
@@ -32,6 +32,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/219150.jpg
+steamId: 219150
 ---
 ## Описание
 **Hotline Miami** — это адреналиновый боевик, полный первобытной жестокости, смертельно опасных перестрелок и крышесносящих драк.

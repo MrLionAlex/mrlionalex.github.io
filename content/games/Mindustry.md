@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/1127400.jpg
+steamId: 1127400
 ---
 ## Описание
 Безграничная игра в жанре «башенная защита» с упором на управление ресурсами.

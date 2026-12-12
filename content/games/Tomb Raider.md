@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/203160.jpg
+steamId: 203160
 ---
 ## Описание
 Tomb Raider explores the intense origin story of Lara Croft and her ascent from a young woman to a hardened survivor.

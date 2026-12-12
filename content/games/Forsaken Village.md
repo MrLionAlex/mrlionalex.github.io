@@ -1,13 +1,12 @@
 ---
 created: 2026-09-18T23:55:00
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: Forsaken Village
 aliases:
 category:
   - games
-playtime: 2.2
+playtime: 1.9
 last_played: 2026-09-18
 positive: 0
 negative: 0
@@ -29,6 +28,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/4354710.jpg
+steamId: 4354710
 ---
 ## Описание
 Блогер-экстремал отправляется в заброшенную деревню, которую, по легенде, люди покинули за один день. Исследуя, он сталкивается с ритуалами и сущностями из славянской мифологии. Но правда оказывается страшнее легенд.

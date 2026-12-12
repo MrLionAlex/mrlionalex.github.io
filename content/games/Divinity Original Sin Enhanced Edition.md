@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/373420.jpg
+steamId: 373420
 ---
 ## Описание
 Gather your party and get ready for the kick-ass new version of GameSpot's PC Game of the Year 2014. With hours of new content, new game modes, full voiceovers, split-screen multiplayer, and thousands of improvements, there's never been a better time to explore the epic world of Rivellon!

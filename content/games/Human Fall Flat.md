@@ -1,13 +1,13 @@
 ---
 created: 2026-09-25T23:05:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: Human Fall Flat
 aliases:
 category:
   - games
-playtime: 13
+playtime: 12.9
 last_played: 2026-09-25
 positive: 166348
 negative: 9522
@@ -30,6 +30,7 @@ platform:
   - co-op
   - twitch
 cover: /static/games/covers/477160.jpg
+steamId: 477160
 ---
 ## Описание
 **Human Fall Flat** — это уморительно смешной платформер в изменчивом мире снов. Играть можно одному или позвать до семи друзей, а бесплатные новые уровни станут настоящим подарком для фанатов!

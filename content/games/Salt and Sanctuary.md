@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/283640.jpg
+steamId: 283640
 ---
 ## Описание
 Explore a haunting, punishing island in this stylized 2D action RPG. Salt and Sanctuary combines fast and brutal 2D combat with richly developed RPG mechanics in a cursed realm of forgotten cities, blood-soaked dungeons, and desecrated monuments.

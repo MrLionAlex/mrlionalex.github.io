@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 22:48
-updated:
-type: Game
+updated: 2026-12-12T03:50:17
 draft: false
 title: Darkwood
 aliases:
@@ -33,6 +32,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/274520.jpg
+steamId: 274520
 ---
 ## Описание
 Darkwood — это новый взгляд на хоррор с выживанием. Собирайте ресурсы, исследуйте насыщенный открытый мир днем, а ночью укрывайтесь в убежище и молитесь о скором рассвете.

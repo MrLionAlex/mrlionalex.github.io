@@ -1,14 +1,14 @@
 ---
 created: 2026-11-13T22:30:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: Left 4 Dead 2
 aliases:
 category:
   - games
-playtime: 222
-last_played: 2026-11-13
+playtime: 223.9
+last_played: 2026-11-22
 positive: 806128
 negative: 20008
 release_date: 2009-11-16
@@ -31,6 +31,7 @@ platform:
   - co-op
   - twitch
 cover: /static/games/covers/550.jpg
+steamId: 550
 ---
 ## Описание
 В этом кооперативном хоррор-шутере от первого лица вы вместе с друзьями пройдёте пять больших кампаний сквозь города, болота и кладбища Юга США, от Саванны и до Нового Орлеана.  

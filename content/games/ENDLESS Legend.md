@@ -1,6 +1,6 @@
 ---
 created: 2024-12-24T22:49:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: ENDLESS Legend
@@ -29,6 +29,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/289130.jpg
+steamId: 289130
 ---
 ## Описание
 **Endless Legend** — глобальная пошаговая стратегия от создателей Endless Space и Dungeon of the Endless. Спасите свой родной мир, Ауригу, управляя всеми аспектами развития своей цивилизации. Создайте собственную легенду!

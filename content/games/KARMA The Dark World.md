@@ -1,13 +1,12 @@
 ---
 created: 2026-05-18 13:35
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: "KARMA: The Dark World"
 aliases:
 category:
   - games
-playtime: 11
+playtime: 10.9
 last_played: 2026-05-18
 positive: 2615
 negative: 220
@@ -30,6 +29,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/1376200.jpg
+steamId: 1376200
 ---
 ## Описание
 Karma: The Dark World — это кинематографичный психологический триллер от первого лица, разворачивающийся в антиутопическом мире, где правит вездесущая корпорация «Левиафан». Время — 1984 год. Место — Восточная Германия. И всё не то, чем кажется.

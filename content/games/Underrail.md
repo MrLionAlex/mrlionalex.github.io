@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/250520.jpg
+steamId: 250520
 ---
 ## Описание
 UnderRail is an old-school turn-based isometric role-playing game that features a large open post-apocalyptic world, deep and challenging combat and an intricate storyline.

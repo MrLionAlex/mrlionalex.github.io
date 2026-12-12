@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/280520.jpg
+steamId: 280520
 ---
 ## Описание
 Progress with every slain monster, learn over 80 skills through talents, craft hundreds of items, and explore vast procedurally-generated worlds in this ever-expanding sandbox RPG!
