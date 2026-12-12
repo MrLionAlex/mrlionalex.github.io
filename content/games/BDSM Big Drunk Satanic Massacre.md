@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:14
-updated:
+created: 2020-11-13 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: "BDSM: Big Drunk Satanic Massacre"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.4
 last_played: 2020-11-13
-positive: 1011
-negative: 148
+positive: 977
+negative: 142
 release_date: 2019-10-10
 genre:
   - Action

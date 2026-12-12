@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:11
-updated:
+created: 2020-08-15 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: Risk of Rain 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 17.3
 last_played: 2020-08-15
-positive: 228133
-negative: 14793
+positive: 229037
+negative: 14841
 release_date: 2020-08-11
 genre:
   - Action

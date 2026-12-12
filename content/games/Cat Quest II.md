@@ -1,6 +1,6 @@
 ---
-created: 2026-11-15 23:23
-updated: 2026-12-12T03:50:18
+created: 2024-04-28 08:00
+updated: 2026-12-12T08:08
 draft: false
 title: Cat Quest II
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 11.3
 last_played: 2024-04-28
-positive: 6092
-negative: 273
+positive: 5624
+negative: 285
 release_date: 2019-09-24
 genre:
   - Action

@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:25
-updated:
+created: 2025-04-25 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: Space Haven
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 32.8
 last_played: 2025-04-25
-positive: 7778
-negative: 1231
+positive: 9163
+negative: 1519
 release_date: 2026-05-13
 genre:
   - Indie

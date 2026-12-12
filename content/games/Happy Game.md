@@ -1,6 +1,6 @@
 ---
-created: 2026-11-15 23:30
-updated: 2026-12-12T03:50:18
+created: 2026-01-25 08:00
+updated: 2026-12-12T08:09
 draft: false
 title: Happy Game
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 1.8
 last_played: 2026-01-25
-positive: 2608
-negative: 294
+positive: 3061
+negative: 351
 release_date: 2021-10-28
 genre:
   - Adventure

@@ -1,6 +1,6 @@
 ---
-created: 2026-11-15 23:20
-updated: 2026-12-12T03:50:18
+created: 2023-06-24 08:00
+updated: 2026-12-12T08:07
 draft: false
 title: CryoFall
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 26.1
 last_played: 2023-06-24
-positive: 4856
-negative: 1311
+positive: 3877
+negative: 1040
 release_date: 2021-04-29
 genre:
   - Action

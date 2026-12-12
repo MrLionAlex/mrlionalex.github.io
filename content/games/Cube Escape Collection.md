@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:33
-updated:
+created: 2026-01-24 08:00
+updated: 2026-12-12T08:10
 type: Game
 draft: true
 title: Cube Escape Collection
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.3
 last_played: 2026-01-24
-positive: 6674
-negative: 122
+positive: 7637
+negative: 161
 release_date: 2020-10-14
 genre: 
 tags:

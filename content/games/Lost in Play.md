@@ -1,6 +1,6 @@
 ---
-created: 2023-05-22T23:34:00
-updated: 2026-12-12T03:50:18
+created: 2023-05-22 08:00
+updated: 2026-12-12T08:10
 type: Game
 draft: false
 title: Lost in Play
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.7
 last_played: 2023-05-22
-positive: 6924
-negative: 125
+positive: 8563
+negative: 160
 release_date: 2022-08-10
 genre:
   - Adventure

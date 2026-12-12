@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:13
-updated:
+created: 2025-12-26 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: Slay the Spire
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.9
 last_played: 2025-12-26
-positive: 188493
-negative: 4973
+positive: 189146
+negative: 4993
 release_date: 2019-01-23
 genre:
   - Indie

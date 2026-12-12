@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:21
-updated:
+created: 2025-05-30 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: "Mark of the Ninja: Remastered"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.5
 last_played: 2025-05-30
-positive: 5913
-negative: 241
+positive: 6381
+negative: 265
 release_date: 2018-10-09
 genre:
   - Action

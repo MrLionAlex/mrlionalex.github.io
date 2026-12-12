@@ -1,6 +1,6 @@
 ---
-created: 2026-11-15 23:11
-updated: 2026-12-12T03:50:18
+created: 2024-09-04 08:00
+updated: 2026-12-12T08:06
 draft: false
 title: Disco Elysium
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 35.5
 last_played: 2024-09-04
-positive: 110628
-negative: 8835
+positive: 111200
+negative: 8884
 release_date: 2019-10-15
 genre:
   - RPG

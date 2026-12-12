@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:24
-updated:
+created: 2025-02-28 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: Bloons TD 6
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.7
 last_played: 2025-02-28
-positive: 343287
-negative: 9772
+positive: 347129
+negative: 9860
 release_date: 2018-12-17
 genre:
   - Strategy

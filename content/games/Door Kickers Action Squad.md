@@ -1,6 +1,6 @@
 ---
-created: 2024-12-01T23:15:00
-updated: 2026-12-12T03:50:18
+created: 2024-12-01 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: false
 title: "Door Kickers: Action Squad"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.9
 last_played: 2024-12-01
-positive: 9617
-negative: 522
+positive: 8375
+negative: 438
 release_date: 2018-09-10
 genre:
   - Action

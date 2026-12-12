@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:09
-updated:
+created: 2024-05-18 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: Pikuniku
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.8
 last_played: 2024-05-18
-positive: 9576
-negative: 425
+positive: 9839
+negative: 389
 release_date: 2019-01-24
 genre:
   - Action

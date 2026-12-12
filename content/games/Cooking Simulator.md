@@ -1,6 +1,6 @@
 ---
-created: 2024-11-15T23:12:00
-updated: 2026-12-12T03:50:18
+created: 2024-11-15 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: false
 title: Cooking Simulator
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.8
 last_played: 2024-11-15
-positive: 15182
-negative: 2713
+positive: 15220
+negative: 2715
 release_date: 2019-06-06
 genre:
   - Casual

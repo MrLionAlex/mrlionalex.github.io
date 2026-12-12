@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:14
-updated:
+created: 2023-05-02 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: We Were Here Too
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.5
 last_played: 2023-05-02
-positive: 7976
-negative: 1949
+positive: 7133
+negative: 2015
 release_date: 2018-02-02
 genre:
   - Adventure

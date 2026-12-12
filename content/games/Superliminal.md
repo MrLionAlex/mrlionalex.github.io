@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:27
-updated:
+created: 2024-11-03 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: Superliminal
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.1
 last_played: 2024-11-03
-positive: 27292
-negative: 1507
+positive: 27390
+negative: 1515
 release_date: 2020-11-05
 genre:
   - Action

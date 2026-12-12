@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:15
-updated:
+created: 2024-11-27 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: true
 title: "Neverwinter Nights: Enhanced Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.3
 last_played: 2024-11-27
-positive: 7717
-negative: 850
+positive: 7168
+negative: 767
 release_date: 2018-03-27
 genre:
   - RPG

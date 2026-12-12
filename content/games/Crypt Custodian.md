@@ -1,5 +1,5 @@
 ---
-created: 2026-11-15 23:46
+created: 2025-06-18 08:00
 updated: 2026-12-12T03:50:19
 draft: false
 title: Crypt Custodian

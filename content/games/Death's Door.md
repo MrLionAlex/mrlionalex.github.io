@@ -1,6 +1,6 @@
 ---
-created: 2026-08-24T23:23:00
-updated: 2026-12-12T03:50:18
+created: 2026-08-24 08:00
+updated: 2026-12-12T08:08
 draft: false
 title: Death's Door
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 28.0
 last_played: 2026-08-24
-positive: 19238
-negative: 1486
+positive: 19532
+negative: 1513
 release_date: 2021-07-20
 genre:
   - Action

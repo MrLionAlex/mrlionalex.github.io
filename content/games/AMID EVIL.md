@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:14
-updated:
+created: 2023-01-29 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: AMID EVIL
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.6
 last_played: 2023-01-29
-positive: 6709
-negative: 448
+positive: 6256
+negative: 436
 release_date: 2019-06-20
 genre:
   - Action

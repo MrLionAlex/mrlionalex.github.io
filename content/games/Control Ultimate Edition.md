@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:22
-updated:
+created: 2024-05-11 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: Control Ultimate Edition
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.5
 last_played: 2024-05-11
-positive: 46066
-negative: 7130
+positive: 46538
+negative: 7196
 release_date: 2020-08-27
 genre:
   - Action

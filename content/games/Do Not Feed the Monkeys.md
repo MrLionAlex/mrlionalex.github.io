@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:14
-updated:
+created: 2025-02-07 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: Do Not Feed the Monkeys
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.9
 last_played: 2025-02-07
-positive: 9853
-negative: 651
+positive: 9861
+negative: 653
 release_date: 2018-10-23
 genre:
   - Indie

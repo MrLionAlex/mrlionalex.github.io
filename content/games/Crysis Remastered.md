@@ -1,13 +1,13 @@
 ﻿---
-created: 2026-11-15 23:40
-updated:
+created: 2024-08-01 08:00
+updated: 2026-12-12T08:11
 type: Game
 draft: true
 title: Crysis Remastered
 aliases:
 category:
   - games
-playtime: 6
+playtime: 6.0
 last_played: 2024-08-01
 positive: 9972
 negative: 3146

@@ -1,6 +1,6 @@
 ---
-created: 2025-05-25T23:18:00
-updated: 2026-12-12T03:50:18
+created: 2025-05-25 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: false
 title: DYO
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.2
 last_played: 2025-05-25
-positive: 1571
-negative: 52
+positive: 1944
+negative: 75
 release_date: 2018-02-13
 genre:
   - Indie

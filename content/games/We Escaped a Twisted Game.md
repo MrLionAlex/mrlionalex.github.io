@@ -1,0 +1,23 @@
+---
+created: 2026-04-18 08:00
+updated:
+type: Game
+draft: true
+title: We Escaped a Twisted Game
+aliases:
+category:
+  - games
+playtime: 2.9
+last_played: 2026-04-18
+release_date: 2025-10-24
+genre:
+  - Adventure
+status:
+rating:
+platform:
+cover: /static/games/covers/2524930.jpg
+steamId: 2524930
+---
+
+## Описание
+A two-player co-op horror escape. Trapped in a haunted manor, you’ll need to solve puzzles, work together, and trust each other to make it out alive.

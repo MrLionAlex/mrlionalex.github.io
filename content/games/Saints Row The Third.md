@@ -1,5 +1,5 @@
 ---
-created: 2025-09-06T22:35:00
+created: 2025-09-06 08:00
 updated: 2026-12-12T06:00
 type: Game
 draft: false

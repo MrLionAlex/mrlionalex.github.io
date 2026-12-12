@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:10
-updated:
+created: 2019-12-28 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: Valfaris
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.7
 last_played: 2019-12-28
-positive: 2093
-negative: 441
+positive: 1559
+negative: 258
 release_date: 2019-10-10
 genre:
   - Action

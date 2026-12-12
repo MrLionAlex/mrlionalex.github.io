@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:24
-updated:
+created: 2023-11-23 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: "True Fear: Forsaken Souls Part 2"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 7.1
 last_played: 2023-11-23
-positive: 656
-negative: 46
+positive: 754
+negative: 61
 release_date: 2018-11-02
 genre:
   - Adventure
