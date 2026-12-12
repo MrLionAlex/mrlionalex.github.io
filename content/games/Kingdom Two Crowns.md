@@ -1,6 +1,6 @@
 ---
-created: 2026-08-31T23:15:00
-updated: 2026-12-12T03:50:18
+created: 2026-08-31 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: false
 title: Kingdom Two Crowns
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 111.8
 last_played: 2026-08-31
-positive: 6244
-negative: 819
+positive: 30392
+negative: 3360
 release_date: 2018-12-11
 genre:
   - Adventure

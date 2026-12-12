@@ -1,6 +1,6 @@
 ---
-created: 2025-04-15T23:46:00
-updated: 2026-12-12T03:50:19
+created: 2025-04-15 08:00
+updated: 2026-12-12T08:12
 type: Game
 draft: false
 title: Is This Game Trying To Kill Me?
@@ -10,7 +10,7 @@ category:
 playtime: 4.0
 last_played: 2025-04-15
 positive: 1018
-negative: 49
+negative: 50
 release_date: 2024-11-12
 genre:
   - Action

@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:28
-updated:
+created: 2023-10-05 08:00
+updated: 2026-12-12T08:09
 type: Game
 draft: true
 title: Mindustry
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.7
 last_played: 2023-10-05
-positive: 24085
-negative: 1060
+positive: 24528
+negative: 1065
 release_date: 2019-09-26
 genre:
   - Strategy

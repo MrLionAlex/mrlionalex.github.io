@@ -1,16 +1,16 @@
 ﻿---
-created: 2026-11-15 23:20
-updated:
+created: 2019-12-07 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: true
 title: Kingdom Rush Origins
 aliases:
 category:
   - games
-playtime: 6
+playtime: 6.0
 last_played: 2019-12-07
-positive: 6792
-negative: 292
+positive: 7441
+negative: 367
 release_date: 2018-10-17
 genre:
   - Indie

@@ -1,5 +1,5 @@
 ---
-created: 2026-11-15 22:45
+created: 2023-01-06 08:00
 updated: 2026-12-12T06:03
 draft: false
 title: How to Survive

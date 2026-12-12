@@ -1,5 +1,5 @@
 ---
-created: 2026-11-15 22:45
+created: 2025-08-03 08:00
 updated: 2026-12-12T06:03
 draft: false
 title: 7 Days to Die

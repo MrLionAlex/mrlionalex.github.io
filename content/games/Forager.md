@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:17
-updated:
+created: 2019-12-13 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: true
 title: Forager
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.9
 last_played: 2019-12-13
-positive: 32066
-negative: 3576
+positive: 32189
+negative: 3587
 release_date: 2019-04-18
 genre:
   - Action

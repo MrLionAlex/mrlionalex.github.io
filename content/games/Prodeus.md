@@ -1,6 +1,6 @@
 ---
-created: 2025-10-22T23:24:00
-updated: 2026-12-12T03:50:18
+created: 2025-10-22 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: true
 title: Prodeus
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 28.3
 last_played: 2025-10-22
-positive: 7021
-negative: 535
+positive: 5166
+negative: 408
 release_date: 2022-09-23
 genre:
   - Action

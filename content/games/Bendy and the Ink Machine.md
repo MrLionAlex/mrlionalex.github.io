@@ -1,6 +1,6 @@
 ---
-created: 2026-11-15 23:11
-updated: 2026-12-12T03:50:18
+created: 2026-01-23 08:00
+updated: 2026-12-12T08:06
 draft: false
 title: Bendy and the Ink Machine
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 5.0
 last_played: 2026-01-23
-positive: 24164
-negative: 2588
+positive: 24315
+negative: 2606
 release_date: 2017-04-27
 genre:
   - Action

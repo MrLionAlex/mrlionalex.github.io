@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:14
-updated:
+created: 2019-03-10 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: true
 title: "SAS: Zombie Assault 4"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.2
 last_played: 2019-03-10
-positive: 7854
-negative: 1258
+positive: 8400
+negative: 1382
 release_date: 2017-10-16
 genre:
   - Action

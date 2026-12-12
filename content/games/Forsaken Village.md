@@ -1,5 +1,5 @@
 ---
-created: 2026-09-18T23:55:00
+created: 2026-09-18 08:00
 updated: 2026-12-12T03:50:19
 draft: false
 title: Forsaken Village

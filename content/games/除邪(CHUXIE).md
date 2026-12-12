@@ -1,13 +1,13 @@
 ﻿---
-created: 2026-11-15 23:49
-updated:
+created: 2026-03-20 08:00
+updated: 2026-12-12T08:12
 type: Game
 draft: true
 title: 除邪(CHUXIE)
 aliases:
 category:
   - games
-playtime: 2.6
+playtime: 2.5
 last_played: 2026-03-20
 positive: 546
 negative: 136

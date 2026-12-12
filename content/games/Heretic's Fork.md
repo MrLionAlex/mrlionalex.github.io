@@ -1,13 +1,13 @@
 ﻿---
-created: 2026-11-15 23:43
-updated:
+created: 2024-07-31 08:00
+updated: 2026-12-12T08:11
 type: Game
 draft: true
 title: "Heretic's Fork"
 aliases:
 category:
   - games
-playtime: 3.6
+playtime: 3.5
 last_played: 2024-07-31
 positive: 3080
 negative: 511

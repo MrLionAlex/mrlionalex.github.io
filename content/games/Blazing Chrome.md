@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:10
-updated:
+created: 2019-12-22 08:00
+updated: 2026-12-12T08:06
 type: Game
 draft: true
 title: Blazing Chrome
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.2
 last_played: 2019-12-22
-positive: 1551
-negative: 217
+positive: 1200
+negative: 152
 release_date: 2019-07-11
 genre:
   - Action

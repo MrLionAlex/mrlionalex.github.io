@@ -1,6 +1,6 @@
 ---
-created: 2020-01-08T23:25:00
-updated: 2026-12-12T03:50:18
+created: 2020-01-08 08:00
+updated: 2026-12-12T08:08
 type: Game
 draft: false
 title: I hate this game
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.0
 last_played: 2020-01-08
-positive: 2099
-negative: 163
+positive: 2326
+negative: 173
 release_date: 2019-03-07
 genre:
   - Indie

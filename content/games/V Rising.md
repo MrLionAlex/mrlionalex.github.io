@@ -1,16 +1,16 @@
 ﻿---
-created: 2026-11-15 23:37
-updated:
+created: 2025-09-21 08:00
+updated: 2026-12-12T08:10
 type: Game
 draft: true
 title: V Rising
 aliases:
 category:
   - games
-playtime: 93.6
+playtime: 93.5
 last_played: 2025-09-21
-positive: 99357
-negative: 11846
+positive: 99545
+negative: 11865
 release_date: 2024-05-08
 genre:
   - Action

@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:17
-updated:
+created: 2026-01-15 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: true
 title: Wildermyth
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.5
 last_played: 2026-01-15
-positive: 15555
-negative: 848
+positive: 15570
+negative: 852
 release_date: 2021-06-15
 genre:
   - Indie

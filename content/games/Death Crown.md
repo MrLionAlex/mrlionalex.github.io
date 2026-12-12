@@ -1,6 +1,6 @@
 ﻿---
-created: 2026-11-15 23:20
-updated:
+created: 2020-01-02 08:00
+updated: 2026-12-12T08:07
 type: Game
 draft: true
 title: Death Crown
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.7
 last_played: 2020-01-02
-positive: 497
-negative: 59
+positive: 465
+negative: 56
 release_date: 2019-08-23
 genre:
   - Indie

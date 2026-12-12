@@ -1,6 +1,6 @@
 ---
-created: 2026-11-15 23:34
-updated: 2026-12-12T03:50:18
+created: 2025-04-05 08:00
+updated: 2026-12-12T08:10
 draft: false
 title: Against the Storm
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 207.4
 last_played: 2025-04-05
-positive: 31908
-negative: 1784
+positive: 32241
+negative: 1809
 release_date: 2023-12-08
 genre:
   - Simulation
