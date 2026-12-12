@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:57
-updated:
+updated: 2026-12-12T06:25
 type: Game
 draft: true
 title: "Kingdom: Classic"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 10.1
 last_played: 2015-11-08
-positive: 20682
-negative: 2140
+positive: 20715
+negative: 2145
 release_date: 2015-10-21
 genre:
   - Indie

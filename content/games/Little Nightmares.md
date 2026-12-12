@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:01
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: true
 title: Little Nightmares
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.6
 last_played: 2020-12-18
-positive: 49750
-negative: 2703
+positive: 49878
+negative: 2700
 release_date: 2017-04-27
 genre:
   - Adventure

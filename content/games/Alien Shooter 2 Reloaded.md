@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:34
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T05:59
 draft: false
 title: "Alien Shooter 2: Reloaded"
 aliases:
@@ -14,17 +14,11 @@ release_date: 2009-05-27
 genre:
   - Action
   - Indie
-  - RPG
 tags:
   - aliens
-  - looter_shooter
   - pve
   - shooter
-  - action_rpg
-  - character_customization
   - isometric
-  - rpg
-  - 3d
 status: Пройдено
 rating: 5
 platform:

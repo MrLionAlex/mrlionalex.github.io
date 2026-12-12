@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:06
-updated:
+updated: 2026-12-12T06:28
 type: Game
 draft: true
 title: Satisfactory
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.6
 last_played: 2023-07-02
-positive: 231297
-negative: 6295
+positive: 234040
+negative: 6331
 release_date: 2024-09-10
 genre:
   - Adventure

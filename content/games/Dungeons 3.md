@@ -1,6 +1,6 @@
 ---
 created: 2024-03-02T23:05:00
-updated: 2026-12-12T03:50:18
+updated: 2026-12-12T06:09
 type: Game
 draft: false
 title: Dungeons 3
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 27.7
 last_played: 2024-03-02
-positive: 11891
-negative: 782
+positive: 11898
+negative: 783
 release_date: 2017-10-13
 genre:
   - Simulation

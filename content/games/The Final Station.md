@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:03
-updated:
+updated: 2026-12-12T06:27
 type: Game
 draft: true
 title: The Final Station
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.4
 last_played: 2017-06-25
-positive: 7705
-negative: 1133
+positive: 5989
+negative: 800
 release_date: 2016-08-30
 genre:
   - Action

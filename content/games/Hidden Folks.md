@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:03
-updated:
+updated: 2026-12-12T06:27
 type: Game
 draft: true
 title: Hidden Folks
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 7.6
 last_played: 2023-08-24
-positive: 8952
-negative: 309
+positive: 7421
+negative: 211
 release_date: 2017-02-15
 genre:
   - Adventure

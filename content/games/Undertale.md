@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 22:58
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: true
 title: Undertale
 aliases:
 category:
   - games
-playtime: 4
+playtime: 4.0
 last_played: 2024-06-20
-positive: 303139
-negative: 10655
+positive: 304987
+negative: 10717
 release_date: 2015-09-15
 genre:
   - Indie

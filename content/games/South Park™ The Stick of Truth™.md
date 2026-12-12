@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:39
-updated:
+updated: 2026-12-12T06:20
 type: Game
 draft: true
 title: "South Park™: The Stick of Truth™"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.2
 last_played: 2014-12-13
-positive: 59991
-negative: 1531
+positive: 60433
+negative: 1541
 release_date: 
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:48
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:04
 draft: false
 title: Darkwood
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 5.8
 last_played: 2026-02-27
-positive: 21470
-negative: 1143
+positive: 21664
+negative: 1162
 release_date: 2017-08-17
 genre:
   - Action

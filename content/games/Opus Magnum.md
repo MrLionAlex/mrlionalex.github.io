@@ -1,6 +1,6 @@
 ---
 created: 2023-11-22T23:08:00
-updated: 2026-12-12T03:50:18
+updated: 2026-12-12T06:09
 type: Game
 draft: false
 title: Opus Magnum
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.8
 last_played: 2023-11-22
-positive: 5848
-negative: 153
+positive: 5959
+negative: 171
 release_date: 2017-12-07
 genre:
   - Indie

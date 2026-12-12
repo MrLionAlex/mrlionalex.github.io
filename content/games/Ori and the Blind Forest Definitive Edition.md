@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:58
-updated: 2026-12-12T03:50:18
+updated: 2026-12-12T06:07
 type: Game
 draft: true
 title: "Ori and the Blind Forest: Definitive Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 13.4
 last_played: 2023-02-01
-positive: 60404
-negative: 3252
+positive: 60692
+negative: 3280
 release_date:
 genre:
   - Action

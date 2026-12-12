@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:46
-updated:
+updated: 2026-12-12T06:22
 type: Game
 draft: true
 title: Serious Sam 4
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.6
 last_played: 2024-04-16
-positive: 13191
-negative: 2554
+positive: 13260
+negative: 2568
 release_date: 2020-09-24
 genre:
   - Action

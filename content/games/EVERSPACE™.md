@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:58
-updated:
+updated: 2026-12-12T06:26
 type: Game
 draft: true
 title: EVERSPACE™
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.1
 last_played: 2020-04-01
-positive: 8668
-negative: 2352
+positive: 7634
+negative: 2211
 release_date: 2017-05-25
 genre:
   - Action

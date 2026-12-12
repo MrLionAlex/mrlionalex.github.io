@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:45
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:03
 draft: false
 title: How to Survive
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 21.0
 last_played: 2023-01-06
-positive: 11562
-negative: 2438
+positive: 11564
+negative: 2440
 release_date: 2014-08-29
 genre:
   - Action

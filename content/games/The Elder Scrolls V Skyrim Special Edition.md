@@ -1,16 +1,16 @@
 ﻿---
 created: 2026-11-15 23:05
-updated:
+updated: 2026-12-12T06:27
 type: Game
 draft: true
 title: "The Elder Scrolls V: Skyrim Special Edition"
 aliases:
 category:
   - games
-playtime: 55
+playtime: 55.0
 last_played: 2020-02-01
-positive: 211450
-negative: 12607
+positive: 213548
+negative: 12723
 release_date: 
 genre:
   - RPG

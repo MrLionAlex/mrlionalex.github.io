@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 23:01
-updated: 2026-12-12T03:50:18
+updated: 2026-12-12T06:08
 draft: false
 title: Factorio
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 1197.1
 last_played: 2026-07-24
-positive: 189075
-negative: 4738
+positive: 190039
+negative: 4761
 release_date: 2020-08-14
 genre:
   - Indie

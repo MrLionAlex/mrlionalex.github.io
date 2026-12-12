@@ -1,13 +1,13 @@
 ﻿---
 created: 2026-11-15 22:40
-updated:
+updated: 2026-12-12T06:21
 type: Game
 draft: true
 title: "Painkiller Hell & Damnation"
 aliases:
 category:
   - games
-playtime: 12
+playtime: 12.1
 last_played: 2022-07-10
 positive: 2329
 negative: 628

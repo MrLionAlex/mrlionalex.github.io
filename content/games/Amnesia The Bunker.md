@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-11-15 23:41
 updated:
 type: Game
-draft: true
+draft: false
 title: "Amnesia: The Bunker"
 aliases:
 category:

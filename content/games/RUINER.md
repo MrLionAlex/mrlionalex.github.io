@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 23:03
-updated:
+updated: 2026-12-12T06:27
 type: Game
 draft: true
 title: RUINER
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.5
 last_played: 2026-03-28
-positive: 9272
-negative: 1146
+positive: 9275
+negative: 1147
 release_date: 2017-09-26
 genre:
   - Action

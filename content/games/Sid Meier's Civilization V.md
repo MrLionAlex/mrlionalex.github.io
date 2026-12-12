@@ -1,7 +1,6 @@
 ﻿---
 created: 2026-11-15 22:32
-updated:
-type: Game
+updated: 2026-12-12T06:15
 draft: true
 title: "Sid Meier's Civilization V"
 aliases:
@@ -9,8 +8,8 @@ category:
   - games
 playtime: 18.3
 last_played: 2025-06-27
-positive: 122696
-negative: 5813
+positive: 122876
+negative: 5812
 release_date: 
 genre:
   - Strategy

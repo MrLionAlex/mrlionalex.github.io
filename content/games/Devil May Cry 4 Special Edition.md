@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:53
-updated:
+updated: 2026-12-12T06:24
 type: Game
 draft: true
 title: Devil May Cry 4 Special Edition
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.8
 last_played: 2017-09-02
-positive: 15080
-negative: 2163
+positive: 15185
+negative: 2173
 release_date: 
 genre:
   - Action

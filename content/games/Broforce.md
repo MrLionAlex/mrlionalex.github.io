@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-11-15 22:48
-updated:
+updated: 2026-12-12T06:23
 type: Game
 draft: true
 title: Broforce
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.8
 last_played: 2024-01-01
-positive: 48146
-negative: 1496
+positive: 48206
+negative: 1500
 release_date: 2015-10-15
 genre:
   - Action

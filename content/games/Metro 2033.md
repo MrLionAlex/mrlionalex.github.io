@@ -1,6 +1,6 @@
 ---
 created: 2013-07-14T22:35:00
-updated: 2026-12-12T03:50:17
+updated: 2026-12-12T06:00
 draft: true
 title: Metro 2033
 aliases:
