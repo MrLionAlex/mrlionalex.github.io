@@ -3,7 +3,7 @@ created: 2026-10-23T23:37:00
 updated: 2026-12-12T03:50:18
 type: Game
 draft: false
-title: PlateUp!
+title: "PlateUp!"
 aliases:
 category:
   - games

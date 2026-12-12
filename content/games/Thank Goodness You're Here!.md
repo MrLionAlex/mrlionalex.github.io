@@ -3,7 +3,7 @@ created: 2025-05-30T23:45:00
 updated: 2026-12-12T03:50:19
 type: Game
 draft: false
-title: Thank Goodness You're Here!
+title: "Thank Goodness You're Here!"
 aliases:
 category:
   - games

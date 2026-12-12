@@ -3,7 +3,7 @@ created: 2026-12-12 06:42
 updated:
 type: Game
 draft: true
-title: King's Bounty: Armored Princess
+title: "King's Bounty: Armored Princess"
 aliases:
 category:
   - games

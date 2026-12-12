@@ -3,7 +3,7 @@ created: 2026-11-15 23:30
 updated:
 type: Game
 draft: true
-title: "Pathfinder: Wrath of the Righteous - Enhanced Edition"
+title:""Pathfinder: Wrath of the Righteous - Enhanced Edition""
 aliases:
 category:
   - games
