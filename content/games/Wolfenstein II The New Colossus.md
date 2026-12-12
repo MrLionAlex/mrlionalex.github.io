@@ -3,7 +3,7 @@ created: 2026-11-15 23:11
 updated:
 type: Game
 draft: true
-title:""Wolfenstein II: The New Colossus""
+title:"Wolfenstein II: The New Colossus"
 aliases:
 category:
   - games

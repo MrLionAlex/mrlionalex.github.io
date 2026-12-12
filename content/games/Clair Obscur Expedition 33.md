@@ -3,7 +3,7 @@ created: 2025-07-14T23:40:00
 updated: 2026-12-12T03:50:19
 type: Game
 draft: false
-title:""Clair Obscur: Expedition 33""
+title:"Clair Obscur: Expedition 33"
 aliases:
 category:
   - games

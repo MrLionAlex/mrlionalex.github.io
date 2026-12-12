@@ -3,7 +3,7 @@ created: 2026-11-15 23:11
 updated:
 type: Game
 draft: true
-title:""Remnant: From the Ashes""
+title:"Remnant: From the Ashes"
 aliases:
 category:
   - games

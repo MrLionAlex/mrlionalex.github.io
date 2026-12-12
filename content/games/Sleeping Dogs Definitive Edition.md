@@ -3,7 +3,7 @@ created: 2026-12-12 07:01
 updated:
 type: Game
 draft: true
-title:""Sleeping Dogs: Definitive Edition""
+title:"Sleeping Dogs: Definitive Edition"
 aliases:
 category:
   - games

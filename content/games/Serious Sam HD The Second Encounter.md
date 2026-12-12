@@ -3,7 +3,7 @@ created: 2026-11-15 22:34
 updated:
 type: Game
 draft: true
-title:""Serious Sam HD: The Second Encounter""
+title:"Serious Sam HD: The Second Encounter"
 aliases:
 category:
   - games

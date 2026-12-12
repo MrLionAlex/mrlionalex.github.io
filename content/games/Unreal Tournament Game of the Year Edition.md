@@ -3,7 +3,7 @@ created: 2026-11-15 22:32
 updated:
 type: Game
 draft: true
-title:""Unreal Tournament: Game of the Year Edition""
+title:"Unreal Tournament: Game of the Year Edition"
 aliases:
 category:
   - games

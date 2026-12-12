@@ -3,7 +3,7 @@ created: 2026-11-15 23:24
 updated:
 type: Game
 draft: true
-title:""True Fear: Forsaken Souls Part 2""
+title:"True Fear: Forsaken Souls Part 2"
 aliases:
 category:
   - games

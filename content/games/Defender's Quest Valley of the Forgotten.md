@@ -3,7 +3,7 @@ created: 2025-04-25 22:40
 updated: 2026-12-12T06:01
 type: Game
 draft: false
-title:""Defender's Quest: Valley of the Forgotten""
+title:"Defender's Quest: Valley of the Forgotten"
 aliases:
 category:
   - games

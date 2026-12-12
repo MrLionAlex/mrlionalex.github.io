@@ -3,7 +3,7 @@ created: 2020-12-07T22:53:00
 updated: 2026-12-12T06:05
 type: Game
 draft: false
-title:""DARK SOULS II: Scholar of the First Sin""
+title:"DARK SOULS II: Scholar of the First Sin"
 aliases:
 category:
   - games

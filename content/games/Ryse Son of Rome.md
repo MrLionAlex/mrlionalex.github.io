@@ -3,7 +3,7 @@ created: 2020-08-21T22:50:00
 updated: 2026-12-12T06:05
 type: Game
 draft: false
-title:""Ryse: Son of Rome""
+title:"Ryse: Son of Rome"
 aliases:
 category:
   - games
