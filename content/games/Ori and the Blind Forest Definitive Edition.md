@@ -3,7 +3,7 @@ created: 2026-11-15 22:58
 updated: 2026-12-12T06:07
 type: Game
 draft: true
-title:"Ori and the Blind Forest: Definitive Edition"
+title: "Ori and the Blind Forest: Definitive Edition"
 aliases:
 category:
   - games

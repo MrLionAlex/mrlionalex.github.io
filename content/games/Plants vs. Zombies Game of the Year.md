@@ -2,7 +2,7 @@
 created: 2026-11-15 22:31
 updated: 2026-12-12T06:15
 draft: true
-title:"Plants vs. Zombies: Game of the Year"
+title: "Plants vs. Zombies: Game of the Year"
 aliases:
 category:
   - games

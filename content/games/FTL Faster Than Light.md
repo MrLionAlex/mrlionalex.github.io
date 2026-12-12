@@ -3,7 +3,7 @@ created: 2026-11-15 22:39
 updated: 2026-12-12T06:20
 type: Game
 draft: true
-title:"FTL: Faster Than Light"
+title: "FTL: Faster Than Light"
 aliases:
 category:
   - games

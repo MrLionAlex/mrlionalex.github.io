@@ -3,7 +3,7 @@ created: 2026-11-15 23:27
 updated:
 type: Game
 draft: true
-title:"Metal: Hellsinger"
+title: "Metal: Hellsinger"
 aliases:
 category:
   - games

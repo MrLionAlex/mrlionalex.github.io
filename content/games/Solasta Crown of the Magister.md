@@ -3,7 +3,7 @@ created: 2026-11-15 23:28
 updated:
 type: Game
 draft: true
-title:"Solasta: Crown of the Magister"
+title: "Solasta: Crown of the Magister"
 aliases:
 category:
   - games

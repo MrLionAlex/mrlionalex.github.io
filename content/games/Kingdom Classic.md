@@ -3,7 +3,7 @@ created: 2026-11-15 22:57
 updated: 2026-12-12T06:25
 type: Game
 draft: true
-title:"Kingdom: Classic"
+title: "Kingdom: Classic"
 aliases:
 category:
   - games

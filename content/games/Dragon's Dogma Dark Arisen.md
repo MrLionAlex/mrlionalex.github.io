@@ -3,7 +3,7 @@ created: 2026-11-15 22:56
 updated: 2026-12-12T06:25
 type: Game
 draft: true
-title:"Dragon's Dogma: Dark Arisen"
+title: "Dragon's Dogma: Dark Arisen"
 aliases:
 category:
   - games

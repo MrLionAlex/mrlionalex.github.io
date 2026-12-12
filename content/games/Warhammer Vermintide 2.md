@@ -3,7 +3,7 @@ created: 2026-11-15 23:08
 updated:
 type: Game
 draft: true
-title:"Warhammer: Vermintide 2"
+title: "Warhammer: Vermintide 2"
 aliases:
 category:
   - games

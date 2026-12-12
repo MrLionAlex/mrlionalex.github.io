@@ -3,7 +3,7 @@ created: 2026-11-15 22:32
 updated: 2026-12-12T06:18
 type: Game
 draft: true
-title:"S.T.A.L.K.E.R.: Clear Sky"
+title: "S.T.A.L.K.E.R.: Clear Sky"
 aliases:
 category:
   - games

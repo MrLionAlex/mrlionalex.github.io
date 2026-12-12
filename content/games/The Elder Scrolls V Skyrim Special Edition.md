@@ -3,7 +3,7 @@ created: 2026-11-15 23:05
 updated: 2026-12-12T06:27
 type: Game
 draft: true
-title:"The Elder Scrolls V: Skyrim Special Edition"
+title: "The Elder Scrolls V: Skyrim Special Edition"
 aliases:
 category:
   - games

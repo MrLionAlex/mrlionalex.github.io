@@ -3,7 +3,7 @@ created: 2026-11-15 23:06
 updated: 2026-12-12T06:28
 type: Game
 draft: true
-title:"NieR:Automata™"
+title: "NieR:Automata™"
 aliases:
 category:
   - games

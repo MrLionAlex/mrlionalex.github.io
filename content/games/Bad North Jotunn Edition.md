@@ -3,7 +3,7 @@ created: 2026-11-15 23:15
 updated:
 type: Game
 draft: true
-title:"Bad North: Jotunn Edition"
+title: "Bad North: Jotunn Edition"
 aliases:
 category:
   - games

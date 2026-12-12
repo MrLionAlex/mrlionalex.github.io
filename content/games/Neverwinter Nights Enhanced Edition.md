@@ -3,7 +3,7 @@ created: 2026-11-15 23:15
 updated:
 type: Game
 draft: true
-title:"Neverwinter Nights: Enhanced Edition"
+title: "Neverwinter Nights: Enhanced Edition"
 aliases:
 category:
   - games

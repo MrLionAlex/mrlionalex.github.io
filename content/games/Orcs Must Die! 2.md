@@ -3,7 +3,7 @@ created: 2026-11-15 22:36
 updated: 2026-12-12T06:20
 type: Game
 draft: true
-title:"Orcs Must Die! 2"
+title: "Orcs Must Die! 2"
 aliases:
 category:
   - games

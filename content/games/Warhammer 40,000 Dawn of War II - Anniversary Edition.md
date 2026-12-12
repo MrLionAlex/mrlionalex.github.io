@@ -3,7 +3,7 @@ created: 2026-11-15 22:32
 updated:
 type: Game
 draft: true
-title:"Warhammer 40,000: Dawn of War II - Anniversary Edition"
+title: "Warhammer 40,000: Dawn of War II - Anniversary Edition"
 aliases:
 category:
   - games
