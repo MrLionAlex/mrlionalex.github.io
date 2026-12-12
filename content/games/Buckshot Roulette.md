@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:48
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: Buckshot Roulette
 aliases:
@@ -29,6 +28,7 @@ platform:
   - pc
   - controller
 cover: /static/games/covers/2835570.jpg
+steamId: 2835570
 ---
 ## Описание
 Сыграйте в русскую рулетку с дробовиком 12-го калибра. Играют четверо. Остается один. Поставьте на кон свою жизнь. Удачи.

@@ -1,6 +1,6 @@
 ---
 created: 2026-11-15 22:58
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: true
 title: "Ori and the Blind Forest: Definitive Edition"
@@ -30,5 +30,6 @@ platform:
   - fullpc
   - controller
 cover: /static/games/covers/387290.jpg
+steamId: 387290
 ---
 ## Описание

@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/960090.jpg
+steamId: 960090
 ---
 ## Описание
 Игра-боевик в стиле «оборона крепости»

@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/1604030.jpg
+steamId: 1604030
 ---
 ## Описание
 Восстань из теней, вампир! Охота начинается.

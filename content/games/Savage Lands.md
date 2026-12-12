@@ -33,6 +33,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/307880.jpg
+steamId: 307880
 ---
 ## Описание
 Your fight for survival begins on the frozen shores of Tarvhas, where bitter cold and vicious creatures conspire to defeat the unprepared. Uncover the land’s dark history as you and fellow explorers traverse an unforgiving and hostile world to tame the Savage Lands.

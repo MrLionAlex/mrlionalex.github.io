@@ -1,6 +1,6 @@
 ---
 created: 2024-04-29T23:46:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:19
 type: Game
 draft: false
 title: The Exit 8
@@ -35,6 +35,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/2653790.jpg
+steamId: 2653790
 ---
 ## Описание
 You are trapped in an endless underground passageway. Observe your surroundings carefully to reach &quot;The Exit 8&quot;.

@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/1145360.jpg
+steamId: 1145360
 ---
 ## Описание
 Бросьте вызов богу мёртвых и прорубите себе путь из Подземного мира в игре в жанрах «рогалик» и «данжен-кроулер» от создателей Bastion, Transistor и Pyre.

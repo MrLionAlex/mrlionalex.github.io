@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/113200.jpg
+steamId: 113200
 ---
 ## Описание
 Теперь на 20% больше зла, добавленного с бесплатным хеллоуинским обновлением!

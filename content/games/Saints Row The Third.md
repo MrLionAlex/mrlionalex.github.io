@@ -1,6 +1,6 @@
 ---
 created: 2025-09-06T22:35:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: "Saints Row: The Third"
@@ -32,6 +32,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/55230.jpg
+steamId: 55230
 ---
 ## Описание
 Приготовьтесь стать участником самых нелепых событий из когда-либо виденных в играх, помогая Святым 3-й улицы в борьбе с Синдикатом!

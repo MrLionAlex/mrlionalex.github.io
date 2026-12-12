@@ -33,6 +33,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/211820.jpg
+steamId: 211820
 ---
 ## Описание
 You’ve fled your home, only to find yourself lost in space with a damaged ship. Your only option is to beam down to the planet below, repair your ship and set off to explore the universe...

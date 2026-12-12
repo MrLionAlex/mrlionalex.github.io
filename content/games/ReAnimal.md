@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:43
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: ReAnimal
 aliases:
@@ -31,6 +30,7 @@ platform:
   - controller
   - twitch
 cover: /static/games/covers/2129530.jpg
+steamId: 2129530
 ---
 ## Описание
 Создатели [[Little Nightmares]] приготовили для вас еще более мрачную и жуткую историю. В этом приключенческом хорроре брату и сестре придется пройти через ад, чтобы спасти пропавших друзей и выбраться с острова, бывшего их домом.

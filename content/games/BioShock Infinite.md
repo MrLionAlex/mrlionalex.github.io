@@ -1,7 +1,6 @@
 ---
 created: 2021-06-11 22:31
-updated:
-type: Game
+updated: 2026-12-12T03:50:17
 draft: false
 title: BioShock Infinite
 aliases:
@@ -28,6 +27,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/8870.jpg
+steamId: 8870
 ---
 ## Описание
 Indebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia.

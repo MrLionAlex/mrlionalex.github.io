@@ -1,6 +1,6 @@
 ---
 created: 2025-01-08T22:53:00
-updated: 2026-12-09T07:14:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: Children of Morta
@@ -33,6 +33,7 @@ platform:
   - controller
   - co-op
 cover: /static/games/covers/330020.jpg
+steamId: 330020
 ---
 ## Описание
 Children of Morta - это сюжетная RPG-игра о необычной семье героев. Веди Бергсонов со всеми их недостатками и достоинствами против предстоящей коррупции. Сможете ли вы пожертвовать всем, чтобы спасти тех, о ком вы заботитесь?

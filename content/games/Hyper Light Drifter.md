@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/257850.jpg
+steamId: 257850
 ---
 ## Описание
 Explore a beautiful, vast and ruined world riddled with dangers and lost technologies.

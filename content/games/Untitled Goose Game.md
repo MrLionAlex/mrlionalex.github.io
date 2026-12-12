@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/837470.jpg
+steamId: 837470
 ---
 ## Описание
 Это прекрасный день в деревне, а вы — ужасный гусь.

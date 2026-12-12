@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/423230.jpg
+steamId: 423230
 ---
 ## Описание
 Тюремщик — путь на волю. Убей его, и ты свободен.

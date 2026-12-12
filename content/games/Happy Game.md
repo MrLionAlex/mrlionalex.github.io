@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:30
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Happy Game
 aliases:
@@ -30,6 +29,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/1206060.jpg
+steamId: 1206060
 ---
 ## Описание
 Маленький мальчик засыпает и попадает в ужасный кошмар. Сможете ли вы развеселить его?

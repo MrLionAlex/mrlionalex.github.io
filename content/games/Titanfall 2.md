@@ -1,6 +1,6 @@
 ---
 created: 2023-12-10T23:31:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: Titanfall 2
@@ -29,6 +29,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/1237970.jpg
+steamId: 1237970
 ---
 ## Описание
 История стрелка Ополчения Джека Купера и титана класса «Авангард» BT-7274 на планете Тифон.

@@ -1,13 +1,13 @@
 ---
 created: 2026-05-16T23:51:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:19
 type: Game
 draft: false
 title: R.E.P.O.
 aliases:
 category:
   - games
-playtime: 5.6
+playtime: 5.5
 last_played: 2026-05-16
 positive: 336950
 negative: 13818
@@ -28,6 +28,7 @@ platform:
   - co-op
   - twitch
 cover: /static/games/covers/3241660.jpg
+steamId: 3241660
 ---
 ## Описание
 An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.

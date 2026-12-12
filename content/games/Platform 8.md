@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/2903560.jpg
+steamId: 2903560
 ---
 ## Описание
 You are trapped on a train that runs forever. Keep an eye out for anomalies and find a way out.

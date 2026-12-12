@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/33180.jpg
+steamId: 33180
 ---
 ## Описание
 Just choose a character to the liking, get experience to develop skills, earn money and spend it at weapons, medications and useful devices. All of this will be used against thousands of enemies. The zombies fill the game screen, never letting you rest, even for a minute.

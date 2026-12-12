@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/2239150.jpg
+steamId: 2239150
 ---
 ## Описание
 Минималистичная игра о строительстве и защите вашего маленького королевства.

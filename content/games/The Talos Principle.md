@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/257510.jpg
+steamId: 257510
 ---
 ## Описание
 The Talos Principle - головоломка от первого лица в лучших традициях научно-философской фантастики. Разработана Croteam, создателями Serious Sam, в соавторстве с Томом Жубертом (FTL, The Swapper) и Йонасом Киратзесом (The Sea Will Claim Everything).

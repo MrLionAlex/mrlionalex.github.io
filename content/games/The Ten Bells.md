@@ -32,6 +32,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/3044030.jpg
+steamId: 3044030
 ---
 ## Описание
 You're trapped in an old English pub. Unravel a chilling tale by identifying anomalies while trying to escape. Confront the horror as you survive the endless loop of Ten Bells.

@@ -29,6 +29,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/17450.jpg
+steamId: 17450
 ---
 ## Описание
 When history tells the story of the Fifth Blight, what will be said about the hero who turned the tide against the darkspawn? Determine your legacy and fight for Thedas as a noble dwarf, an elf far from home, a mage apprentice, or a customized hero of your own design.

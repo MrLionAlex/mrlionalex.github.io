@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/223830.jpg
+steamId: 223830
 ---
 ## Описание
 Xenonauts is a strategy game in which you control a multi-national military organisation defending a Cold War-era Earth from alien invasion, using small squads of persistent soldiers to eliminate the extraterrestrials and recover their technology in turn-based ground combat.

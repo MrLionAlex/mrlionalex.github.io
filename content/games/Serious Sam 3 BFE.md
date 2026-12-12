@@ -1,6 +1,6 @@
 ---
 created: 2020-10-04T22:35:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: "Serious Sam 3: BFE"
@@ -31,6 +31,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/41070.jpg
+steamId: 41070
 ---
 ## Описание
 Serious Sam 3: BFE — это великолепное возвращение в золотой век шутеров с видом от первого лица и приквел оригинальной инди-сенсации Serious Sam: The First Encounter!

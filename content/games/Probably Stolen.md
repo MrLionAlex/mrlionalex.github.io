@@ -1,13 +1,12 @@
 ---
 created: 2026-11-15 23:55
-updated:
-type: Game
+updated: 2026-12-12T03:50:19
 draft: false
 title: Probably Stolen
 aliases:
 category:
   - games
-playtime: 10
+playtime: 9.9
 last_played: 2026-11-09
 positive: 21497
 negative: 4880
@@ -28,6 +27,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/4348910.jpg
+steamId: 4348910
 ---
 ## Описание
 В этом симуляторе магазина на мрачной киберпанковой космической станции вы будете создавать полезные вещи из хлама, торговать (легально и не очень) товарами сомнительного происхождения и разбираться в отношениях между фракциями. Решайте сами, на что вы готовы пойти, чтобы остаться на плаву.

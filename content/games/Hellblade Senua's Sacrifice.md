@@ -30,6 +30,7 @@ platform:
   - fullpc
   - controller
 cover: /static/games/covers/414340.jpg
+steamId: 414340
 ---
 ## Описание
 Новая игра от создателей Heavenly Sword, Enslaved: Odyssey to the West и DmC: Devil May Cry о путешествии в глубины легенд и безумия. В эпоху викингов измученная кельтская воительница отправляется в ужасную страну мертвых, чтобы сразиться за душу погибшего возлюбленного.

@@ -1,13 +1,13 @@
 ---
 created: 2025-04-15T23:46:00
-updated: 2026-12-09T07:31:00
+updated: 2026-12-12T03:50:19
 type: Game
 draft: false
 title: Is This Game Trying To Kill Me?
 aliases:
 category:
   - games
-playtime: 4
+playtime: 4.0
 last_played: 2025-04-15
 positive: 1018
 negative: 49
@@ -30,6 +30,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/2658470.jpg
+steamId: 2658470
 ---
 ## Описание
 Старая хижина в глубине дремучего леса, странный компьютер и игра, которая пытается вас убить!

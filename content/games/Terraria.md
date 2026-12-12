@@ -1,13 +1,13 @@
 ---
 created: 2024-09-28T22:35:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: Terraria
 aliases:
 category:
   - games
-playtime: 535.8
+playtime: 309.8
 last_played: 2024-09-28
 positive: 1220016
 negative: 30792
@@ -34,6 +34,7 @@ platform:
   - mouse
   - co-op
 cover: /static/games/covers/105600.jpg
+steamId: 105600
 ---
 ## Описание
 Копайте, сражайтесь, исследуйте, стройте! Нет ничего невозможного в этой насыщенной событиями приключенческой игре. Также доступен комплект для четверых!

@@ -1,13 +1,12 @@
 ---
 created: 2026-11-15 22:45
-updated:
-type: Game
+updated: 2026-12-12T03:50:17
 draft: false
 title: How to Survive
 aliases:
 category:
   - games
-playtime: 21
+playtime: 21.0
 last_played: 2023-01-06
 positive: 11562
 negative: 2438
@@ -33,6 +32,7 @@ platform:
   - mouse
   - co-op
 cover: /static/games/covers/250400.jpg
+steamId: 250400
 ---
 ## Описание
 Вы оказываетесь на заброшенном острове. Как выжить? Собирайте страницы руководства по выживанию! Найдите еду, воду и кров, прежде чем погибнете. Создавайте более 100 видов оружия и инструментов. 

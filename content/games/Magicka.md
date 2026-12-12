@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/42910.jpg
+steamId: 42910
 ---
 ## Описание
 Комплект для четверых уже доступен!

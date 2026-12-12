@@ -1,13 +1,13 @@
 ---
 created: 2026-10-20T22:46:00
-updated: 2026-12-11T21:30:00
+updated: 2026-12-12T03:50:17
 type: Game
 draft: false
 title: Darkest Dungeon
 aliases:
 category:
   - games
-playtime: 100.7
+playtime: 90.7
 last_played: 2026-10-20
 positive: 129938
 negative: 12023
@@ -26,11 +26,9 @@ tags:
 status: Ожидает
 rating: 6
 platform:
-  - twitch
-  - fullpc
-  - kb
-  - mouse
+  - switch
 cover: /static/games/covers/262060.jpg
+steamId: 262060
 ---
 ## Описание
 **Darkest Dungeon** — сложная пошаговая ролевая roguelike-игра с готической атмосферой, в которой приключения персонажей сказываются на их душевном здоровье. Вам предстоит собрать, обучить и возглавить команду героев, у каждого из которых есть свои недостатки.

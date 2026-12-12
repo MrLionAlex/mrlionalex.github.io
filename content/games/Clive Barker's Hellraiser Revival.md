@@ -1,7 +1,6 @@
 ---
 created: 2026-10-10 23:37
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: "Clive Barker's Hellraiser: Revival"
 aliases:
@@ -29,6 +28,7 @@ platform:
   - mouse
   - twitch
 cover: /static/games/covers/1551980.jpg
+steamId: 1551980
 ---
 ## Описание
 Откройте для себя очередную главу легендарной хоррор-саги в совершенно новом формате. Clive Barker’s Hellraiser: Revival выводит хоррор-выживание от первого лица на новый уровень.

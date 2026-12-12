@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/2644470.jpg
+steamId: 2644470
 ---
 ## Описание
 PICO PARK is back with all new levels! Play with 2-8 players locally or online in this co-op action-puzzle game!

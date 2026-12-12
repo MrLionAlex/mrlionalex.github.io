@@ -1,7 +1,6 @@
 ---
 created: 2026-11-15 23:11
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: Disco Elysium
 aliases:
@@ -29,6 +28,7 @@ platform:
   - fullpc
   - mouse
 cover: /static/games/covers/632470.jpg
+steamId: 632470
 ---
 ## Описание
 Disco Elysium - The Final Cut — революция в жанре РПГ. Ваш персонаж — детектив с уникальными навыками, которому предстоит исследовать целый район. Допрашивайте персонажей, расследуйте убийства или берите взятки. Кем вы станете: героем или неудачником?

@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/281920.jpg
+steamId: 281920
 ---
 ## Описание
 You like top-down-shooter with a film-noir singleplayer campaign, challenging fights against zombies and monsters, gory splatter effects and destructible level environments? Fight your way through an apocalyptic city in the single player story mode, and test your skills in the survival mode.

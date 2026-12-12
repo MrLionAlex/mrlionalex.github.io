@@ -1,6 +1,6 @@
 ---
 created: 2020-04-30T22:57:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: Fallout 4
@@ -29,6 +29,7 @@ platform:
   - kb
   - mouse
 cover: /static/games/covers/377160.jpg
+steamId: 377160
 ---
 ## Описание
 **Fallout 4** — это игра от прославленной студии Bethesda Game Studios (авторов Starfield и The Elder Scrolls V: Skyrim), ставшая важной вехой в жанре ролевых приключений с открытым миром и удостоившаяся свыше 200 наград, в том числе титула «Игра года» по версии DICE и BAFTA.

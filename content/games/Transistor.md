@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/237930.jpg
+steamId: 237930
 ---
 ## Описание
 Откройте для себя мир Transistor — научно-фантастической игры в жанре Action RPG от создателей Bastion.

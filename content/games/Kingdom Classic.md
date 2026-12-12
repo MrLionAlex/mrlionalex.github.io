@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/368230.jpg
+steamId: 368230
 ---
 ## Описание
 Kingdom is a 2D sidescrolling strategy/resource management hybrid with a minimalist feel wrapped in a beautiful, modern pixel art aesthetic.

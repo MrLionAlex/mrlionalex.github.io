@@ -1,6 +1,6 @@
 ---
 created: 2025-05-30T23:45:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:19
 type: Game
 draft: false
 title: Thank Goodness You're Here!
@@ -28,12 +28,13 @@ tags:
   - indie
   - 2d
 status: Пройдено
-rating: 4
+rating: 3
 platform:
   - fullpc
   - kb
   - mouse
 cover: /static/games/covers/2366980.jpg
+steamId: 2366980
 ---
 ## Описание
 **Thank Goodness You're Here!** — это абсурдная комедия, происходящая в сюрреалистическом городке Барнсворт в Северной Англии. В роли чудаковатого коммивояжера помогите местным жителям, жаждущим обрушить на вас ворох весьма странных поручений...

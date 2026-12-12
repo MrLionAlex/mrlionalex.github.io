@@ -1,6 +1,6 @@
 ---
 created: 2020-12-30T22:57:00
-updated: 2026-12-11T12:32:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: DARK SOULS III
@@ -29,6 +29,7 @@ platform:
   - fullpc
   - controller
 cover: /static/games/covers/374320.jpg
+steamId: 374320
 ---
 ## Описание
 Dark Souls продолжит испытывать игроков на прочность в новой главе знаменитой серии, собравшей множество наград и определившей лицо жанра. Соберитесь с духом и погрузитесь во тьму!

@@ -1,13 +1,12 @@
 ---
 created: 2026-11-15 23:17
-updated:
-type: Game
+updated: 2026-12-12T03:50:18
 draft: false
 title: "A Plague Tale: Innocence"
 aliases:
 category:
   - games
-playtime: 13
+playtime: 13.0
 last_played: 2026-08-05
 positive: 60258
 negative: 4474
@@ -31,6 +30,7 @@ platform:
   - controller
   - twitch
 cover: /static/games/covers/752590.jpg
+steamId: 752590
 ---
 ## Описание
 Отправляйтесь в путешествие вместе с Амицией и ее младшим братом Гуго.

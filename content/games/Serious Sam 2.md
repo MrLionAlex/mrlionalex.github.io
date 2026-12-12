@@ -30,6 +30,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/204340.jpg
+steamId: 204340
 ---
 ## Описание
 Serious Sam II — инъекция адреналина прямо в сердце всем любителям стрельбы от первого лица. Серьезно!

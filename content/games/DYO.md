@@ -1,6 +1,6 @@
 ---
 created: 2025-05-25T23:18:00
-updated: 2026-12-11T12:12:00
+updated: 2026-12-12T03:50:18
 type: Game
 draft: false
 title: DYO
@@ -29,6 +29,7 @@ platform:
   - controller
   - co-op
 cover: /static/games/covers/791470.jpg
+steamId: 791470
 ---
 ## Описание
 **DYO** - Это кооперативный платформер для одного или двух игроков, в котором возможно перемещаться из одного сплитскрина в другой.

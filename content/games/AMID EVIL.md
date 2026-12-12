@@ -31,6 +31,7 @@ status:
 rating:
 platform:
 cover: /static/games/covers/673130.jpg
+steamId: 673130
 ---
 ## Описание
 A retro FPS for the ages! Once branded a HERETIC. Now YOU have been chosen as our champion! Reclaim our sacred weapons. Take back our ancient lands. If you can stand... AMID EVIL.
