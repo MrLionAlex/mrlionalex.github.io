@@ -3,7 +3,7 @@ created: 2026-11-15 23:14
 updated:
 type: Game
 draft: true
-title:""BDSM: Big Drunk Satanic Massacre""
+title:"BDSM: Big Drunk Satanic Massacre"
 aliases:
 category:
   - games

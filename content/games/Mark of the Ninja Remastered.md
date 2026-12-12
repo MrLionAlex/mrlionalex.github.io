@@ -3,7 +3,7 @@ created: 2026-11-15 23:21
 updated:
 type: Game
 draft: true
-title:""Mark of the Ninja: Remastered""
+title:"Mark of the Ninja: Remastered"
 aliases:
 category:
   - games

@@ -3,7 +3,7 @@ created: 2026-11-02T23:00:00
 updated:
 type: Game
 draft: false
-title:""Onimusha: Way of the Sword""
+title:"Onimusha: Way of the Sword"
 aliases:
 category:
   - games

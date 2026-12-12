@@ -3,7 +3,7 @@ created: 2026-11-15 23:31
 updated:
 type: Game
 draft: true
-title:""Detroit: Become Human""
+title:"Detroit: Become Human"
 aliases:
 category:
   - games

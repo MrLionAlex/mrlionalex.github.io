@@ -3,7 +3,7 @@ created: 2026-11-15 23:31
 updated:
 type: Game
 draft: true
-title:""Potion Craft: Alchemist Simulator""
+title:"Potion Craft: Alchemist Simulator"
 aliases:
 category:
   - games

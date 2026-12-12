@@ -3,7 +3,7 @@ created: 2026-11-15 23:00
 updated: 2026-12-12T06:26
 type: Game
 draft: false
-title:""Hellblade: Senua's Sacrifice""
+title:"Hellblade: Senua's Sacrifice"
 aliases:
 category:
   - games

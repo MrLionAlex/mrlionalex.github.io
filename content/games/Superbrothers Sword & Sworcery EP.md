@@ -3,7 +3,7 @@ created: 2026-11-15 22:37
 updated:
 type: Game
 draft: true
-title:""Superbrothers: Sword & Sworcery EP""
+title:"Superbrothers: Sword & Sworcery EP"
 aliases:
 category:
   - games
