@@ -1,6 +1,6 @@
 ---
 created: 2024-12-19 08:00
-updated: 2026-12-12T08:11
+updated: 2026-12-13T05:36
 type: Game
 draft: false
 title: Dead Space
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 23.0
 last_played: 2024-12-19
-positive: 59646
-negative: 6099
+positive: 59681
+negative: 6106
 release_date: 2023-01-27
 genre:
   - Action

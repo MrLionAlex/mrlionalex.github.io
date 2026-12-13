@@ -1,6 +1,6 @@
 ﻿---
 created: 2020-01-03 08:00
-updated: 2026-12-12T08:06
+updated: 2026-12-13T05:10
 type: Game
 draft: true
 title: The Red Strings Club
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 2.3
 last_played: 2020-01-03
-positive: 12040
+positive: 12042
 negative: 873
 release_date: 2018-01-22
 genre:

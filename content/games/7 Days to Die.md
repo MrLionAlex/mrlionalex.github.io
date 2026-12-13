@@ -1,6 +1,6 @@
 ---
 created: 2025-08-03 08:00
-updated: 2026-12-12T06:03
+updated: 2026-12-13T04:33
 draft: false
 title: 7 Days to Die
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 604.3
 last_played: 2025-08-03
-positive: 241425
-negative: 35462
+positive: 241450
+negative: 35469
 release_date: 2024-07-25
 genre:
   - Action

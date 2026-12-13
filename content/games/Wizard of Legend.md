@@ -1,6 +1,6 @@
 ---
 created: 2025-06-02 08:00
-updated:
+updated: 2026-12-13T05:04
 type: Game
 draft: true
 title: Wizard of Legend
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.7
 last_played: 2025-06-02
-positive: 15839
+positive: 15840
 negative: 1539
 release_date: 2018-05-15
 genre:

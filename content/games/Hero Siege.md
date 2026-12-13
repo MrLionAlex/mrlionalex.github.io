@@ -1,6 +1,6 @@
 ﻿---
 created: 2019-12-29 08:00
-updated: 2026-12-12T06:23
+updated: 2026-12-13T04:37
 type: Game
 draft: true
 title: Hero Siege
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.8
 last_played: 2019-12-29
-positive: 24946
-negative: 12129
+positive: 24949
+negative: 12128
 release_date: 2014-01-29
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2023-07-08 08:00
-updated:
+updated: 2026-12-13T05:05
 type: Game
 draft: true
 title: Titan Quest Anniversary Edition
@@ -10,7 +10,7 @@ category:
 playtime: 55.5
 last_played: 2023-07-08
 positive: 23703
-negative: 2342
+negative: 2341
 release_date: 2016-08-31
 genre:
   - Action

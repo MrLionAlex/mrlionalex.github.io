@@ -1,6 +1,6 @@
 ﻿---
 created: 2024-12-13 08:00
-updated: 2026-12-12T08:07
+updated: 2026-12-13T05:15
 type: Game
 draft: true
 title: "Bad North: Jotunn Edition"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.7
 last_played: 2024-12-13
-positive: 11864
+positive: 11866
 negative: 787
 release_date: 2018-11-16
 genre:

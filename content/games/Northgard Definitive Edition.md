@@ -1,6 +1,6 @@
 ---
 created: 2025-07-10 08:00
-updated:
+updated: 2026-12-13T05:05
 type: Game
 draft: true
 title: "Northgard: Definitive Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.8
 last_played: 2025-07-10
-positive: 46640
-negative: 8131
+positive: 46643
+negative: 8132
 release_date: 2018-03-07
 genre:
   - Adventure

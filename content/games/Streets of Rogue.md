@@ -1,6 +1,6 @@
 ﻿---
 created: 2019-12-24 08:00
-updated: 2026-12-12T06:28
+updated: 2026-12-13T05:06
 type: Game
 draft: true
 title: Streets of Rogue
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 5.4
 last_played: 2019-12-24
-positive: 16672
+positive: 16671
 negative: 655
 release_date: 2019-07-12
 genre:

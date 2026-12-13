@@ -1,6 +1,6 @@
 ---
 created: 2026-05-18 08:00
-updated: 2026-12-12T03:50:18
+updated: 2026-12-13T05:33
 draft: false
 title: "KARMA: The Dark World"
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 10.9
 last_played: 2026-05-18
-positive: 2615
-negative: 220
+positive: 3713
+negative: 397
 release_date: 2025-03-27
 genre:
   - Adventure
