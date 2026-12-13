@@ -1,6 +1,6 @@
 ﻿---
 created: 2013-12-21 08:00
-updated: 2026-12-12T06:19
+updated: 2026-12-13T21:14
 type: Game
 draft: true
 title: "Warhammer 40,000: Space Marine - Anniversary Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.1
 last_played: 2013-12-21
-positive: 17350
-negative: 1422
+positive: 17357
+negative: 1424
 release_date: 2011-09-05
 genre:
   - Action
