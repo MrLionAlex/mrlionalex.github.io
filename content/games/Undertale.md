@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - indie
   - 2d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/391540.jpg

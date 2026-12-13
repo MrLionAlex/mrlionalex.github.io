@@ -22,7 +22,8 @@ tags:
   - isometric
   - choices_matter
   - story
-status: Пройдено
+  - realtime_with_pause
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc
@@ -33,3 +34,7 @@ steamId: 640820
 ---
 ## Описание
 Первая изометрическая партийная ролевая игра во вселенной Pathfinder. Насладитесь классическим игровым процессом, вдохновлённым такими играми, как Baldur's Gate и Neverwinter Nights. Исследуйте земли, завоюйте их и сделайте своим королевством!
+
+---
+## Ссылки
+- [[Pathfinder Wrath of the Righteous - Enhanced Edition]]

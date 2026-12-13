@@ -13,7 +13,7 @@ release_date: 2022-08-19
 genre:
   - Adventure
   - Indie
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1350650.jpg

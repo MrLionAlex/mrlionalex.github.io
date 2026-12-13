@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-10-13 08:00
-updated: 2026-12-12T08:09
+updated: 2026-12-13T08:09:00
 type: Game
-draft: true
+draft: false
 title: Car Mechanic Simulator 2021
 aliases:
 category:
@@ -17,18 +17,16 @@ genre:
   - Simulation
 tags:
   - simulation
-  - automobile_sim
-  - realistic
   - sandbox
   - moddable
   - driving
-  - singleplayer
-  - racing
-  - 3d
-  - co-op
-status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1190000.jpg
 steamId: 1190000
 ---

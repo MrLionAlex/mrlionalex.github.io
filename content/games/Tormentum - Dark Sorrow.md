@@ -27,7 +27,7 @@ tags:
   - dark
   - adventure
   - atmospheric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/335000.jpg

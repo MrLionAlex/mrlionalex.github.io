@@ -1,8 +1,8 @@
 ---
 created: 2023-06-29 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Brotato
 aliases:
 category:
@@ -13,27 +13,22 @@ positive: 111771
 negative: 4930
 release_date: 2023-06-23
 genre:
-  - Action
   - Casual
   - Indie
-  - Rpg
+  - Action
 tags:
-  - roguelike
-  - singleplayer
   - bullet_hell
-  - action_roguelike
-  - local_coop
-  - bullet_heaven
-  - multiplayer
-  - survival
   - arena_shooter
-  - roguelite
-status:
-rating:
+  - rogue-like
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1942280.jpg
 steamId: 1942280
 ---
 
 ## Описание
-Brotato — аренный шутер с элементами «рогалика», в котором вы играете за вооруженную картофелину, дающую отпор ордам пришельцев. Берите до 6 видов оружия, выбирайте черты и предметы, придумывайте тактику и выживайте до прибытия подмоги.
+**Brotato** — аренный шутер с элементами «рогалика», в котором вы играете за вооруженную картофелину, дающую отпор ордам пришельцев. Берите до 6 видов оружия, выбирайте черты и предметы, придумывайте тактику и выживайте до прибытия подмоги.

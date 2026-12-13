@@ -22,10 +22,9 @@ tags:
   - platformer
   - local_co-op
   - 2d
-  - multiplayer
   - indie
   - hand-drawn
-status: Ожидает
+game_status: Ожидает
 rating: 6
 platform:
   - tv

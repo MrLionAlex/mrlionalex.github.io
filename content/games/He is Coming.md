@@ -14,7 +14,7 @@ genre:
   - Rpg
   - Strategy
   - Early access
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2824490.jpg

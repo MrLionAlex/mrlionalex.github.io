@@ -26,7 +26,7 @@ tags:
   - strategy_rpg
   - turnbased_tactics
   - level_editor
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1656780.jpg

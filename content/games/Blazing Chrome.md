@@ -26,7 +26,7 @@ tags:
   - arcade
   - shooter
   - local_co-op
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/609110.jpg

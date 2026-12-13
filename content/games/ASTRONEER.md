@@ -26,7 +26,7 @@ tags:
   - co-op
   - sandbox
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/361420.jpg

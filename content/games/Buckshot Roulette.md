@@ -12,7 +12,6 @@ positive: 108313
 negative: 5598
 release_date: 2024-04-04
 genre:
-  - Action
   - Indie
   - Simulation
 tags:
@@ -20,8 +19,8 @@ tags:
   - gambling
   - horror
   - indie
-  - psychological
-status: Пройдено
+  - replay
+game_status: Пройдено
 rating: 5
 platform:
   - tv

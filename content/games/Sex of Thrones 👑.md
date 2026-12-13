@@ -14,7 +14,7 @@ genre:
   - Adventure
   - Indie
   - Rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2480200.jpg

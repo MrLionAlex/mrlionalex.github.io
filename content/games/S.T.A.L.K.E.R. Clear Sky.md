@@ -1,8 +1,8 @@
 ---
 created: 2019-06-12 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: "S.T.A.L.K.E.R.: Clear Sky"
 aliases:
 category:
@@ -26,12 +26,18 @@ tags:
   - rpg
   - shooter
   - singleplayer
-status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/20510.jpg
 steamId: 20510
 ---
-
 ## Описание
 S.T.A.L.K.E.R.: Чистое Небо – самостоятельный приквел к знаменитой S.T.A.L.K.E.R.: Тень Чернобыля, который рассказывает вам историю группировки Чистое Небо, которая исследует Зону и хочет ее понять.
+
+---
+## Ссылки
+- [[S.T.A.L.K.E.R. Shadow of Chernobyl]]

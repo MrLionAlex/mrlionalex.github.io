@@ -27,7 +27,7 @@ tags:
   - addictive
   - 2d
   - martial_arts
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/264200.jpg

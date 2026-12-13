@@ -28,7 +28,7 @@ tags:
   - base-building
   - exploration
   - co-op
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/892970.jpg

@@ -73,7 +73,7 @@ const GameGrid: QuartzComponent = ({ allFiles, fileData }: QuartzComponentProps)
             <a class="game-card" href={resolveRelative(fileData.slug!, g.slug!)}>
               <div class="game-cover">
                 <img src={String(fm.cover ?? "")} alt={String(fm.title ?? "")} loading="lazy" />
-                {<span class={`game-status ${STATUS_CLASS[fm.status]}`}>{fm.status}</span>}
+                {<span class={`game-status ${STATUS_CLASS[fm.game_status]}`}>{fm.game_status}</span>}
                 {rating > 0 && (
                   <span class="rating">{"★".repeat(rating)}</span>
                 )}

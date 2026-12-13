@@ -26,7 +26,7 @@ tags:
   - demons
   - first-person
   - combat
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1061910.jpg

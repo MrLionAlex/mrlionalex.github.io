@@ -25,7 +25,7 @@ tags:
   - difficult
   - basebuilding
   - turnbased_tactics
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/200510.jpg
@@ -34,3 +34,7 @@ steamId: 200510
 
 ## Описание
 The XCOM: Enemy Unknown - Slingshot Pack is Now Available!
+
+---
+## Ссылки
+- [[XCOM 2]]

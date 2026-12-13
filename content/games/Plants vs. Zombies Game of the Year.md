@@ -25,7 +25,7 @@ tags:
   - 2d
   - comedy
   - family_friendly
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3590.jpg

@@ -26,7 +26,7 @@ tags:
   - tactical
   - management
   - diplomacy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1088790.jpg

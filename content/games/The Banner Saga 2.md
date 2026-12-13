@@ -27,7 +27,7 @@ tags:
   - turn-based
   - fantasy
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/281640.jpg

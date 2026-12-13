@@ -27,7 +27,7 @@ tags:
   - firstperson
   - investigation
   - dark
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/739630.jpg

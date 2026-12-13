@@ -28,7 +28,7 @@ tags:
   - twin_stick_shooter
   - top-down_shooter
   - dark
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/669950.jpg

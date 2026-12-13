@@ -1,8 +1,8 @@
 ---
 created: 2026-07-23 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Photomaly
 aliases:
 category:
@@ -13,12 +13,15 @@ release_date: 2026-07-21
 genre:
   - Indie
   - Simulation
-status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/4286120.jpg
 steamId: 4286120
 ---
-
 ## Описание
 Ужастик в стиле PSX, в котором вы управляете фотостудией. Пополняйте запасы, приобретайте улучшения, фотографируйте клиентов и печатайте их снимки... сталкиваясь при этом с неожиданным.

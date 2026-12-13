@@ -27,7 +27,7 @@ tags:
   - difficult
   - replay_value
   - real-time_with_pause
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/212680.jpg

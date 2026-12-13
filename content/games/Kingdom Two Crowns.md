@@ -25,7 +25,7 @@ tags:
   - fantasy
   - atmospheric
   - pixel
-status: Пройдено
+game_status: Пройдено
 rating: 8
 platform:
   - fullpc

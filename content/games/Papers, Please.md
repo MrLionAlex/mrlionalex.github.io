@@ -26,7 +26,7 @@ tags:
   - puzzle
   - story_rich
   - retro
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/239030.jpg

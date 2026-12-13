@@ -27,7 +27,7 @@ tags:
   - strategy_rpg
   - pixel_graphics
   - strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/867210.jpg

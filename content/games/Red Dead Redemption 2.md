@@ -22,7 +22,7 @@ tags:
   - action
   - realistic
   - story
-status: Брошено
+game_status: Брошено
 rating: 6
 platform:
   - fullpc

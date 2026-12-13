@@ -25,7 +25,7 @@ tags:
   - cartoon
   - memes
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/488790.jpg
@@ -34,3 +34,7 @@ steamId: 488790
 
 ## Описание
 Трей Паркер и Мэтт Стоун представляют South Park: The Fractured but Whole, сиквел знаменитой игры «Южный парк: Палка Истины».
+
+---
+## Ссылки
+- [[South Park™ The Stick of Truth™]]

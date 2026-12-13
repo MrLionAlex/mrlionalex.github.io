@@ -26,7 +26,7 @@ tags:
   - platformer
   - singleplayer
   - relaxing
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/683320.jpg

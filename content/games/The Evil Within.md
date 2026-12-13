@@ -25,7 +25,7 @@ tags:
   - third_person
   - survival
   - zombies
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/268050.jpg

@@ -27,7 +27,7 @@ tags:
   - rogue-like
   - colony_sim
   - dark_humor
-status: Брошено
+game_status: Брошено
 rating: 6
 platform:
   - tv

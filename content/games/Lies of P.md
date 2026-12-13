@@ -24,7 +24,7 @@ tags:
   - third_person
   - dark
   - story
-status: Брошено
+game_status: Брошено
 rating: 6
 platform:
   - fullpc

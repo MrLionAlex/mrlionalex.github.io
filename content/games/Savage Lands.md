@@ -29,7 +29,7 @@ tags:
   - dragons
   - rpg
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/307880.jpg

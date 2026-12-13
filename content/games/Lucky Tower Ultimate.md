@@ -28,7 +28,7 @@ tags:
   - 2d
   - cartoon
   - handdrawn
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1700270.jpg

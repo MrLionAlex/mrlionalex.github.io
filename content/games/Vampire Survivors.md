@@ -28,7 +28,7 @@ tags:
   - singleplayer
   - rogue-like
   - casual
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1794680.jpg

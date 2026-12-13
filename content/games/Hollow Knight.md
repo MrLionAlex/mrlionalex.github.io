@@ -1,8 +1,8 @@
 ---
 created: 2020-01-04 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Hollow Knight
 aliases:
 category:
@@ -19,20 +19,21 @@ genre:
 tags:
   - metroidvania
   - platformer
-  - soulslike
   - difficult
-  - great_soundtrack
   - 2d
   - indie
-  - singleplayer
   - exploration
   - atmospheric
-status:
-rating:
+  - souls-like
+game_status: Брошено
+rating: 6
 platform:
+  - tv
+  - pc
+  - controller
+  - switch
 cover: /static/games/covers/367520.jpg
 steamId: 367520
 ---
-
 ## Описание
-Hollow Knight – это эпическое приключение в огромном разрушенном королевстве, полном насекомых и героев. Исследуйте извилистые пещеры, сражайтесь с порчеными тварями и заводите дружбу со странными жуками – все это в классической двухмерной ручной рисовке.
+**Hollow Knight** – это эпическое приключение в огромном разрушенном королевстве, полном насекомых и героев. Исследуйте извилистые пещеры, сражайтесь с порчеными тварями и заводите дружбу со странными жуками – все это в классической двухмерной ручной рисовке.

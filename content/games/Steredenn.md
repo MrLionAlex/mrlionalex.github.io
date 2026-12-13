@@ -26,7 +26,7 @@ tags:
   - action_roguelike
   - shooter
   - score_attack
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/347160.jpg

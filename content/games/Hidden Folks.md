@@ -27,7 +27,7 @@ tags:
   - funny
   - 2d
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/435400.jpg

@@ -12,21 +12,15 @@ positive: 9112
 negative: 1915
 release_date: 2015-09-01
 genre:
-  - Adventure
-  - Indie
   - Strategy
 tags:
   - board_game
-  - pvp
-  - turn-based_strategy
   - card_game
   - turn-based
   - strategy
-  - rpg
   - dark_fantasy
-  - 3d
   - atmospheric
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc
@@ -36,4 +30,4 @@ cover: /static/games/covers/290340.jpg
 steamId: 290340
 ---
 ## Описание
-Armello — игра в жанре фэнтези на базе настольных игр. Это стратегия, карточная тактика с элементами RPG и куча приключений. Воюйте, нанимайте агентов, используйте магию, яды и уловки на пути к трону!
+**Armello** — игра в жанре фэнтези на базе настольных игр. Это стратегия, карточная тактика с элементами RPG и куча приключений. Воюйте, нанимайте агентов, используйте магию, яды и уловки на пути к трону!

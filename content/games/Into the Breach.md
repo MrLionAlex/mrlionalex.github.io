@@ -28,7 +28,7 @@ tags:
   - puzzle
   - turnbased
   - roguelite
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/590380.jpg

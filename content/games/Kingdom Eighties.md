@@ -26,7 +26,7 @@ tags:
   - tower_defense
   - strategy
   - 2d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1956040.jpg
@@ -34,3 +34,9 @@ steamId: 1956040
 ---
 ## Описание
 Kingdom Eighties – новый сюжет в серии микростратегий Kingdom. Продумайте план, обустройте базу, соберите друзей на защиту родного города от орд Жадности и узнайте больше о семейных тайнах в этом крутейшем приключении!
+
+---
+## Ссылки
+- [[Kingdom Classic]]
+- [[Kingdom New Lands]]
+- [[Kingdom Two Crowns]]

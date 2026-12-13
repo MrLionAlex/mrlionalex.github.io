@@ -18,7 +18,7 @@ tags:
   - utilities
   - vr
   - software
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1068820.jpg

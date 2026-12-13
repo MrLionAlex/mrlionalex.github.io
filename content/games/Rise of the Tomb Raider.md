@@ -26,7 +26,7 @@ tags:
   - actionadventure
   - story_rich
   - survival
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/391220.jpg

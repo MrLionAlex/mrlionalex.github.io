@@ -28,7 +28,7 @@ tags:
   - management
   - building
   - open_world
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1318690.jpg

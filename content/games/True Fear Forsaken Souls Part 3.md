@@ -26,7 +26,7 @@ tags:
   - 2d
   - minimalist
   - first-person
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3168310.jpg
@@ -34,3 +34,8 @@ steamId: 3168310
 ---
 ## Описание
 True Fear: Forsaken Souls Part 3 - заключительная глава трилогии психологического триллера. Благодаря механике point-and-click, сложным головоломкам и кинематографическим вставкам, погрузитесь в мрачную атмосферу ужаса, которая переосмысливает жанр.
+
+---
+## Ссылки
+- [[True Fear Forsaken Souls Part 1]]
+- [[True Fear Forsaken Souls Part 2]]

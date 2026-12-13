@@ -27,9 +27,13 @@ tags:
   - party-based_rpg
   - singleplayer
   - first-person
-status:
+game_status:
 rating:
 platform:
 ---
 ## Описание
 Используйте Dungeon Editor, чтобы создавать совершенно новые приключения и испытания для игроков по всему миру.
+
+---
+## Ссылки
+- [[Legend of Grimrock 2]]

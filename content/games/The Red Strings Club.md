@@ -26,7 +26,7 @@ tags:
   - adventure
   - lgbtq+
   - point_&_click
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/589780.jpg

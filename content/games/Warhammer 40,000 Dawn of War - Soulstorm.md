@@ -24,7 +24,7 @@ tags:
   - games_workshop
   - singleplayer
   - futuristic
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/9450.jpg
@@ -32,3 +32,10 @@ steamId: 9450
 ---
 ## Описание
 Третье, заключительное дополнение к общепризнанному лидеру жанра стратегии в реальном времени - Dawn of War. В Soulstorm появляются две новые армии: Сестры Битвы и Темные Эльдары, общее число доступных армий возрастает до девяти.
+
+---
+## Ссылки
+- [[Warhammer 40,000 Boltgun]]
+- [[Warhammer 40,000 Dawn of War II - Anniversary Edition]]
+- [[Warhammer 40,000 Space Marine - Anniversary Edition]]
+- [[Warhammer 40,000 Space Marine 2]]

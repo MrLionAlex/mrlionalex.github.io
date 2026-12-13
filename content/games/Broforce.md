@@ -28,7 +28,7 @@ tags:
   - indie
   - shooter
   - side_scroller
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/274190.jpg

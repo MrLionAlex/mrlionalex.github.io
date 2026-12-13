@@ -20,7 +20,7 @@ tags:
   - trading
   - cyberpunk
   - management
-status: Брошено
+game_status: Брошено
 rating: 5
 platform:
   - fullpc

@@ -27,7 +27,7 @@ tags:
   - action-adventure
   - first-person
   - atmospheric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/677160.jpg
@@ -35,3 +35,8 @@ steamId: 677160
 ---
 ## Описание
 Вам грозит смертельная опасность, и вдруг вы замечаете вдалеке огромное сооружение, которое возвышается среди беспощадной бури. Раскройте тайны мрачного замка, общаясь с напарником в этой кооперативной приключенческой игре.
+
+---
+## Ссылки
+- [[We Were Here]]
+- [[We Were Here Together]]

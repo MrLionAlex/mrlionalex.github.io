@@ -25,7 +25,7 @@ tags:
   - horror
   - dark
   - experimental
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/405640.jpg

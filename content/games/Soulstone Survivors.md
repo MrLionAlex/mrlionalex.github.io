@@ -27,7 +27,7 @@ tags:
   - rpg
   - hack_and_slash
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2066020.jpg

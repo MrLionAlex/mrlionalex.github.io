@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-04-08 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Crimsonland
 aliases:
 category:
@@ -27,9 +27,12 @@ tags:
   - twin_stick_shooter
   - rpg
   - classic
-status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/262830.jpg
 steamId: 262830
 ---

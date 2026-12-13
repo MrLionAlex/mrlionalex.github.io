@@ -27,7 +27,7 @@ tags:
   - multiplayer
   - roguelite
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/445980.jpg

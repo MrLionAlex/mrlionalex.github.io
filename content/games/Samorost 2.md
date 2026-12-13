@@ -1,7 +1,7 @@
 ---
 created: 2014-03-02 08:00
 updated: 2026-12-12T05:59
-draft: true
+draft: false
 title: Samorost 2
 aliases:
 category:
@@ -14,7 +14,6 @@ release_date: 2009-12-10
 genre:
   - Adventure
   - Casual
-  - Indie
 tags:
   - point_and_click
   - exploration
@@ -22,11 +21,23 @@ tags:
   - puzzle
   - funny
   - psychedelic
-status:
-rating:
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/40720.jpg
 steamId: 40720
 ---
 ## Описание
-Samorost 2 — это милая сюрреалистическая история о космическом путешествии Гнома, чью собаку похитили злобные инопланетяне. Посетите удивительные места, познакомьтесь с их странными обитателями и спасите песика — все под изумительную музыку Томаша Дворжака (Floex).
+**Samorost 2** — это милая сюрреалистическая история о космическом путешествии Гнома, чью собаку похитили злобные инопланетяне. Посетите удивительные места, познакомьтесь с их странными обитателями и спасите песика — все под изумительную музыку Томаша Дворжака (Floex).
+
+
+---
+## Ссылки
+- [[Botanicula]]
+- [[Machinarium]]
+- [[Samorost]]
+- [[Samorost 3]]
+- [[Happy Game]]
+- [[Pilgrims]]

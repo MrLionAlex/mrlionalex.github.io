@@ -21,7 +21,7 @@ tags:
   - rogue-like
   - exploration
   - mechs
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

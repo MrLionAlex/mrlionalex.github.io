@@ -18,7 +18,7 @@ tags:
   - simulation
   - online_co-op
   - management
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc

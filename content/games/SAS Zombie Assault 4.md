@@ -27,7 +27,7 @@ tags:
   - top-down
   - 2d
   - rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/678800.jpg

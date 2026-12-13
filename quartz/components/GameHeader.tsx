@@ -72,7 +72,7 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                 </div>
             )}
                 <div class="game-summary-info">
-                    {<span class={`status-badge-inline ${STATUS_CLASS[fm.status]}`}>{fm.status}</span>}
+                    {<span class={`status-badge-inline ${STATUS_CLASS[fm.game_status]}`}>{fm.game_status}</span>}
                     <dl class="game-summary-facts">
                         {releaseDate && (<><dt>Дата выхода</dt><dd>{releaseDate}</dd></>)}
                         {genre && (<><dt>Жанр</dt><dd>{genre}</dd></>)}

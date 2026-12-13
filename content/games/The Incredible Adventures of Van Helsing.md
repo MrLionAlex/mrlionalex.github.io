@@ -28,7 +28,7 @@ tags:
   - coop
   - fantasy
   - steampunk
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/215530.jpg

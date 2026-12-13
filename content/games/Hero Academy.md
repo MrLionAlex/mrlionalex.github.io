@@ -22,7 +22,7 @@ tags:
   - asynchronous_multiplayer
   - casual
   - turnbased_strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/209270.jpg

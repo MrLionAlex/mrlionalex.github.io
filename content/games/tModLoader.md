@@ -16,7 +16,7 @@ genre:
   - Free to play
   - Indie
   - Rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1281930.jpg

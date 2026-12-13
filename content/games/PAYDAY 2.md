@@ -26,7 +26,7 @@ tags:
   - stealth
   - crime
   - shooter
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/218620.jpg

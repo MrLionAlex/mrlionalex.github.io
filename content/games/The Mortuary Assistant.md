@@ -22,7 +22,7 @@ tags:
   - mystery
   - atmospheric
   - simulation
-status: Пройдено
+game_status: Пройдено
 rating: 4
 platform:
   - fullpc

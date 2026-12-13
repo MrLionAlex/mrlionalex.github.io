@@ -24,7 +24,7 @@ tags:
   - first-person
   - adventure
   - dystopian
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/220.jpg

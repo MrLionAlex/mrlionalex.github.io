@@ -27,7 +27,7 @@ tags:
   - simulation
   - detective
   - noir
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/443810.jpg

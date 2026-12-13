@@ -26,7 +26,7 @@ tags:
   - 2d
   - sandbox
   - simulation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/457140.jpg

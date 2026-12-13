@@ -28,7 +28,7 @@ tags:
   - mystery
   - psychological_horror
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/582500.jpg
@@ -36,3 +36,8 @@ steamId: 582500
 ---
 ## Описание
 Вы заблудились в ледяной пустоши и оказались в заброшенном замке без своего спутника. Единственное, что у вас осталось, — это рация и знакомый голос в ней. Сможете ли вы вдвоем вовремя найти выход?
+
+---
+## Ссылки
+- [[We Were Here Together]]
+- [[We Were Here Too]]

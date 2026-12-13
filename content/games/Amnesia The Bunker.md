@@ -15,23 +15,24 @@ release_date: 2023-06-06
 genre:
   - Action
   - Adventure
-  - Indie
+  - Simulation
 tags:
   - horror
   - survival_horror
   - atmospheric
   - immersive_sim
   - stealth
-  - first-person
   - survival
-  - singleplayer
-  - difficult
   - action
-status:
+game_status: Ожидает
 rating:
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1944430.jpg
 steamId: 1944430
 ---
 ## Описание
-Amnesia: The Bunker — хоррор от 1-го лица, действие которого происходит в заброшенном бункере времён 1-й мировой войны. Столкнитесь с угнетающими страхами, преследующими вас во тьме. Ищите и используйте доступные инструменты и оружие. Не дайте свету погаснуть и выберитесь живым.
+**Amnesia: The Bunker** — хоррор от 1-го лица, действие которого происходит в заброшенном бункере времён 1-й мировой войны. Столкнитесь с угнетающими страхами, преследующими вас во тьме. Ищите и используйте доступные инструменты и оружие. Не дайте свету погаснуть и выберитесь живым.

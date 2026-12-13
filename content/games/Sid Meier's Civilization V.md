@@ -25,7 +25,7 @@ tags:
   - singleplayer
   - hex_grid
   - grand_strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/8930.jpg
@@ -34,3 +34,7 @@ steamId: 8930
 
 ## Описание
 Create, discover, and download new player-created maps, scenarios, interfaces, and more!
+
+---
+## Ссылки
+- [[Sid Meier's Civilization VI]]

@@ -27,7 +27,7 @@ tags:
   - exploration
   - handdrawn
   - atmospheric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/972660.jpg

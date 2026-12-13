@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-08-10 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Crysis 2 Remastered
 aliases:
 category:
@@ -18,18 +18,22 @@ tags:
   - action
   - fps
   - shooter
-  - sandbox
-  - first-person
+  - sci-fi
   - aliens
-  - hero_shooter
-  - shoot_'em_up
-  - dark_humor
-  - dystopian
-status:
-rating:
+  - futuristic
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/2096600.jpg
 steamId: 2096600
 ---
 ## Описание
 В Crysis 2 Remastered вы сможете вновь окунуться в мир легендарного боевика Crysis 2, оптимизированный для современных систем.
+
+---
+## Ссылки
+- [[Crysis Remastered]]
+- [[Crysis 3 Remastered]]

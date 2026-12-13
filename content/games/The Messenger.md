@@ -26,7 +26,7 @@ tags:
   - indie
   - action
   - 2d_platformer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/764790.jpg

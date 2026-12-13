@@ -24,8 +24,8 @@ tags:
   - isometric
   - indie
   - adventure
-status: Пройдено
-rating: 5
+game_status: Пройдено
+rating: 4
 platform:
   - fullpc
   - kb

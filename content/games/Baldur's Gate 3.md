@@ -1,9 +1,9 @@
-﻿---
+---
 created: 2026-07-17 08:00
 updated: 2026-12-12T08:09
 type: Game
 draft: false
-title: "Baldur's Gate 3"
+title: Baldur's Gate 3
 aliases:
 category:
   - games
@@ -15,19 +15,17 @@ release_date: 2023-08-03
 genre:
   - Adventure
   - RPG
-  - Strategy
 tags:
   - rpg
-  - character_customization
   - choices_matter
   - turn-based_combat
   - story
-  - sexual_content
   - crpg
   - fantasy
   - adventure
   - romance
-status: Пройдено
+  - dungeons_and_dragons
+game_status: Пройдено
 rating: 9
 platform:
   - fullpc
@@ -39,3 +37,9 @@ steamId: 1086940
 ---
 ## Описание
 Соберите отряд и вернитесь в Забытые Королевства. Вас ждет история о дружбе и предательстве, выживании и самопожертвовании, о сладком зове абсолютной власти.
+
+---
+## Ссылки
+- [[Baldur's Gate II Enhanced Edition]]
+- [[Icewind Dale Enhanced Edition]]
+- [[Neverwinter Nights Enhanced Edition]]

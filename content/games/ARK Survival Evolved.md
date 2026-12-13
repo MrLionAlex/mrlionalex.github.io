@@ -29,7 +29,7 @@ tags:
   - adventure
   - basebuilding
   - coop
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/346110.jpg

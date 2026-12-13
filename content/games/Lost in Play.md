@@ -22,7 +22,7 @@ tags:
   - cartoon
   - adventure
   - point_and_click
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

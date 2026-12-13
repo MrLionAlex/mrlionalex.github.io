@@ -30,7 +30,7 @@ tags:
   - software
   - web_publishing
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/795630.jpg

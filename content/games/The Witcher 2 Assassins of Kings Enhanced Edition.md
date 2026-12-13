@@ -25,7 +25,7 @@ tags:
   - adventure
   - dark_fantasy
   - multiple_endings
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/20920.jpg
@@ -34,3 +34,7 @@ steamId: 20920
 
 ## Описание
 Пришло время невиданного хаоса. Могущественные силы сталкиваются в борьбе за власть и величие. Северные королевства готовятся к войне. Но даже армии не могут помешать этому заговору, и прольётся кровь…
+
+---
+## Ссылки
+- [[The Witcher 3 Wild Hunt — Remastered]]

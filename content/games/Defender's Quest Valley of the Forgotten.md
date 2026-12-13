@@ -22,7 +22,7 @@ tags:
   - 2d
   - fantasy
   - pixel
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc

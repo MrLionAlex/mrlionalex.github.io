@@ -22,7 +22,7 @@ tags:
   - dark
   - mystery
   - retro
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

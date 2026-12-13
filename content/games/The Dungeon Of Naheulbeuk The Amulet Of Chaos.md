@@ -29,7 +29,7 @@ tags:
   - action
   - character_customization
   - dungeon_crawler
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

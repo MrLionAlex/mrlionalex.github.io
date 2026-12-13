@@ -21,7 +21,7 @@ tags:
   - puzzle
   - platformer
   - 2d
-status: Брошено
+game_status: Брошено
 rating: 5
 platform:
   - tv

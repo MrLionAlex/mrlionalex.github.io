@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-02-07 08:00
 updated: 2026-12-12T08:06
 type: Game
-draft: true
+draft: false
 title: Do Not Feed the Monkeys
 aliases:
 category:
@@ -15,23 +15,20 @@ release_date: 2018-10-23
 genre:
   - Indie
   - Simulation
-  - Strategy
 tags:
-  - point_&_click
-  - political_sim
   - management
   - dark_humor
   - choices_matter
-  - strategy
-  - 2d
   - multiple_endings
-  - pixel_graphics
-  - story_rich
-status:
-rating:
+  - story
+  - pixel
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/658850.jpg
 steamId: 658850
 ---
 ## Описание
-СИМУЛЯТОР ВУАЙЕРИСТА: следите за незнакомыми людьми с помощью скрытых камер, изучайте их привычки, узнавайте их тайны и секреты, но никогда не контактируйте с теми, за кем вы подглядываете! Ведь никто не знает, что может случиться, если покормить обезьян!
+Следите за незнакомыми людьми с помощью скрытых камер, изучайте их привычки, узнавайте их тайны и секреты, но никогда не контактируйте с теми, за кем вы подглядываете! Ведь никто не знает, что может случиться, если покормить обезьян!

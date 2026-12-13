@@ -28,7 +28,7 @@ tags:
   - indie
   - co-op
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1623730.jpg

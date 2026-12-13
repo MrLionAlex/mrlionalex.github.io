@@ -25,7 +25,7 @@ tags:
   - immersive_sim
   - casual
   - hidden_object
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2793370.jpg

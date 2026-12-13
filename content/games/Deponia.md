@@ -26,7 +26,7 @@ tags:
   - story_rich
   - 2d
   - dark_humor
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/214340.jpg

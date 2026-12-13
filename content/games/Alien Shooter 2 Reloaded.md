@@ -16,10 +16,10 @@ genre:
   - Indie
 tags:
   - aliens
-  - pve
   - shooter
   - isometric
-status: Пройдено
+  - indie
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc
@@ -30,3 +30,7 @@ steamId: 33120
 ---
 ## Описание
 Масштабное продолжение вселенной Alien Shooter, уникальное сочетание аркадного экшена и элементов RPG, включающее в себя привычный мир классических игр и непревзойденную динамику первой части.
+
+---
+## Ссылки
+- [[Zombie Shooter 2]]

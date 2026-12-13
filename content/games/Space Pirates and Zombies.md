@@ -28,7 +28,7 @@ tags:
   - zombies
   - singleplayer
   - procedural_generation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/107200.jpg

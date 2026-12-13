@@ -26,7 +26,7 @@ tags:
   - war
   - zombies
   - fantasy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/814530.jpg

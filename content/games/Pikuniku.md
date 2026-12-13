@@ -28,7 +28,7 @@ tags:
   - funny
   - action
   - 2d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/572890.jpg

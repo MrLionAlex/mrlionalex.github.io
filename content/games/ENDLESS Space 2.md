@@ -21,7 +21,7 @@ tags:
   - 4x
   - turn-based_strategy
   - soundtrack
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc
@@ -32,3 +32,8 @@ steamId: 392110
 ---
 ## Описание
 **Endless Space 2** - это пошаговая военно-политическая sci-fi стратегия, в которой вам выпадет уникальная возможность стать правителем целой цивилизации и повести ее к холодным глубинам космоса. Ваши амбиции - залог ее будущего.
+
+---
+## Ссылки
+- [[Dungeon of the ENDLESS™]]
+- [[ENDLESS Legend]]

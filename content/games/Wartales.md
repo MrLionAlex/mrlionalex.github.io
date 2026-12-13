@@ -28,7 +28,7 @@ tags:
   - adventure
   - tactical_rpg
   - strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1527950.jpg

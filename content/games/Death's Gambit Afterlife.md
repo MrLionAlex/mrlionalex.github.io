@@ -28,7 +28,7 @@ tags:
   - indie
   - adventure
   - platformer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/356650.jpg

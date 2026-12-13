@@ -25,7 +25,7 @@ tags:
   - shooter
   - horror
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/232090.jpg

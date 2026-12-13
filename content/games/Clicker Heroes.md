@@ -31,7 +31,7 @@ tags:
   - funny
   - multiplayer
   - strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/363970.jpg

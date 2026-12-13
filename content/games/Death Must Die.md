@@ -29,7 +29,7 @@ tags:
   - hack_and_slash
   - action
   - 2d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2334730.jpg

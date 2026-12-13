@@ -28,7 +28,7 @@ tags:
   - narrative
   - casual
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3044030.jpg

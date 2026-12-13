@@ -27,7 +27,7 @@ tags:
   - pve
   - building
   - character_customization
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1604030.jpg

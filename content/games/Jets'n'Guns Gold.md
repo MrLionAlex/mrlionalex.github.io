@@ -26,7 +26,7 @@ tags:
   - 2d
   - arcade
   - old_school
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/262260.jpg
@@ -34,3 +34,7 @@ steamId: 262260
 ---
 ## Описание
 Jets'n'Guns is a heavy piece of ground shaking rock blasting action with graphics and special effects that will blow you eyes out! Enjoy yourself in almost-insane action adventure of saving the universe from the deadly threat of more than 270 unique monsters in the campaign of 43 levels.
+
+---
+## Ссылки
+- [[Jets'n'Guns 2]]

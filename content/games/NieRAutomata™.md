@@ -26,7 +26,7 @@ tags:
   - open_world
   - jrpg
   - anime
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/524220.jpg

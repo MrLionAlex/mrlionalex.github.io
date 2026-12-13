@@ -28,7 +28,7 @@ tags:
   - multiplayer
   - indie
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/280520.jpg

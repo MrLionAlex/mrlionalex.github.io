@@ -22,7 +22,7 @@ tags:
   - story
   - atmospheric
   - soundtrack
-status: Пройдено
+game_status: Пройдено
 rating: 8
 platform:
   - fullpc

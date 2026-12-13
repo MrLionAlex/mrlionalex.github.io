@@ -26,7 +26,7 @@ tags:
   - twin_stick_shooter
   - isometric
   - difficult
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/464060.jpg

@@ -28,7 +28,7 @@ tags:
   - coop
   - local_multiplayer
   - platformer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/312990.jpg

@@ -26,7 +26,7 @@ tags:
   - action-adventure
   - first-person
   - surreal
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3114010.jpg

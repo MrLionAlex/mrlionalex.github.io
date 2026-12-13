@@ -25,7 +25,7 @@ tags:
   - dragons
   - story_rich
   - magic
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/489830.jpg
@@ -34,3 +34,8 @@ steamId: 489830
 
 ## Описание
 В игре The Elder Scrolls V: Skyrim Special Edition, получившей более 200 наград «Игра года», вас ждет удивительный мир, воссозданный с потрясающей детализацией. В издание Special Edition вошли базовая игра и дополнения, добавляющие в нее ряд новых возможностей.
+
+---
+## Ссылки
+- [[The Elder Scrolls Online]]
+- [[The Elder Scrolls V Skyrim]]

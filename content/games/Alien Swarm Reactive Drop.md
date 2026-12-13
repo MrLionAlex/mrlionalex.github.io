@@ -26,7 +26,7 @@ tags:
   - level_editor
   - hacking
   - pvp
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/563560.jpg

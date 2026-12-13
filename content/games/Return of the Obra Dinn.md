@@ -26,7 +26,7 @@ tags:
   - great_soundtrack
   - firstperson
   - historical
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/653530.jpg

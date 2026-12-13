@@ -26,7 +26,7 @@ tags:
   - gore
   - violent
   - survival
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/505630.jpg

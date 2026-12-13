@@ -25,7 +25,7 @@ tags:
   - action
   - medieval
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/72850.jpg
@@ -34,3 +34,8 @@ steamId: 72850
 
 ## Описание
 ПЕРЕРОЖДЕНИЕ ФАНТАСТИЧЕСКОГО ЭПОСАДолгожданная новая глава в саге Elder Scrolls появилась от разработчиков, создавших «Игру года» в 2006 и 2008 годах — Bethesda Game Studios. В Skyrim понятие фантастического эпоса в открытом мире было переосмыслено и выведено на качественно новый уровень, позволяя вам исследовать полноценный виртуальный...
+
+---
+## Ссылки
+- [[The Elder Scrolls Online]]
+- [[The Elder Scrolls V Skyrim Special Edition]]

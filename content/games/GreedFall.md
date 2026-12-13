@@ -25,7 +25,7 @@ tags:
   - fantasy
   - third_person
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/606880.jpg

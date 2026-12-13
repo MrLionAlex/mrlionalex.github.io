@@ -24,7 +24,7 @@ tags:
   - singleplayer
   - escape_room
   - detective
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1292940.jpg

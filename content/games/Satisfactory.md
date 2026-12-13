@@ -28,7 +28,7 @@ tags:
   - resource_management
   - sandbox
   - exploration
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/526870.jpg

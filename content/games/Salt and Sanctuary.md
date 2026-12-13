@@ -27,7 +27,7 @@ tags:
   - platformer
   - indie
   - local_co-op
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/283640.jpg

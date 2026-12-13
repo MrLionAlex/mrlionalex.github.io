@@ -14,7 +14,7 @@ genre:
   - Casual
   - Simulation
   - Free to play
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1977530.jpg

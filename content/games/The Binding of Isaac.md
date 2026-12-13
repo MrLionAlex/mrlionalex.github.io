@@ -28,7 +28,7 @@ tags:
   - action
   - top-down
   - great_soundtrack
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/113200.jpg

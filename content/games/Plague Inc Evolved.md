@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2020-03-08 08:00
 updated: 2026-12-12T06:22
 type: Game
-draft: true
+draft: false
 title: "Plague Inc: Evolved"
 aliases:
 category:
@@ -16,23 +16,20 @@ genre:
   - Casual
   - Indie
   - Simulation
-  - Strategy
 tags:
   - strategy
   - simulation
-  - outbreak_sim
   - indie
-  - singleplayer
-  - multiplayer
-  - zombies
   - casual
   - tactical
-  - replay_value
-status:
-rating:
+  - replay
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/246620.jpg
 steamId: 246620
 ---
 ## Описание
-Plague Inc: Evolved - уникальная смесь стратегии и пугающе реалистичной симуляции. Ваш возбудитель инфекции только что заразил &quot;Нулевого Пациента&quot; - теперь вы должны положить конец человеческой истории, развивая смертельно опасную и вездесущую Болезнь и адаптируясь под любые попытки человечества защитить себя.
+**Plague Inc: Evolved** - уникальная смесь стратегии и пугающе реалистичной симуляции. Ваш возбудитель инфекции только что заразил &quot;Нулевого Пациента&quot; - теперь вы должны положить конец человеческой истории, развивая смертельно опасную и вездесущую Болезнь и адаптируясь под любые попытки человечества защитить себя.

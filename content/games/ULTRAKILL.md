@@ -27,7 +27,7 @@ tags:
   - great_soundtrack
   - singleplayer
   - dating_sim
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1229490.jpg

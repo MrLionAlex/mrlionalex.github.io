@@ -25,7 +25,7 @@ tags:
   - casual
   - 3d
   - cartoony
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/960090.jpg

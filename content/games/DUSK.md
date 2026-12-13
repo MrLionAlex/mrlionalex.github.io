@@ -26,7 +26,7 @@ tags:
   - gore
   - first-person
   - great_soundtrack
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/519860.jpg

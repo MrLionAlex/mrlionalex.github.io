@@ -27,7 +27,7 @@ tags:
   - dynamic_narration
   - isometric
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/107100.jpg

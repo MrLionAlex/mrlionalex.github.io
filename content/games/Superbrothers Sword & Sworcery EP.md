@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - fantasy
   - puzzle
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/204060.jpg

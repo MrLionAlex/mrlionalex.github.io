@@ -26,7 +26,7 @@ tags:
   - bullet_heaven
   - shooter
   - rogue-like
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/858210.jpg

@@ -25,7 +25,7 @@ tags:
   - party
   - vr
   - difficult
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/341800.jpg

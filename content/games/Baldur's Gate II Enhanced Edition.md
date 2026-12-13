@@ -1,8 +1,8 @@
 ---
 created: 2023-02-23 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Baldur's Gate II: Enhanced Edition"
 aliases:
 category:
@@ -18,24 +18,28 @@ genre:
 tags:
   - rpg
   - crpg
-  - story_rich
   - fantasy
-  - partybased_rpg
   - realtime_with_pause
-  - character_customization
-  - open_world
   - choices_matter
-  - tabletop
-status:
-rating:
+  - isometric
+  - story
+  - dungeons_and_dragons
+  - adventure
+  - romance
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/257350.jpg
 steamId: 257350
 ---
-
 ## Описание
-Вернитесь к бессмертному шедевру ролевых игр. «Baldur’s Gate II: расширенное издание» — это возрождение приключения 2000 года с тщательно продуманными современными улучшениями. Соберите отряд и снова погружайтесь в эпическое фэнтези, где всё зависит от ваших решений.
+Вернитесь к бессмертному шедевру ролевых игр. **Baldur’s Gate II: расширенное издание** — это возрождение приключения 2000 года с тщательно продуманными современными улучшениями. Соберите отряд и снова погружайтесь в эпическое фэнтези, где всё зависит от ваших решений.
 
-## Отзыв
-
+---
 ## Ссылки
+- [[Baldur's Gate 3]]
+- [[Icewind Dale Enhanced Edition]]
+- [[Neverwinter Nights Enhanced Edition]]

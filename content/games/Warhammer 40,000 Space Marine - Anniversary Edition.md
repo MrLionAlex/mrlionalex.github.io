@@ -25,7 +25,7 @@ tags:
   - shooter
   - hack_and_slash
   - co-op
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/55150.jpg
@@ -33,3 +33,10 @@ steamId: 55150
 ---
 ## Описание
 В игре Warhammer 40,000 Space Marine вам отводится роль капитана Титуса, космодесантника ордена Ультрамаринов, закаленного в огне бесчисленных сражений.
+
+---
+## Ссылки
+- [[Warhammer 40,000 Boltgun]]
+- [[Warhammer 40,000 Dawn of War - Soulstorm]]
+- [[Warhammer 40,000 Dawn of War II - Anniversary Edition]]
+- [[Warhammer 40,000 Space Marine 2]]

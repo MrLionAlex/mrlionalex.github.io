@@ -25,7 +25,7 @@ tags:
   - world_war_ii
   - shooter
   - story_rich
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/612880.jpg

@@ -27,7 +27,7 @@ tags:
   - action
   - procedural_generation
   - indie
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1016920.jpg

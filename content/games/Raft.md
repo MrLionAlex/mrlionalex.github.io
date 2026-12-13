@@ -23,7 +23,7 @@ tags:
   - building
   - base-building
   - adventure
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc

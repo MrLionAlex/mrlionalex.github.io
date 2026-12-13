@@ -26,7 +26,7 @@ tags:
   - indie
   - stealth
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/837470.jpg

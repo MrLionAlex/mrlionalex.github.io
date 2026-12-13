@@ -27,7 +27,7 @@ tags:
   - choices_matter
   - story_rich
   - handdrawn
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/237990.jpg

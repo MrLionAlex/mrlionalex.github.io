@@ -26,7 +26,7 @@ tags:
   - tactical
   - story_rich
   - choices_matter
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1545560.jpg

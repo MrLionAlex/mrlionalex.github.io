@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - classic
   - isometric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/475150.jpg

@@ -24,7 +24,7 @@ tags:
   - fantasy
   - puzzle
   - old_school
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc

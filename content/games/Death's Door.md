@@ -6,7 +6,7 @@ title: Death's Door
 aliases:
 category:
   - games
-playtime: 28.0
+playtime: 28
 last_played: 2026-08-24
 positive: 19532
 negative: 1513
@@ -15,18 +15,15 @@ genre:
   - Action
   - Adventure
   - Indie
-  - RPG
 tags:
   - souls-like
   - cute
-  - 3d_platformer
   - cartoony
   - action
   - adventure
-  - action-adventure
   - isometric
   - soundtrack
-status: Пройдено
+game_status: Пройдено
 rating: 7
 platform:
   - tv

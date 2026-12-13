@@ -24,7 +24,7 @@ tags:
   - choices_matter
   - sci-fi
   - story
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc

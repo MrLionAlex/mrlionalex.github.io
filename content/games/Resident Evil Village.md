@@ -15,12 +15,14 @@ release_date: 2021-05-07
 genre:
   - Action
 tags:
-  - survival_horror
-  - horror
-  - action
   - zombies
+  - action
+  - survival_horror
   - gore
-status: Пройдено
+  - puzzle
+  - atmospheric
+  - remake
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc
@@ -31,4 +33,14 @@ cover: /static/games/covers/1196590.jpg
 steamId: 1196590
 ---
 ## Описание
-Испытайте survival horror, каким его еще не видели, в 8-й части легендарной серии — Resident Evil Village. Проработанная до мелочей графика, напряженная игра от первого лица и превосходное повествование сделают ужас как никогда реальным и неотвратимым.
+Испытайте #survival_horror, каким его еще не видели, в 8-й части легендарной серии — **Resident Evil Village**. Проработанная до мелочей графика, напряженная игра от первого лица и превосходное повествование сделают ужас как никогда реальным и неотвратимым.
+
+---
+## Ссылки
+- [[Resident Evil 2]]
+- [[Resident Evil 3]]
+- [[Resident Evil 4]]
+- [[Resident Evil 5]]
+- [[Resident Evil 6]]
+- [[Resident Evil 7 Biohazard]]
+- [[Resident Evil Requiem]]

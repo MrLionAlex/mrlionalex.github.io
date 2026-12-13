@@ -25,7 +25,7 @@ tags:
   - online_coop
   - survival
   - teambased
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/500.jpg
@@ -34,3 +34,7 @@ steamId: 500
 
 ## Описание
 Left 4 Dead — это кооперативный экшен-хоррор для ПК и Xbox 360 от Valve, создателей Counter-Strike, Half-Life и многих других игр. В ней до четырёх игроков-выживших ведут эпическую битву с бесчисленными ордами зомби и ужасными мутантами.
+
+---
+## Ссылки
+- [[Left 4 Dead 2]]

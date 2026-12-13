@@ -13,6 +13,7 @@ negative: 8884
 release_date: 2019-10-15
 genre:
   - RPG
+  - Adventure
 tags:
   - rpg
   - choices_matter
@@ -22,7 +23,7 @@ tags:
   - point_and_click
   - noir
   - story
-status: Пройдено
+game_status: Пройдено
 rating: 8
 platform:
   - fullpc

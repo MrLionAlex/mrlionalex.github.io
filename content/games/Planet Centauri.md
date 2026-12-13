@@ -28,7 +28,7 @@ tags:
   - mining
   - indie
   - crafting
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/385380.jpg

@@ -28,7 +28,7 @@ tags:
   - hack_and_slash
   - singleplayer
   - exploration
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/257850.jpg

@@ -26,7 +26,7 @@ tags:
   - sandbox
   - indie
   - comedy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/535930.jpg

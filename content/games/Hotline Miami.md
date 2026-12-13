@@ -25,7 +25,7 @@ tags:
   - soundtrack
   - pixel
   - 80s
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

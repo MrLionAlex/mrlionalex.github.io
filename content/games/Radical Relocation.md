@@ -29,7 +29,7 @@ tags:
   - colorful
   - simulation
   - strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/816430.jpg

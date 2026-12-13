@@ -27,7 +27,7 @@ tags:
   - 3d
   - walking_simulator
   - conversation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3126330.jpg

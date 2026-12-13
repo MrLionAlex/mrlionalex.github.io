@@ -31,7 +31,7 @@ tags:
   - sandbox
   - casual
   - decorating
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/613100.jpg

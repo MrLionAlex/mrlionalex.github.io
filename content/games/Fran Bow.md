@@ -23,7 +23,7 @@ tags:
   - indie
   - dark
   - atmospheric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/362680.jpg

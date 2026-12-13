@@ -15,7 +15,7 @@ genre:
   - Rpg
   - Simulation
   - Early access
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2412960.jpg

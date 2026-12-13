@@ -1,8 +1,8 @@
 ---
 created: 2018-01-07 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: "S.T.A.L.K.E.R.: Shadow of Chernobyl"
 aliases:
 category:
@@ -24,14 +24,18 @@ tags:
   - action
   - survival_horror
   - shooter
-  - rpg
-  - horror
-status:
-rating:
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/4500.jpg
 steamId: 4500
 ---
-
 ## Описание
 S.T.A.L.K.E.R.: Тень Чернобыля рассказывает о выживании в Зоне – крайне опасном месте, где нужно бояться не только радиации, аномалий и смертоносных существ, но и других &quot;сталкеров&quot;, преследующих собственные цели.
+
+---
+## Ссылки
+- [[S.T.A.L.K.E.R. Clear Sky]]

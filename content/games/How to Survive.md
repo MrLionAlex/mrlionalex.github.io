@@ -24,7 +24,7 @@ tags:
   - action
   - rpg
   - local_co-op
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc

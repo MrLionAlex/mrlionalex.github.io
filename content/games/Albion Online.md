@@ -27,7 +27,7 @@ tags:
   - crafting
   - pvp
   - survival
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/761890.jpg

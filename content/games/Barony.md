@@ -28,7 +28,7 @@ tags:
   - first-person
   - fantasy
   - action_rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/371970.jpg

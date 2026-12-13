@@ -29,7 +29,7 @@ tags:
   - multiplayer
   - rpg
   - third-person_shooter
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/201790.jpg

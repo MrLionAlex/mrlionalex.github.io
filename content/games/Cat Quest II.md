@@ -15,7 +15,6 @@ genre:
   - Action
   - Adventure
   - Indie
-  - RPG
 tags:
   - adventure
   - exploration
@@ -24,12 +23,13 @@ tags:
   - action
   - cute
   - cats
-  - co-op
-status: Брошено
+  - local_co-op
+game_status: Брошено
 rating: 6
 platform:
   - fullpc
   - controller
+  - co-op
   - twitch
 cover: /static/games/covers/914710.jpg
 steamId: 914710

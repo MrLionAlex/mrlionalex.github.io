@@ -22,7 +22,7 @@ tags:
   - local_co-op
   - cute
   - funny
-status: Ожидает
+game_status: Ожидает
 rating: 6
 platform:
   - fullpc

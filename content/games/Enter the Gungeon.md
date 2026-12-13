@@ -27,7 +27,7 @@ tags:
   - local_co-op
   - multiplayer
   - twin_stick_shooter
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/311690.jpg

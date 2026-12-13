@@ -26,7 +26,7 @@ tags:
   - puzzle
   - minimalist
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2070550.jpg

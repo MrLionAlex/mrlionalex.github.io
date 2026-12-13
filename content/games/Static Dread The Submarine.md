@@ -14,7 +14,7 @@ genre:
   - Adventure
   - Indie
   - Simulation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/4042160.jpg

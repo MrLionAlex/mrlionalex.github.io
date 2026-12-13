@@ -23,7 +23,7 @@ tags:
   - puzzle
   - rogue-lite
   - story
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

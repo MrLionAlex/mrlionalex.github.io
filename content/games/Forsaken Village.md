@@ -20,7 +20,7 @@ tags:
   - indie
   - walking_simulator
   - dark
-status: Пройдено
+game_status: Пройдено
 rating: 3
 platform:
   - fullpc

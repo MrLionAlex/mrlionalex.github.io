@@ -19,7 +19,7 @@ tags:
   - bullet_hell
   - rogue-like
   - medieval
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc

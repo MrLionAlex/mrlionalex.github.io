@@ -23,7 +23,7 @@ tags:
   - survival
   - sandbox
   - mining
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc

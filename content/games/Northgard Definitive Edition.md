@@ -28,7 +28,7 @@ tags:
   - building
   - economy
   - tactical
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/466560.jpg

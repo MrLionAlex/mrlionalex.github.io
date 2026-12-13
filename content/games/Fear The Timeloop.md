@@ -13,7 +13,7 @@ release_date: 2026-01-30
 genre:
   - Action
   - Adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2918090.jpg

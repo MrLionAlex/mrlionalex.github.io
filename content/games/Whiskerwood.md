@@ -14,7 +14,7 @@ genre:
   - Simulation
   - Strategy
   - Early access
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2489330.jpg

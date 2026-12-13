@@ -25,7 +25,7 @@ tags:
   - survival
   - base-building
   - online_co-op
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc

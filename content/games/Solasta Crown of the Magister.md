@@ -27,7 +27,7 @@ tags:
   - top-down
   - strategy_rpg
   - co-op_campaign
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1096530.jpg

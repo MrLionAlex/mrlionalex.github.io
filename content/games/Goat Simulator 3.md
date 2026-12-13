@@ -27,7 +27,7 @@ tags:
   - action-adventure
   - casual
   - multiplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/850190.jpg

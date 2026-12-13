@@ -25,7 +25,7 @@ tags:
   - first-person
   - gore
   - competitive
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/13210.jpg
@@ -33,3 +33,8 @@ steamId: 13210
 ---
 ## Описание
 Now includes the free Titan Pack expansion! The Titan Pack gives players a substantial amount of enhanced features and new content, including many original environments, new gametypes, the namesake Titan mutator, powerful deployables and weapons, new characters, and the Stealthbender.
+
+---
+## Ссылки
+- [[Unreal Tournament Game of the Year Edition]]
+- [[Unreal Tournament 2004]]

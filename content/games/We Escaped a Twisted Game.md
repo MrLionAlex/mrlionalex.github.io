@@ -12,7 +12,7 @@ last_played: 2026-04-18
 release_date: 2025-10-24
 genre:
   - Adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2524930.jpg
