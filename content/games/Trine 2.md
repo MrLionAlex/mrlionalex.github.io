@@ -1,6 +1,6 @@
 ﻿---
 created: 2023-09-17 08:00
-updated: 2026-12-12T06:19
+updated: 2026-12-13T21:13
 type: Game
 draft: true
 title: Trine 2
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 5.4
 last_played: 2023-09-17
-positive: 14571
+positive: 14572
 negative: 740
 release_date: 2013-06-06
 genre:

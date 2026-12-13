@@ -1,6 +1,6 @@
 ---
 created: 2021-05-12 08:00
-updated:
+updated: 2026-12-13T21:08
 type: Game
 draft: true
 title: Left 4 Dead
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 1.2
 last_played: 2021-05-12
-positive: 56855
+positive: 56859
 negative: 2162
 release_date: 2008-11-17
 genre:
