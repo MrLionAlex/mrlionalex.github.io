@@ -23,7 +23,7 @@ tags:
   - stylized
   - lovecraft
   - shooter
-status: Брошено
+game_status: Брошено
 rating: 5
 platform:
   - fullpc

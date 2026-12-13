@@ -21,7 +21,7 @@ tags:
   - realistic
   - funny
   - physics
-status: Брошено
+game_status: Брошено
 rating: 5
 platform:
   - fullpc

@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - sci-fi
   - open_world
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/250520.jpg

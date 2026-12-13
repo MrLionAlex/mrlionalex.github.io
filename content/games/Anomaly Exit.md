@@ -22,7 +22,7 @@ tags:
   - walking_simulator
   - multiplayer
   - co-op
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2232600.jpg

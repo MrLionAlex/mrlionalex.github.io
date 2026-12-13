@@ -29,7 +29,7 @@ tags:
   - sandbox
   - arcade
   - third_person
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1262580.jpg

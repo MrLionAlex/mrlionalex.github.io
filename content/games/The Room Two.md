@@ -26,7 +26,7 @@ tags:
   - indie
   - singleplayer
   - lovecraftian
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/425580.jpg
@@ -35,3 +35,7 @@ steamId: 425580
 
 ## Описание
 Unique events transport you to the halls of a long-forgotten crypt. The only means of escape lies locked within a stone pedestal, along with a note from your mysterious ally. His words promise assistance, but only serve to entice you into a compelling world of mystery and exploration.
+
+---
+## Ссылки
+- [[The Room]]

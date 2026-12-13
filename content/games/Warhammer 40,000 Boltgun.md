@@ -26,7 +26,7 @@ tags:
   - firstperson
   - gore
   - arcade
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2005010.jpg
@@ -35,3 +35,10 @@ steamId: 2005010
 
 ## Описание
 Болтер к бою! Устройте кровавую бойню, разносите врагов на куски. Вас ждёт ураганная стрельба в стилистике классических шутеров 90-х годов во вселенной Warhammer 40 000.
+
+---
+## Ссылки
+- [[Warhammer 40,000 Dawn of War - Soulstorm]]
+- [[Warhammer 40,000 Dawn of War II - Anniversary Edition]]
+- [[Warhammer 40,000 Space Marine - Anniversary Edition]]
+- [[Warhammer 40,000 Space Marine 2]]

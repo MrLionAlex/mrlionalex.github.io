@@ -10,7 +10,7 @@ category:
 playtime: 1.5
 last_played: 2026-06-25
 release_date: 2026-12-03
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/4251220.jpg

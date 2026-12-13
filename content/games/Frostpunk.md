@@ -26,7 +26,7 @@ tags:
   - building
   - basebuilding
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/323190.jpg

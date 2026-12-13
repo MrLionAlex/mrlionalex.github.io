@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-11-11 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Icewind Dale: Enhanced Edition"
 aliases:
 category:
@@ -19,18 +19,25 @@ tags:
   - rpg
   - fantasy
   - crpg
-  - party-based_rpg
   - adventure
-  - character_customization
-  - singleplayer
-  - tabletop
-  - dungeon_crawler
-  - co-op
-status:
-rating:
+  - isometric
+  - story
+  - realtime_with_pause
+  - dungeons_and_dragons
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/321800.jpg
 steamId: 321800
 ---
 ## Описание
-Возвращение ледяной классики. «Icewind Dale: расширенное издание» сохраняет дух изначального приключения, в то же время перерабатывая его для современных игроков. Соберите отряд героев Dungeons &amp; Dragons и покорите суровые, жутковатые и прекрасные пейзажи Хребта Мира.
+Возвращение ледяной классики. «Icewind Dale: расширенное издание» сохраняет дух изначального приключения, в то же время перерабатывая его для современных игроков. Соберите отряд героев Dungeons & Dragons и покорите суровые, жутковатые и прекрасные пейзажи Хребта Мира.
+
+---
+## Ссылки
+- [[Baldur's Gate II Enhanced Edition]]
+- [[Baldur's Gate 3]]
+- [[Neverwinter Nights Enhanced Edition]]

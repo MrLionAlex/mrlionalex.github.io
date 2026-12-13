@@ -26,7 +26,7 @@ tags:
   - survival_horror
   - 3d_platformer
   - supernatural
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2969160.jpg

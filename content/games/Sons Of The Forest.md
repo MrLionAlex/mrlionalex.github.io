@@ -23,7 +23,7 @@ tags:
   - horror
   - crafting
   - building
-status: Пройдено
+game_status: Пройдено
 rating: 7
 platform:
   - fullpc
@@ -36,6 +36,7 @@ steamId: 1326470
 ## Описание
 Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator.
 
+
 ---
-## Отзыв
-Прекрасное продолжение [[The Forest]]. 
+## Ссылки
+- [[The Forest]]

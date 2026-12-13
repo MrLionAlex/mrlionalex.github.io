@@ -16,7 +16,7 @@ genre:
   - Casual
   - Indie
   - Free to play
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/4479970.jpg

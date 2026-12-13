@@ -1,8 +1,8 @@
 ---
 created: 2022-02-24 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Pillars of Eternity
 aliases:
 category:
@@ -14,23 +14,28 @@ negative: 2065
 release_date: 2015-03-26
 genre:
   - Rpg
+  - Adventure
 tags:
   - rpg
   - isometric
   - fantasy
-  - story_rich
   - crpg
-  - singleplayer
-  - partybased_rpg
   - realtime_with_pause
   - adventure
-  - character_customization
-status:
-rating:
+  - story
+  - choices_matter
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/291650.jpg
 steamId: 291650
 ---
-
 ## Описание
 Встречайте мир, где каждый ваш поступок и выбор так или иначе влияет на судьбу ваших героев. Obsidian Entertainment – студия-разработчик Fallout: New Vegas™ и South Park: The Stick of Truth™ – и Paradox Interactive с гордостью представляют вам игру Pillars of Eternity.
+
+---
+## Ссылки
+- [[Pillars of Eternity II Deadfire]]

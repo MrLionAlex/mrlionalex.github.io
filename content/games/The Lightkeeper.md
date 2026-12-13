@@ -21,7 +21,7 @@ tags:
   - dark
   - adventure
   - walking_simulator
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc

@@ -29,7 +29,7 @@ tags:
   - online_co-op
   - multiplayer
   - open_world
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/211820.jpg

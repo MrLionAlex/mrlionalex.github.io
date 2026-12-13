@@ -28,7 +28,7 @@ tags:
   - singleplayer
   - massively_multiplayer
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/306130.jpg
@@ -37,3 +37,8 @@ steamId: 306130
 
 ## Описание
 Любая легенда где-то берет начало, и в The Elder Scrolls Online она начинается с вас. Присоединяйтесь к миллионам игроков в этой многопользовательской ролевой игре и исследуйте огромный живой мир TES.
+
+---
+## Ссылки
+- [[The Elder Scrolls V Skyrim]]
+- [[The Elder Scrolls V Skyrim Special Edition]]

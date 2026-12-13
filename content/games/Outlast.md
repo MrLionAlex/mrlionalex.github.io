@@ -27,7 +27,7 @@ tags:
   - survival
   - multiplayer
   - dark
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/238320.jpg

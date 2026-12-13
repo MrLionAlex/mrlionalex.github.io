@@ -29,7 +29,7 @@ tags:
   - action
   - loot
   - dungeon_crawler
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2694490.jpg

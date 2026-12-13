@@ -24,7 +24,7 @@ tags:
   - building
   - survival_horror
   - action
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc
@@ -37,3 +37,8 @@ steamId: 242760
 ---
 ## Описание
 As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive in this terrifying first person survival horror simulator.
+
+
+---
+## Ссылки
+- [[Sons Of The Forest]]

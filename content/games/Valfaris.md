@@ -26,7 +26,7 @@ tags:
   - side_scroller
   - violent
   - retro
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/600130.jpg

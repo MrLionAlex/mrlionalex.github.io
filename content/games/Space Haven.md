@@ -28,7 +28,7 @@ tags:
   - sandbox
   - city_builder
   - management
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/979110.jpg

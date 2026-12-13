@@ -28,7 +28,7 @@ tags:
   - aliens
   - indie
   - cartoony
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/931280.jpg

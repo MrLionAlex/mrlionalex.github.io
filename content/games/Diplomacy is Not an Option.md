@@ -1,8 +1,8 @@
 ---
 created: 2025-03-25 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Diplomacy is Not an Option
 aliases:
 category:
@@ -13,29 +13,23 @@ positive: 9679
 negative: 1590
 release_date: 2024-10-04
 genre:
-  - Action
-  - Adventure
-  - Casual
-  - Indie
-  - Simulation
   - Strategy
 tags:
-  - resource_management
   - medieval
-  - historical
   - zombies
   - basebuilding
   - colony_sim
-  - rts
   - tower_defense
-  - action_rts
   - difficult
-status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1272320.jpg
 steamId: 1272320
 ---
-
 ## Описание
-“Diplomacy is Not an Option” - это стратегия в мире средневекового фэнтези. Стройте города, окружайте их оборонительными сооружениями, вооружайте огромные армии и уничтожайте несметные орды врагов. Как долго вы сможете выживать?
+**Diplomacy is Not an Option** - это стратегия в мире средневекового фэнтези. Стройте города, окружайте их оборонительными сооружениями, вооружайте огромные армии и уничтожайте несметные орды врагов. Как долго вы сможете выживать?

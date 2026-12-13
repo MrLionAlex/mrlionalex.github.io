@@ -27,7 +27,7 @@ tags:
   - crafting
   - simulation
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/641990.jpg

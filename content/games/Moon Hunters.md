@@ -27,7 +27,7 @@ tags:
   - action_rpg
   - 2d
   - character_action_game
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/320040.jpg

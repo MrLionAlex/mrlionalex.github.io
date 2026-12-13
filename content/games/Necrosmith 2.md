@@ -28,7 +28,7 @@ tags:
   - action
   - top-down
   - exploration
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2277320.jpg

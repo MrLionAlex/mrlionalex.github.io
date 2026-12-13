@@ -26,7 +26,7 @@ tags:
   - action_rts
   - city_builder
   - basebuilding
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/24790.jpg

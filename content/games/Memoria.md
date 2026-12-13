@@ -26,7 +26,7 @@ tags:
   - classic
   - retro
   - 1990's
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/243200.jpg

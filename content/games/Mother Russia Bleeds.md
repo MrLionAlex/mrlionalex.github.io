@@ -26,7 +26,7 @@ tags:
   - coop
   - local_coop
   - 2d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/361300.jpg

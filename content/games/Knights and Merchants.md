@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - historical
   - multiplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/253900.jpg

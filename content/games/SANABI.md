@@ -27,7 +27,7 @@ tags:
   - 2d
   - indie
   - action-adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1562700.jpg

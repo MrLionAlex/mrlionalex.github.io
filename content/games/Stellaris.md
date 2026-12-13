@@ -26,7 +26,7 @@ tags:
   - simulation
   - multiplayer
   - realtime_with_pause
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/281990.jpg

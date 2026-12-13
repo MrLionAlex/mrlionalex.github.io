@@ -14,7 +14,7 @@ genre:
   - Casual
   - Indie
   - Simulation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3533100.jpg

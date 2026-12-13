@@ -1,8 +1,8 @@
 ---
 created: 2020-03-03 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Pillars of Eternity II: Deadfire"
 aliases:
 category:
@@ -14,23 +14,28 @@ negative: 1854
 release_date: 2018-05-08
 genre:
   - Rpg
+  - Adventure
 tags:
   - rpg
-  - partybased_rpg
   - isometric
   - crpg
-  - story_rich
-  - singleplayer
-  - character_customization
   - fantasy
   - choices_matter
-  - open_world
-status:
-rating:
+  - story
+  - realtime_with_pause
+  - adventure
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/560130.jpg
 steamId: 560130
 ---
-
 ## Описание
 Преследуйте беглого бога на земле и по морю в сиквеле Pillars of Eternity — ролевой игры, заслужившей высокую оценку критиков. Отправьте свой корабль в опасную экспедицию через огромный неизученный архипелаг Дэдфайр.
+
+---
+## Ссылки
+- [[Pillars of Eternity]]

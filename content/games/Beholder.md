@@ -27,7 +27,7 @@ tags:
   - story_rich
   - simulation
   - multiple_endings
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/475550.jpg

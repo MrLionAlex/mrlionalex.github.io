@@ -26,7 +26,7 @@ tags:
   - open_world
   - perma_death
   - pixel
-status: Брошено
+game_status: Брошено
 rating: 6
 platform:
   - fullpc

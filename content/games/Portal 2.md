@@ -20,7 +20,7 @@ tags:
   - story
   - funny
   - female_protagonist
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

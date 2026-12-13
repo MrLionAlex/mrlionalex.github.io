@@ -27,7 +27,7 @@ tags:
   - farming_sim
   - point_&_click
   - rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/421040.jpg

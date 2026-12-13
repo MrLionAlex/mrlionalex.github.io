@@ -27,7 +27,7 @@ tags:
   - souls-like
   - hack_and_slash
   - replay_value
-status: Брошено
+game_status: Брошено
 rating: 5
 platform:
   - tv

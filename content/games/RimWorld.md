@@ -27,7 +27,7 @@ tags:
   - moddable
   - simulation
   - sci-fi
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/294100.jpg

@@ -13,7 +13,7 @@ release_date: 2026-11-01
 genre:
   - Indie
   - Strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1858720.jpg

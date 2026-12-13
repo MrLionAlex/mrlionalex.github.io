@@ -22,7 +22,7 @@ tags:
   - difficult
   - action
   - atmospheric
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc
@@ -31,4 +31,9 @@ cover: /static/games/covers/335300.jpg
 steamId: 335300
 ---
 ## Описание
-DARK SOULS™ II: Scholar of the First Sin выводит свойственные серии мрачность и увлекательный процесс игры на новый уровень. Путешествуйте, сражайтесь с врагами, преодолевайте опасности и испытания.
+**DARK SOULS II: Scholar of the First Sin** выводит свойственные серии мрачность и увлекательный процесс игры на новый уровень. Путешествуйте, сражайтесь с врагами, преодолевайте опасности и испытания.
+
+---
+## Ссылки
+- [[DARK SOULS III]]
+- [[Sekiro Shadows Die Twice]]

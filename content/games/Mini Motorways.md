@@ -27,7 +27,7 @@ tags:
   - relaxing
   - transportation
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1127500.jpg

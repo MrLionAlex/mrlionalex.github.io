@@ -19,7 +19,7 @@ tags:
   - point_and_click
   - indie
   - cartoon
-status: Брошено
+game_status: Брошено
 rating: 5
 platform:
   - fullpc

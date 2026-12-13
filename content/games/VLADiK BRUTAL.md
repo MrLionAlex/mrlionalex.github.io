@@ -28,7 +28,7 @@ tags:
   - casual
   - puzzle
   - actionadventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1316680.jpg

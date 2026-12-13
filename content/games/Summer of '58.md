@@ -27,7 +27,7 @@ tags:
   - realistic
   - psychological
   - dark
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1609080.jpg

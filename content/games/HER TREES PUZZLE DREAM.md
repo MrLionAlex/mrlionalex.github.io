@@ -13,7 +13,7 @@ release_date: 2026-02-10
 genre:
   - Adventure
   - Indie
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3300800.jpg

@@ -23,7 +23,7 @@ tags:
   - difficult
   - action_rpg
   - fantasy
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - tv

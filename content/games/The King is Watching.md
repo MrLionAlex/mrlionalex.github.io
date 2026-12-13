@@ -13,7 +13,7 @@ release_date: 2025-07-21
 genre:
   - Indie
   - Strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2753900.jpg

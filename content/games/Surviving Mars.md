@@ -26,7 +26,7 @@ tags:
   - simulation
   - sci-fi
   - resource_management
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/464920.jpg

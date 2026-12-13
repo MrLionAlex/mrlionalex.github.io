@@ -22,7 +22,7 @@ tags:
   - parkour
   - action
   - sci-fi
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

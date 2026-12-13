@@ -27,7 +27,7 @@ tags:
   - singleplayer
   - beautiful
   - colony_sim
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1046030.jpg

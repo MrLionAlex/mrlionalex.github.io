@@ -16,7 +16,7 @@ genre:
   - Massively multiplayer
   - Simulation
   - Free to play
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3419430.jpg

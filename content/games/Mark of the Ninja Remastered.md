@@ -26,7 +26,7 @@ tags:
   - side_scroller
   - singleplayer
   - gore
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/860950.jpg
@@ -34,3 +34,7 @@ steamId: 860950
 ---
 ## Описание
 В игре Mark of the Ninja Remastered вы узнаете, что значит быть настоящим ниндзя.
+
+---
+## Ссылки
+- [[Mark of the Ninja]]

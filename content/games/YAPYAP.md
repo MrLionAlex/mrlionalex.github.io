@@ -12,7 +12,7 @@ last_played: 2026-02-17
 release_date: 2026-02-03
 genre:
   - Action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3834090.jpg

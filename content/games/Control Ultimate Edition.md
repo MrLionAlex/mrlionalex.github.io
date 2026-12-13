@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-05-11 08:00
-updated: 2026-12-12T08:08
+updated: 2026-12-13T08:08:00
 type: Game
-draft: true
+draft: false
 title: Control Ultimate Edition
 aliases:
 category:
@@ -18,19 +18,23 @@ genre:
 tags:
   - action
   - supernatural
-  - female_protagonist
-  - story_rich
   - adventure
-  - third_person
   - atmospheric
-  - singleplayer
   - horror
   - sci-fi
-status:
-rating:
+  - story
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/870780.jpg
 steamId: 870780
 ---
 ## Описание
-Полное издание игры CONTROL содержит основную игру и ранее выпущенные расширения «Основание» и «АМС» - в одном пакете по выгодной цене.
+Полное издание игры **CONTROL** содержит основную игру и ранее выпущенные расширения «Основание» и «АМС» - в одном пакете по выгодной цене.
+
+---
+## Ссылки
+- [[Alan Wake]]

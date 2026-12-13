@@ -25,7 +25,7 @@ tags:
   - sandbox
   - multiplayer
   - co-op
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1127400.jpg

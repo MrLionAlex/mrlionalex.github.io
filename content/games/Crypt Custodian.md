@@ -23,7 +23,7 @@ tags:
   - indie
   - exploration
   - isometric
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - tv

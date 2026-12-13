@@ -27,7 +27,7 @@ tags:
   - deckbuilding
   - replay_value
   - difficult
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2784470.jpg

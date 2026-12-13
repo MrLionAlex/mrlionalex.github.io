@@ -27,7 +27,7 @@ tags:
   - singleplayer
   - great_soundtrack
   - story_rich
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1145360.jpg

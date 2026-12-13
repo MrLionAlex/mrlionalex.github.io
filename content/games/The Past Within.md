@@ -26,7 +26,7 @@ tags:
   - point_&_click
   - adventure
   - psychological_horror
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1515210.jpg

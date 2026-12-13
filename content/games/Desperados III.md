@@ -25,7 +25,7 @@ tags:
   - assassins
   - difficult
   - third_person
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/610370.jpg

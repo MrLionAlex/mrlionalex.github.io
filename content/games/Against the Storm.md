@@ -22,7 +22,7 @@ tags:
   - management
   - resource_management
   - colony_sim
-status: Играю
+game_status: Играю
 rating: 7
 platform:
   - fullpc

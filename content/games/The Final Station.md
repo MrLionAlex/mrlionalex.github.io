@@ -27,7 +27,7 @@ tags:
   - action
   - trains
   - atmospheric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/435530.jpg

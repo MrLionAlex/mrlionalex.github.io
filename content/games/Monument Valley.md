@@ -28,7 +28,7 @@ tags:
   - female_protagonist
   - strategy
   - emotional
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1927720.jpg

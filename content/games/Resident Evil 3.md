@@ -1,8 +1,8 @@
 ---
 created: 2026-04-08 08:00
-updated:
+updated: 2026-12-13T11:23:00
 type: Game
-draft: true
+draft: false
 title: Resident Evil 3
 aliases:
 category:
@@ -14,23 +14,35 @@ negative: 14507
 release_date: 2020-04-02
 genre:
   - Action
+  - Adventure
 tags:
-  - action
   - zombies
-  - horror
-  - female_protagonist
-  - multiplayer
+  - action
   - survival_horror
-  - singleplayer
+  - gore
+  - puzzle
+  - atmospheric
   - remake
-  - third_person
-  - coop
-status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/952060.jpg
 steamId: 952060
 ---
 
 ## Описание
 Только Джилл Валентайн знает о преступлениях корпорации «Амбрелла». Чтобы остановить ее, «Амбрелла» использует секретное оружие: Немезис! В комплект входит новая сетевая игра Resident Evil Resistance.
+
+---
+## Ссылки
+- [[Resident Evil 2]]
+- [[Resident Evil 4]]
+- [[Resident Evil 5]]
+- [[Resident Evil 6]]
+- [[Resident Evil 7 Biohazard]]
+- [[Resident Evil Village]]
+- [[Resident Evil Requiem]]

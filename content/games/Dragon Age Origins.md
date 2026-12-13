@@ -25,7 +25,7 @@ tags:
   - character_customization
   - real-time_with_pause
   - atmospheric
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/17450.jpg

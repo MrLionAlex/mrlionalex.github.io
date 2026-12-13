@@ -19,7 +19,7 @@ tags:
   - puzzle
   - strategy
   - rogue-like
-status: Брошено
+game_status: Брошено
 rating: "6"
 platform:
   - fullpc

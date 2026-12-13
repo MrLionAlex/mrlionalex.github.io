@@ -26,7 +26,7 @@ tags:
   - tower_defense
   - base-building
   - rts
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/40950.jpg

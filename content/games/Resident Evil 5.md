@@ -1,8 +1,8 @@
 ---
 created: 2026-08-16 08:00
-updated:
+updated: 2026-12-13T11:23:00
 type: Game
-draft: true
+draft: false
 title: Resident Evil 5
 aliases:
 category:
@@ -16,22 +16,34 @@ genre:
   - Action
   - Adventure
 tags:
-  - coop
-  - action
   - zombies
-  - coop_campaign
-  - online_coop
-  - horror
-  - thirdperson_shooter
-  - multiplayer
-  - adventure
-  - local_coop
-status:
-rating:
+  - action
+  - survival_horror
+  - gore
+  - puzzle
+  - atmospheric
+  - co-op
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - switch
 cover: /static/games/covers/21690.jpg
 steamId: 21690
 ---
 
 ## Описание
 This game is a port of the Games for Windows - Live version that was released in 2009. If you buy the Untold Stories Bundle here on Steam, it will be the same as upgrading to Resident Evil 5 Gold Edition.
+
+---
+## Ссылки
+- [[Resident Evil 2]]
+- [[Resident Evil 3]]
+- [[Resident Evil 4]]
+- [[Resident Evil 6]]
+- [[Resident Evil 7 Biohazard]]
+- [[Resident Evil Village]]
+- [[Resident Evil Requiem]]

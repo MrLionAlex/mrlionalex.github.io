@@ -30,7 +30,7 @@ tags:
   - cute
   - memes
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/431960.jpg

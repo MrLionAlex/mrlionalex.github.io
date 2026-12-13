@@ -2,7 +2,7 @@
 created: 2023-03-20 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Botanicula
 aliases:
 category:
@@ -15,28 +15,32 @@ release_date: 2012-05-07
 genre:
   - Adventure
   - Casual
-  - Indie
 tags:
   - casual
-  - point_click
   - funny
-  - exploration
-  - story_rich
   - colorful
   - nature
   - cute
-  - family_friendly
   - stylized
-status:
-rating:
+  - point_and_click
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/207690.jpg
 steamId: 207690
 ---
 
 ## Описание
-Игра-приключение созданная творцами отмеченной наградами игры Machinarium.
+Игра-приключение созданная творцами отмеченной наградами игры [[Machinarium]].
 
-## Отзыв
 
+---
 ## Ссылки
+- [[Machinarium]]
+- [[Samorost]]
+- [[Samorost 2]]
+- [[Samorost 3]]
+- [[Happy Game]]
+- [[Pilgrims]]

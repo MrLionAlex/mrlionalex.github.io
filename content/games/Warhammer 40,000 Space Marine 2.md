@@ -27,7 +27,7 @@ tags:
   - actionadventure
   - scifi
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2183900.jpg
@@ -36,3 +36,10 @@ steamId: 2183900
 
 ## Описание
 Обретите сверхчеловеческую мощь космодесантника. Пустите в ход смертоносные навыки и разрушительное оружие, чтобы истребить безжалостных тиранидов. Защитите Империум в ярких одиночных боях или многопользовательских режимах с видом от третьего лица.
+
+---
+## Ссылки
+- [[Warhammer 40,000 Boltgun]]
+- [[Warhammer 40,000 Dawn of War - Soulstorm]]
+- [[Warhammer 40,000 Dawn of War II - Anniversary Edition]]
+- [[Warhammer 40,000 Space Marine - Anniversary Edition]]

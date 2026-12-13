@@ -23,7 +23,7 @@ tags:
   - shooter
   - exploration
   - loot
-status: Ожидает
+game_status: Ожидает
 rating: 6
 platform:
   - fullpc

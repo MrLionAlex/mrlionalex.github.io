@@ -27,7 +27,7 @@ tags:
   - singleplayer
   - dragons
   - dark_fantasy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/367500.jpg

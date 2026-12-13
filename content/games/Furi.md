@@ -26,7 +26,7 @@ tags:
   - sci-fi
   - third_person
   - action
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/423230.jpg

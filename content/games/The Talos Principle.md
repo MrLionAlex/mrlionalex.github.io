@@ -27,7 +27,7 @@ tags:
   - great_soundtrack
   - robots
   - exploration
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/257510.jpg

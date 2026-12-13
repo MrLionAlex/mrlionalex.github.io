@@ -22,7 +22,7 @@ tags:
   - dark
   - atmospheric
   - soundtrack
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - tv
@@ -33,3 +33,7 @@ steamId: 108710
 ---
 ## Описание
 A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of sanity in his fight to unravel the mystery and save his love.
+
+---
+## Ссылки
+- [[Control Ultimate Edition]]

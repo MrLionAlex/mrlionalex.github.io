@@ -1,36 +1,39 @@
-﻿---
+---
 created: 2024-08-05 08:00
 updated: 2026-12-12T06:24
 type: Game
-draft: true
+draft: false
 title: Shadow Warrior 2
 aliases:
 category:
   - games
-playtime: 4.0
+playtime: 4
 last_played: 2024-08-05
 positive: 21103
 negative: 3111
 release_date: 2016-10-13
 genre:
   - Action
-  - Adventure
 tags:
   - action
   - gore
   - looter_shooter
   - fps
   - co-op
-  - multiplayer
   - ninja
-  - hack_and_slash
-  - swordplay
   - shooter
-status:
-rating:
+game_status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/324800.jpg
 steamId: 324800
 ---
 ## Описание
 Shadow Warrior 2 — потрясающее продолжение оригинального шутера от первого лица, созданное компанией Flying Wild Hog.
+
+---
+## Ссылки
+- [[Shadow Warrior]]

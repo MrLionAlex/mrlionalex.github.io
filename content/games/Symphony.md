@@ -27,7 +27,7 @@ tags:
   - music-based_procedural_generation
   - arcade
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 ---

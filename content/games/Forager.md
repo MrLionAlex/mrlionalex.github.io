@@ -28,7 +28,7 @@ tags:
   - 2d
   - adventure
   - base-building
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/751780.jpg

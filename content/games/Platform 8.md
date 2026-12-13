@@ -27,7 +27,7 @@ tags:
   - immersive_sim
   - 3d
   - first-person
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2903560.jpg

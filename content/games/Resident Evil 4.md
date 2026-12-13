@@ -1,8 +1,8 @@
 ---
 created: 2026-09-08 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Resident Evil 4
 aliases:
 category:
@@ -16,22 +16,32 @@ genre:
   - Action
   - Adventure
 tags:
-  - horror
+  - zombies
   - action
   - survival_horror
-  - thirdperson_shooter
-  - singleplayer
-  - zombies
-  - story_rich
-  - survival
+  - gore
+  - puzzle
+  - atmospheric
   - remake
-  - dark
-status:
-rating:
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/2050650.jpg
 steamId: 2050650
 ---
-
 ## Описание
-Выжить — это лишь первый шаг. Resident Evil 4, настоящий гигант индустрии, возрождается. Вас ждут обновленный игровой процесс, переработанный сюжет и крайне детализированная графика. Вновь переживите кошмар, полностью изменивший жанр ужасов.
+Выжить — это лишь первый шаг. **Resident Evil 4**, настоящий гигант индустрии, возрождается. Вас ждут обновленный игровой процесс, переработанный сюжет и крайне детализированная графика. Вновь переживите кошмар, полностью изменивший жанр ужасов.
+
+---
+## Ссылки
+- [[Resident Evil 2]]
+- [[Resident Evil 3]]
+- [[Resident Evil 5]]
+- [[Resident Evil 6]]
+- [[Resident Evil 7 Biohazard]]
+- [[Resident Evil Village]]
+- [[Resident Evil Requiem]]

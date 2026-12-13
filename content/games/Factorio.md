@@ -22,7 +22,7 @@ tags:
   - sandbox
   - crafting
   - strategy
-status: Пройдено
+game_status: Пройдено
 rating: 9
 platform:
   - fullpc

@@ -13,7 +13,7 @@ release_date: 2025-09-15
 genre:
   - Indie
   - Simulation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3180070.jpg

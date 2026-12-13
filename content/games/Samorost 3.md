@@ -1,8 +1,8 @@
 ---
 created: 2023-03-21 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Samorost 3
 aliases:
 category:
@@ -15,24 +15,31 @@ release_date: 2016-03-24
 genre:
   - Adventure
   - Casual
-  - Indie
 tags:
-  - point_click
   - handdrawn
-  - relaxing
-  - story_rich
   - stylized
-  - psychedelic
   - surreal
   - 2d
   - atmospheric
   - puzzle
-status:
-rating:
+  - point_and_click
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/421120.jpg
 steamId: 421120
 ---
-
 ## Описание
 Samorost 3 — приключенческая исследовательская игра-головоломка от создателей известных игр Machinarium и Botanicula. Путешествуйте по девяти уникальным космическим мирам, полным ярких состязаний, существ и сюрпризов, воплощенных в жизнь с помощью красивой графики, звука и музыки.
+
+
+---
+## Ссылки
+- [[Botanicula]]
+- [[Machinarium]]
+- [[Samorost]]
+- [[Samorost 2]]
+- [[Happy Game]]
+- [[Pilgrims]]

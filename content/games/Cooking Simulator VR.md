@@ -27,7 +27,7 @@ tags:
   - realistic
   - sandbox
   - immersive_sim
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1358140.jpg

@@ -18,7 +18,7 @@ tags:
   - horror
   - puzzle
   - atmospheric
-status: Пройдено
+game_status: Пройдено
 rating: 3
 platform:
   - fullpc

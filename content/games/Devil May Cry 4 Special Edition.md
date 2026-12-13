@@ -25,7 +25,7 @@ tags:
   - stylized
   - difficult
   - classic
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/329050.jpg

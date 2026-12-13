@@ -1,6 +1,6 @@
 ---
 created: 2026-07-23 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
 draft: true
 title: Cheap Car Repair
@@ -14,13 +14,15 @@ genre:
   - Adventure
   - Indie
   - Simulation
-  - Strategy
-status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/2904040.jpg
 steamId: 2904040
 ---
-
 ## Описание
 «Может, и не дешевле всех, зато кое-как работает» — твой новый девиз! Вернись в Польшу 90-х и управляй собственной автомастерской. Экономь на всём, на чём только можно, зарабатывай деньги и берегись разъярённых клиентов!

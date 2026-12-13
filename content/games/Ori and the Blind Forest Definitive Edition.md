@@ -1,8 +1,8 @@
 ---
 created: 2023-02-01 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Ori and the Blind Forest: Definitive Edition"
 aliases:
 category:
@@ -17,20 +17,20 @@ genre:
 tags:
   - atmospheric
   - metroidvania
-  - great_soundtrack
   - platformer
   - adventure
-  - story_rich
-  - singleplayer
   - cute
   - difficult
   - action
-status:
-rating:
+  - story
+  - soundtrack
+game_status: Пройдено
+rating: 8
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/387290.jpg
 steamId: 387290
 ---
-
 ## Описание
 “Ori and the Blind Forest” tells the tale of a young orphan destined for heroics, through a visually stunning Action-Platformer crafted by Moon Studios.

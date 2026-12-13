@@ -30,7 +30,7 @@ tags:
   - casual
   - science
   - cute
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/17390.jpg

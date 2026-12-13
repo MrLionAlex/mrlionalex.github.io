@@ -26,7 +26,7 @@ tags:
   - action_rpg
   - arcade
   - rogue-like
-status:
+game_status:
 rating:
 platform:
 ---

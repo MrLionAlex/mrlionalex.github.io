@@ -6,13 +6,12 @@ title: Bendy and the Ink Machine
 aliases:
 category:
   - games
-playtime: 5.0
+playtime: 5
 last_played: 2026-01-23
 positive: 24315
 negative: 2606
 release_date: 2017-04-27
 genre:
-  - Action
   - Adventure
   - Indie
 tags:
@@ -21,7 +20,7 @@ tags:
   - dark
   - indie
   - atmospheric
-status: Пройдено
+game_status: Пройдено
 rating: 4
 platform:
   - fullpc

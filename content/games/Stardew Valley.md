@@ -27,7 +27,7 @@ tags:
   - agriculture
   - sandbox
   - crafting
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/413150.jpg

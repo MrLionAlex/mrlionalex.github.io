@@ -26,7 +26,7 @@ tags:
   - 2d
   - resource_management
   - sandbox
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1210320.jpg

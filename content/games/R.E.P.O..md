@@ -19,7 +19,7 @@ tags:
   - co-op
   - physics
   - stealth
-status: Ожидает
+game_status: Ожидает
 rating: 5
 platform:
   - fullpc

@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - flight
   - shooter
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/396750.jpg

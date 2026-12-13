@@ -26,7 +26,7 @@ tags:
   - adventure
   - first-person
   - 2d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/440420.jpg
@@ -34,3 +34,8 @@ steamId: 440420
 ---
 ## Описание
 &quot;True Fear: Forsaken Souls” берет лучшее из арсенала психологического триллера. Кинематографические пассажи, загадки и сцены с поиском объектов проработаны с высочайшей тщательностью и погружены в мрачную атмосферу. Это первая часть трилогии.
+
+---
+## Ссылки
+- [[True Fear Forsaken Souls Part 2]]
+- [[True Fear Forsaken Souls Part 3]]

@@ -29,7 +29,7 @@ tags:
   - rogue-like
   - action
   - top-down
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/269210.jpg

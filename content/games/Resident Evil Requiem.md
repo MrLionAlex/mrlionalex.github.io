@@ -1,8 +1,8 @@
 ---
 created: 2026-03-01 08:00
-updated:
+updated: 2026-12-13T10:32:00
 type: Game
-draft: true
+draft: false
 title: Resident Evil Requiem
 aliases:
 category:
@@ -13,12 +13,34 @@ release_date: 2026-02-26
 genre:
   - Action
   - Adventure
-status:
-rating:
+tags:
+  - zombies
+  - action
+  - survival_horror
+  - gore
+  - puzzle
+  - atmospheric
+  - remake
+game_status: Пройдено
+rating: 8
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/3764200.jpg
 steamId: 3764200
 ---
 
 ## Описание
 Реквием по мертвым. Кошмар для живых. Бегите от смерти сквозь леденящий душу ужас.
+
+---
+## Ссылки
+- [[Resident Evil 2]]
+- [[Resident Evil 3]]
+- [[Resident Evil 4]]
+- [[Resident Evil 5]]
+- [[Resident Evil 6]]
+- [[Resident Evil 7 Biohazard]]
+- [[Resident Evil Village]]

@@ -27,7 +27,7 @@ tags:
   - multiplayer
   - fantasy
   - pvp
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1416260.jpg

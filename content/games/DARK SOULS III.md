@@ -23,7 +23,7 @@ tags:
   - exploration
   - story
   - lore
-status: Ожидает
+game_status: Ожидает
 rating: 6
 platform:
   - fullpc
@@ -33,3 +33,8 @@ steamId: 374320
 ---
 ## Описание
 Dark Souls продолжит испытывать игроков на прочность в новой главе знаменитой серии, собравшей множество наград и определившей лицо жанра. Соберитесь с духом и погрузитесь во тьму!
+
+---
+## Ссылки
+- [[DARK SOULS II Scholar of the First Sin]]
+- [[Sekiro Shadows Die Twice]]

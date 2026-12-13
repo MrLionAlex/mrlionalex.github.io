@@ -26,7 +26,7 @@ tags:
   - isometric
   - assassins
   - historical
-status: Пройдено
+game_status: Пройдено
 rating: 7
 platform:
   - fullpc

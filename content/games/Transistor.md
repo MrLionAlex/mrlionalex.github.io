@@ -27,7 +27,7 @@ tags:
   - singleplayer
   - rpg
   - beautiful
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/237930.jpg

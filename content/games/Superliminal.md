@@ -26,7 +26,7 @@ tags:
   - story_rich
   - psychedelic
   - psychological_horror
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1049410.jpg

@@ -21,7 +21,7 @@ tags:
   - turn-based_combat
   - turn-based
   - rogue-like
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

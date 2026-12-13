@@ -25,7 +25,7 @@ tags:
   - indie
   - story_rich
   - stealth
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/424840.jpg

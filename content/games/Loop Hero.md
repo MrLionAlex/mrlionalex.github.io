@@ -27,7 +27,7 @@ tags:
   - resource_management
   - card_game
   - strategy_rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1282730.jpg

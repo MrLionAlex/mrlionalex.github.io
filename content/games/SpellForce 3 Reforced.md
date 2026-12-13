@@ -26,7 +26,7 @@ tags:
   - open_world
   - atmospheric
   - great_soundtrack
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/311290.jpg
@@ -34,3 +34,7 @@ steamId: 311290
 ---
 ## Описание
 SpellForce 3 — идеальный гибрид RTS и RPG!
+
+---
+## Ссылки
+- [[SpellForce 2 - Anniversary Edition]]

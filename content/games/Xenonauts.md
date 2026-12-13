@@ -27,7 +27,7 @@ tags:
   - strategy
   - tactical
   - aliens
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/223830.jpg

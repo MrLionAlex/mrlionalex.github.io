@@ -27,7 +27,7 @@ tags:
   - exploration
   - fantasy
   - adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/233980.jpg

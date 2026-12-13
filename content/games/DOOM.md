@@ -1,8 +1,8 @@
 ---
 created: 2024-02-04 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: DOOM
 aliases:
 category:
@@ -19,18 +19,22 @@ tags:
   - gore
   - action
   - shooter
-  - great_soundtrack
   - demons
-  - firstperson
-  - multiplayer
-  - fastpaced
-  - singleplayer
-status:
-rating:
+  - soundtrack
+  - violent
+  - fast-paced
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/379720.jpg
 steamId: 379720
 ---
-
 ## Описание
 Включает все 3 дополнения (Unto the Evil, Hell Followed и Bloodfall), карты, режимы и оружие, а также все нововведения, включая аркадный режим, и последнее обновление 6.66, затрагивающее сетевую игру.
+
+---
+## Ссылки
+- [[DOOM Eternal]]

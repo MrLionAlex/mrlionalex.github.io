@@ -27,7 +27,7 @@ tags:
   - roguelite
   - dark
   - turnbased
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/807120.jpg

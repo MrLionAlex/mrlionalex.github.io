@@ -29,7 +29,7 @@ tags:
   - shooter
   - simulation
   - tactical
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - tv

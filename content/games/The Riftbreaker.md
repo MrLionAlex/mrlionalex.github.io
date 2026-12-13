@@ -30,7 +30,7 @@ tags:
   - exploration
   - sandbox
   - building
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/780310.jpg

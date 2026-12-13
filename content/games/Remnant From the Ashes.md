@@ -27,7 +27,7 @@ tags:
   - online_co-op
   - shooter
   - post-apocalyptic
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/617290.jpg

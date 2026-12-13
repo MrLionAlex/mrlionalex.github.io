@@ -13,7 +13,7 @@ release_date: 2026-04-30
 genre:
   - Rpg
   - Strategy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3105440.jpg

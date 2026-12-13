@@ -13,7 +13,7 @@ release_date: 2025-10-03
 genre:
   - Simulation
   - Free to play
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3606890.jpg

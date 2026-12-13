@@ -27,7 +27,7 @@ tags:
   - base-building
   - crafting
   - resource_management
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/282070.jpg

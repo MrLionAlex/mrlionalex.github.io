@@ -25,7 +25,7 @@ tags:
   - gridbased_movement
   - firstperson
   - open_world
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/238750.jpg

@@ -23,7 +23,7 @@ tags:
   - puzzle
   - co-op
   - local_co-op
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc

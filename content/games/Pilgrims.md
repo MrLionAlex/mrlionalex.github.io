@@ -1,8 +1,8 @@
 ---
 created: 2025-12-31 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Pilgrims
 aliases:
 category:
@@ -22,17 +22,26 @@ tags:
   - short
   - funny
   - cartoon
-  - relaxing
-  - singleplayer
-  - replay_value
-  - point_click
   - 2d
-status:
-rating:
+  - point_and_click
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
+  - twitch
 cover: /static/games/covers/1049280.jpg
 steamId: 1049280
 ---
-
 ## Описание
-«Пилигримы» — веселая приключенческая игра от создателей Machinarium и Samorost. Странствуйте в свое удовольствие, встречайте новых друзей, развлекайтесь вместе и помогайте им в их приключениях — каждый раз по-новому. Сколько подходящих решений вы сможете найти?
+**Пилигримы** — веселая приключенческая игра от создателей Machinarium и Samorost. Странствуйте в свое удовольствие, встречайте новых друзей, развлекайтесь вместе и помогайте им в их приключениях — каждый раз по-новому. Сколько подходящих решений вы сможете найти?
+
+
+---
+## Ссылки
+- [[Botanicula]]
+- [[Machinarium]]
+- [[Samorost]]
+- [[Samorost 2]]
+- [[Samorost 3]]
+- [[Happy Game]]

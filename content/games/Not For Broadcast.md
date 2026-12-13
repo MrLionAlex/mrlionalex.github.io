@@ -21,7 +21,7 @@ tags:
   - dark_comedy
   - multiple_endings
   - 80s
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc

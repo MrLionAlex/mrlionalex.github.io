@@ -27,7 +27,7 @@ tags:
   - pve
   - first-person
   - fantasy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/552500.jpg

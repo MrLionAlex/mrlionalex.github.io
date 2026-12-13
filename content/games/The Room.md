@@ -26,7 +26,7 @@ tags:
   - indie
   - short
   - horror
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/288160.jpg
@@ -35,3 +35,7 @@ steamId: 288160
 
 ## Описание
 A mysterious invitation leads to the attic of an abandoned house. In the room is a cast-iron safe laced with strange carvings and on top, a note from your distant companion. It promises something ancient and astonishing concealed in the iron chamber - you need only find a way in.
+
+---
+## Ссылки
+- [[The Room Two]]

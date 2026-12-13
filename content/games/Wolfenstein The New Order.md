@@ -25,7 +25,7 @@ tags:
   - world_war_ii
   - atmospheric
   - story_rich
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/201810.jpg

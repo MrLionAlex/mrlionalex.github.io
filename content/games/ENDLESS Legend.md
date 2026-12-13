@@ -22,7 +22,7 @@ tags:
   - turn-based_strategy
   - fantasy
   - hex
-status: Пройдено
+game_status: Пройдено
 rating: 6
 platform:
   - fullpc
@@ -33,3 +33,8 @@ steamId: 289130
 ---
 ## Описание
 **Endless Legend** — глобальная пошаговая стратегия от создателей Endless Space и Dungeon of the Endless. Спасите свой родной мир, Ауригу, управляя всеми аспектами развития своей цивилизации. Создайте собственную легенду!
+
+---
+## Ссылки
+- [[Dungeon of the ENDLESS™]]
+- [[ENDLESS Space 2]]

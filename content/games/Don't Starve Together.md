@@ -30,7 +30,7 @@ tags:
   - online_co-op
   - sandbox
   - difficult
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/322330.jpg

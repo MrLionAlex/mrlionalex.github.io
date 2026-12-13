@@ -2,7 +2,7 @@
 created: 2026-03-10 08:00
 updated: 2026-12-12T08:10
 type: Game
-draft: true
+draft: false
 title: PICO PARK
 aliases:
 category:
@@ -13,8 +13,6 @@ positive: 21800
 negative: 2047
 release_date: 2021-05-07
 genre:
-  - Action
-  - Casual
   - Indie
 tags:
   - co-op
@@ -23,7 +21,8 @@ tags:
   - platformer
   - 2d
   - puzzle
-status: Пройдено
+  - difficult
+game_status: Пройдено
 rating: 7
 platform:
   - fullpc
@@ -34,3 +33,7 @@ steamId: 1509960
 ---
 ## Описание
 PICO PARK is a cooperative local/online multiplay action puzzle game for 2-8 players.
+
+---
+## Ссылки
+- [[PICO PARK 2]]

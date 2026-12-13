@@ -26,7 +26,7 @@ tags:
   - singleplayer
   - rogue-lite
   - replay_value
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/646570.jpg

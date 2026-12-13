@@ -27,7 +27,7 @@ tags:
   - parkour
   - adventure
   - multiplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/307690.jpg

@@ -23,7 +23,7 @@ tags:
   - psychological_horror
   - gore
   - atmospheric
-status: Пройдено
+game_status: Пройдено
 rating: 7
 platform:
   - fullpc

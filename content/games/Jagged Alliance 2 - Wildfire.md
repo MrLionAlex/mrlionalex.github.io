@@ -26,7 +26,7 @@ tags:
   - isometric
   - classic
   - tactical_rpg
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/215930.jpg

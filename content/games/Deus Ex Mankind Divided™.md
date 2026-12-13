@@ -26,7 +26,7 @@ tags:
   - immersive_sim
   - singleplayer
   - firstperson
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/337000.jpg

@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2023-01-29 08:00
 updated: 2026-12-12T08:06
 type: Game
@@ -15,7 +15,6 @@ release_date: 2019-06-20
 genre:
   - Action
   - Adventure
-  - Indie
 tags:
   - old_school
   - boomer_shooter
@@ -27,7 +26,7 @@ tags:
   - shooter
   - first-person
   - psychedelic
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/673130.jpg

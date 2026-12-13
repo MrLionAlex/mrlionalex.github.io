@@ -25,7 +25,7 @@ tags:
   - 4x
   - city_builder
   - war
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/289070.jpg
@@ -34,3 +34,7 @@ steamId: 289070
 
 ## Описание
 Сыграйте за одного из 20 лидеров – например за Петра Великого, российского императора.
+
+---
+## Ссылки
+- [[Sid Meier's Civilization V]]

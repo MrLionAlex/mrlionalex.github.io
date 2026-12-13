@@ -1,13 +1,13 @@
 ---
 created: 2024-12-13 08:00
-updated:
+updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Journey
 aliases:
 category:
   - games
-playtime: 4.0
+playtime: 4
 last_played: 2024-12-13
 positive: 33244
 negative: 2078
@@ -22,16 +22,16 @@ tags:
   - indie
   - exploration
   - relaxing
-  - great_soundtrack
-  - coop
   - walking_simulator
-  - multiplayer
-status:
-rating:
+  - soundtrack
+game_status: Пройдено
+rating: 7
 platform:
+  - tv
+  - pc
+  - controller
 cover: /static/games/covers/638230.jpg
 steamId: 638230
 ---
-
 ## Описание
 Лети над песками, скользи среди развалин и раскрывай тайны древнего и загадочного мира Journey.

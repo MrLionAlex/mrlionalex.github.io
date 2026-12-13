@@ -29,7 +29,7 @@ tags:
   - local_co-op
   - online_co-op
   - family_friendly
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/35720.jpg

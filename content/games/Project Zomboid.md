@@ -26,7 +26,7 @@ tags:
   - post-apocalyptic
   - co-op
   - crafting
-status: Брошено
+game_status: Брошено
 rating: 4
 platform:
   - fullpc

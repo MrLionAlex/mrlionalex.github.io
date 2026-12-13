@@ -27,7 +27,7 @@ tags:
   - rts
   - war
   - auto_battler
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/688420.jpg

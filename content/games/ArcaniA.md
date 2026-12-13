@@ -25,7 +25,7 @@ tags:
   - action
   - gothic
   - medieval
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/39690.jpg

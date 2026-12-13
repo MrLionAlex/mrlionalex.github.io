@@ -25,7 +25,7 @@ tags:
   - multiplayer
   - fastpaced
   - firstperson
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/214870.jpg

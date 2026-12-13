@@ -27,7 +27,7 @@ tags:
   - twin_stick_shooter
   - destruction
   - noir
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/281920.jpg

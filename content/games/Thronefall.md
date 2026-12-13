@@ -27,7 +27,7 @@ tags:
   - base-building
   - building
   - 3d
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2239150.jpg

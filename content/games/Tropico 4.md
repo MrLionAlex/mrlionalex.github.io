@@ -26,7 +26,7 @@ tags:
   - great_soundtrack
   - economy
   - real-time_with_pause
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/57690.jpg

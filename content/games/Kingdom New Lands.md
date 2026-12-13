@@ -27,7 +27,7 @@ tags:
   - strategy
   - building
   - colony_sim
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/496300.jpg
@@ -36,3 +36,9 @@ steamId: 496300
 
 ## Описание
 В игре Kingdom: New Lands вы столкнетесь с различными задачами, справиться с которыми помогут предметы, персонажи и загадочные статуи. Однако сначала вам предстоит понять, как именно использовать эту помощь в постройке и защите собственного королевства.
+
+---
+## Ссылки
+- [[Kingdom Classic]]
+- [[Kingdom Two Crowns]]
+- [[Kingdom Eighties]]

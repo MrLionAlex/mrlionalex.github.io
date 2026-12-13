@@ -27,7 +27,7 @@ tags:
   - fantasy
   - turn-based_strategy
   - rogue-lite
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/763890.jpg

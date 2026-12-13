@@ -28,7 +28,7 @@ tags:
   - isometric
   - crpg
   - story_rich
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/230230.jpg
@@ -36,3 +36,8 @@ steamId: 230230
 ---
 ## Описание
 Divinity: Original Sin – это новая RPG в духе старой школы. Здесь можно обсуждать свои решения с напарниками; сражаться в тактических пошаговых боях; исследовать огромный открытый мир и взаимодействовать с любыми предметами и персонажами.
+
+---
+## Ссылки
+- [[Divinity Original Sin Enhanced Edition]]
+- [[Divinity Original Sin 2]]

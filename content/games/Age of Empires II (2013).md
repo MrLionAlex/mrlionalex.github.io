@@ -25,7 +25,7 @@ tags:
   - city_builder
   - resource_management
   - singleplayer
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/221380.jpg

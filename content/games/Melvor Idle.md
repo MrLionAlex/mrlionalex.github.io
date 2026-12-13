@@ -28,7 +28,7 @@ tags:
   - mining
   - automation
   - crafting
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1267910.jpg

@@ -28,7 +28,7 @@ tags:
   - life_sim
   - trading
   - first-person
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2709570.jpg

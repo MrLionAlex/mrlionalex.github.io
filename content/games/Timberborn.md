@@ -27,7 +27,7 @@ tags:
   - management
   - base-building
   - survival
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1062090.jpg

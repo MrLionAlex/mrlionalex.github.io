@@ -23,7 +23,7 @@ tags:
   - hack_and_slash
   - shooter
   - adventure
-status: Пройдено
+game_status: Пройдено
 rating: 5
 platform:
   - fullpc
@@ -34,3 +34,7 @@ steamId: 233130
 ---
 ## Описание
 Shadow Warrior is a bold reimagining of the classic 3D Realms’ shooter from independent developer Flying Wild Hog (Hard Reset) starring the legendary and quick-witted warrior Lo Wang.
+
+---
+## Ссылки
+- [[Shadow Warrior 2]]

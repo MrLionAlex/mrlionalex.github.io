@@ -26,7 +26,7 @@ tags:
   - action
   - online_co-op
   - pvp
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/570.jpg

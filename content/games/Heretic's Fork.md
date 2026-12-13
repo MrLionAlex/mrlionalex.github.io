@@ -28,7 +28,7 @@ tags:
   - 2d
   - bullet_hell
   - tactical
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/2181610.jpg

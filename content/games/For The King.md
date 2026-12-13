@@ -28,7 +28,7 @@ tags:
   - coop
   - turnbased_combat
   - tabletop
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/527230.jpg

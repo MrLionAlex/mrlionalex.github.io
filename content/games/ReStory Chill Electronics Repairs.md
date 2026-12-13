@@ -13,7 +13,7 @@ release_date: 2026-08-06
 genre:
   - Indie
   - Simulation
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3812600.jpg

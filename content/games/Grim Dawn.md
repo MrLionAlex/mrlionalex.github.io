@@ -28,7 +28,7 @@ tags:
   - co-op
   - singleplayer
   - character_customization
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/219990.jpg

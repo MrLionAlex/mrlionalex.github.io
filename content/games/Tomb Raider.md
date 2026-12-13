@@ -26,7 +26,7 @@ tags:
   - third-person_shooter
   - exploration
   - action-adventure
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/203160.jpg

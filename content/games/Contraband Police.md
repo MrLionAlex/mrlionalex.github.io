@@ -1,7 +1,7 @@
 ---
 created: 2023-07-25 08:00
-updated: 2026-12-12T08:07
-draft: true
+updated: 2026-12-13T08:07:00
+draft: false
 title: Contraband Police
 aliases:
 category:
@@ -18,12 +18,15 @@ genre:
 tags:
   - open_world
   - simulation
-  - first-person
   - action
-  - 1980s
-status:
+  - 80s
+game_status: Ожидает
 rating:
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/756800.jpg
 steamId: 756800
 ---

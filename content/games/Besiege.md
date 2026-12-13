@@ -26,7 +26,7 @@ tags:
   - multiplayer
   - pve
   - puzzle
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/346010.jpg

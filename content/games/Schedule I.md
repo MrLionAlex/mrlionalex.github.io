@@ -29,7 +29,7 @@ tags:
   - crafting
   - automation
   - basebuilding
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/3164500.jpg

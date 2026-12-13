@@ -26,7 +26,7 @@ tags:
   - cartoony
   - dark_humor
   - cartoon
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/1740720.jpg

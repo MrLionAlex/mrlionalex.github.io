@@ -26,7 +26,7 @@ tags:
   - villain_protagonist
   - singleplayer
   - fantasy
-status:
+game_status:
 rating:
 platform:
 cover: /static/games/covers/362960.jpg

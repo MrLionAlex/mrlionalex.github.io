@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2020-08-15 08:00
 updated: 2026-12-12T08:06
 type: Game
-draft: true
+draft: false
 title: Risk of Rain 2
 aliases:
 category:
@@ -16,21 +16,25 @@ genre:
   - Action
   - Indie
 tags:
-  - third-person_shooter
-  - action_roguelike
-  - multiplayer
   - co-op
   - rogue-like
-  - rogue-lite
   - action
-  - looter_shooter
-  - loot
-  - online_co-op
-status:
-rating:
+  - indie
+  - platformer
+  - soundtrack
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/632360.jpg
 steamId: 632360
 ---
 ## Описание
 Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстров в одиночку или с друзьями. Неожиданным образом сочетайте найденные предметы и постигайте все особенности персонажей, пока сами не станете разрушительной силой, вселяющей ужас в противников.
+
+---
+## Ссылки
+- [[Risk of Rain (2013)]]
