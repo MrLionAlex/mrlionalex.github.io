@@ -1,6 +1,6 @@
 ---
 created: 2026-02-21 08:00
-updated: 2026-12-12T06:09
+updated: 2026-12-13T21:59
 type: Game
 draft: false
 title: Deep Rock Galactic
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 68.0
 last_played: 2026-02-21
-positive: 299522
-negative: 8298
+positive: 299557
+negative: 8303
 release_date: 2020-05-13
 genre:
   - Action

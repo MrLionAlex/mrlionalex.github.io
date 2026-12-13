@@ -1,6 +1,6 @@
 ﻿---
 created: 2016-04-24 08:00
-updated: 2026-12-12T06:24
+updated: 2026-12-13T21:42
 type: Game
 draft: true
 title: Enter the Gungeon
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.8
 last_played: 2016-04-24
-positive: 75993
-negative: 3883
+positive: 75995
+negative: 3885
 release_date: 2016-04-05
 genre:
   - Action

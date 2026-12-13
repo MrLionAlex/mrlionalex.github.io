@@ -1,6 +1,6 @@
 ---
 created: 2020-12-07 08:00
-updated: 2026-12-12T06:05
+updated: 2026-12-13T21:45
 type: Game
 draft: false
 title: "DARK SOULS II: Scholar of the First Sin"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.9
 last_played: 2020-12-07
-positive: 72836
-negative: 13239
+positive: 72859
+negative: 13244
 release_date: 2015-04-01
 genre:
   - Action

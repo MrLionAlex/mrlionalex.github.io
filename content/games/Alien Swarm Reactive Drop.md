@@ -1,6 +1,6 @@
 ---
 created: 2023-12-03 08:00
-updated:
+updated: 2026-12-13T22:00
 type: Game
 draft: true
 title: "Alien Swarm: Reactive Drop"
@@ -10,7 +10,7 @@ category:
 playtime: 6.5
 last_played: 2023-12-03
 positive: 22735
-negative: 1216
+negative: 1217
 release_date: 2017-04-20
 genre:
   - Action

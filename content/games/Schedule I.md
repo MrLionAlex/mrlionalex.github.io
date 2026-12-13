@@ -1,6 +1,6 @@
 ---
 created: 2025-08-21 08:00
-updated:
+updated: 2026-12-13T22:39
 type: Game
 draft: true
 title: Schedule I
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 32.4
 last_played: 2025-08-21
-positive: 290230
-negative: 6498
+positive: 290285
+negative: 6501
 release_date: 2025-03-24
 genre:
   - Action
