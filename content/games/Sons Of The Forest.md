@@ -1,6 +1,6 @@
 ---
 created: 2026-11-06 08:00
-updated: 2026-12-12T08:10
+updated: 2026-12-13T22:23
 draft: false
 title: Sons Of The Forest
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 25.1
 last_played: 2026-11-06
-positive: 258157
-negative: 33027
+positive: 258213
+negative: 33028
 release_date: 2024-02-22
 genre:
   - Action

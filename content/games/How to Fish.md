@@ -1,13 +1,13 @@
 ---
 created: 2026-09-10 08:00
-updated: 2026-12-12T03:50:19
+updated: 2026-12-13T22:43
 draft: false
 title: How to Fish
 aliases:
 category:
   - games
-playtime: 6.5
-last_played: 2026-09-10
+playtime: 9.2
+last_played: 2026-12-13
 positive: 0
 negative: 0
 release_date: 2026-08-20

@@ -1,6 +1,6 @@
 ---
 created: 2023-10-04 08:00
-updated:
+updated: 2026-12-13T22:34
 type: Game
 draft: true
 title: LIZARDS MUST DIE
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.5
 last_played: 2023-10-04
-positive: 22431
-negative: 873
+positive: 22430
+negative: 874
 release_date: 2023-09-27
 genre:
   - Action

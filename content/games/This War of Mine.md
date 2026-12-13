@@ -1,6 +1,6 @@
 ﻿---
 created: 2019-12-25 08:00
-updated: 2026-12-12T06:23
+updated: 2026-12-13T21:40
 type: Game
 draft: true
 title: This War of Mine
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 34.8
 last_played: 2019-12-25
-positive: 77236
-negative: 5120
+positive: 77241
+negative: 5122
 release_date: 2014-11-14
 genre:
   - Adventure

@@ -1,6 +1,6 @@
 ---
 created: 2022-02-24 08:00
-updated: 2026-12-13T12:12:00
+updated: 2026-12-13T21:41
 type: Game
 draft: false
 title: Pillars of Eternity
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 92.5
 last_played: 2022-02-24
-positive: 15055
+positive: 15058
 negative: 2065
 release_date: 2015-03-26
 genre:

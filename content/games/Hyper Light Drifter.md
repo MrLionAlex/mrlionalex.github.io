@@ -1,6 +1,6 @@
 ﻿---
 created: 2016-10-02 08:00
-updated: 2026-12-12T06:23
+updated: 2026-12-13T21:36
 type: Game
 draft: true
 title: Hyper Light Drifter
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 1.6
 last_played: 2016-10-02
-positive: 14721
+positive: 14723
 negative: 1047
 release_date: 2016-03-31
 genre:

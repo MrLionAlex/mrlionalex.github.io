@@ -1,6 +1,6 @@
 ﻿---
 created: 2019-03-16 08:00
-updated: 2026-12-12T06:22
+updated: 2026-12-13T21:32
 type: Game
 draft: true
 title: Outlast
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.4
 last_played: 2019-03-16
-positive: 104319
-negative: 3499
+positive: 104357
+negative: 3503
 release_date: 2013-09-04
 genre:
   - Action
