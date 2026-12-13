@@ -1,6 +1,6 @@
 ﻿---
 created: 2024-04-11 08:00
-updated: 2026-12-12T08:08
+updated: 2026-12-13T05:19
 type: Game
 draft: true
 title: Goat Simulator 3
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 2.1
 last_played: 2024-04-11
-positive: 14187
+positive: 14193
 negative: 307
 release_date: 2024-02-15
 genre:

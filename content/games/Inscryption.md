@@ -1,6 +1,6 @@
 ---
 created: 2025-05-19 08:00
-updated: 2026-12-12T08:09
+updated: 2026-12-13T05:26
 type: Game
 draft: false
 title: Inscryption
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 26.7
 last_played: 2025-05-19
-positive: 132674
-negative: 4374
+positive: 132722
+negative: 4378
 release_date: 2021-10-19
 genre:
   - Adventure

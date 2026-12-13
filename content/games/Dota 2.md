@@ -1,6 +1,6 @@
 ﻿---
 created: 2026-09-26 08:00
-updated: 2026-12-12T06:15
+updated: 2026-12-13T04:00
 draft: true
 title: Dota 2
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 80.3
 last_played: 2026-09-26
-positive: 2287570
-negative: 560798
+positive: 2287917
+negative: 561136
 release_date: 2013-07-09
 genre:
   - Action

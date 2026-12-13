@@ -1,6 +1,6 @@
 ---
 created: 2020-03-02 08:00
-updated:
+updated: 2026-12-13T05:06
 type: Game
 draft: true
 title: "NieR:Automata™"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.8
 last_played: 2020-03-02
-positive: 103519
+positive: 103527
 negative: 13639
 release_date: 2017-03-17
 genre:

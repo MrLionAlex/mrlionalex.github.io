@@ -1,6 +1,6 @@
 ---
 created: 2024-10-10 08:00
-updated:
+updated: 2026-12-13T05:16
 type: Game
 draft: true
 title: Albion Online
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 29.4
 last_played: 2024-10-10
-positive: 74706
-negative: 20645
+positive: 74709
+negative: 20650
 release_date: 2018-05-16
 genre:
   - Massively multiplayer

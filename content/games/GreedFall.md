@@ -1,6 +1,6 @@
 ---
 created: 2021-07-09 08:00
-updated:
+updated: 2026-12-13T05:10
 type: Game
 draft: true
 title: GreedFall
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.4
 last_played: 2021-07-09
-positive: 14135
-negative: 4488
+positive: 14137
+negative: 4489
 release_date: 2019-09-09
 genre:
   - Rpg

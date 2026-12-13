@@ -1,6 +1,6 @@
 ---
 created: 2025-05-11 08:00
-updated:
+updated: 2026-12-13T05:07
 type: Game
 draft: true
 title: For The King
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 47.6
 last_played: 2025-05-11
-positive: 27352
+positive: 27355
 negative: 4029
 release_date: 2018-04-19
 genre:

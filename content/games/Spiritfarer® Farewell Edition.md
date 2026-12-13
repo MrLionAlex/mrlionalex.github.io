@@ -1,6 +1,6 @@
 ---
 created: 2023-10-10 08:00
-updated:
+updated: 2026-12-13T05:23
 type: Game
 draft: true
 title: "Spiritfarer®: Farewell Edition"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 3.5
 last_played: 2023-10-10
-positive: 45512
+positive: 45519
 negative: 2448
 release_date: 2020-08-18
 genre:

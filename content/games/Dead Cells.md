@@ -1,6 +1,6 @@
 ---
 created: 2025-01-25 08:00
-updated: 2026-12-12T08:06
+updated: 2026-12-13T05:09
 type: Game
 draft: false
 title: Dead Cells
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 12.8
 last_played: 2025-01-25
-positive: 153342
+positive: 153364
 negative: 4740
 release_date: 2018-08-06
 genre:

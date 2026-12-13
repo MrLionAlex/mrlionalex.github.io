@@ -1,6 +1,6 @@
 ---
 created: 2025-02-04 08:00
-updated:
+updated: 2026-12-13T05:30
 type: Game
 draft: true
 title: Melvor Idle
@@ -10,7 +10,7 @@ category:
 playtime: 1.6
 last_played: 2025-02-04
 positive: 13377
-negative: 1488
+negative: 1490
 release_date: 2021-11-18
 genre:
   - Adventure

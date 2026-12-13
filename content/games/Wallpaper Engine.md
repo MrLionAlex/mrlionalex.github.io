@@ -1,6 +1,6 @@
 ---
 created: 2026-09-14 08:00
-updated:
+updated: 2026-12-13T05:02
 type: Game
 draft: true
 title: Wallpaper Engine
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 40.2
 last_played: 2026-09-14
-positive: 937410
-negative: 23692
+positive: 937701
+negative: 23706
 release_date: 2018-11-16
 genre:
   - Casual

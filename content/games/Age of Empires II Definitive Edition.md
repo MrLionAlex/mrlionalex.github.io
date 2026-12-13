@@ -1,6 +1,6 @@
 ---
 created: 2026-05-01 08:00
-updated:
+updated: 2026-12-13T05:18
 type: Game
 draft: true
 title: "Age of Empires II: Definitive Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.0
 last_played: 2026-05-01
-positive: 153815
-negative: 8084
+positive: 153850
+negative: 8081
 release_date: 2019-11-14
 genre:
   - Strategy
