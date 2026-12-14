@@ -1,6 +1,6 @@
 ---
 created: 2020-04-04 08:00
-updated:
+updated: 2026-12-14T04:29
 type: Game
 draft: true
 title: "Deus Ex: Mankind Divided™"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 4.6
 last_played: 2020-04-04
-positive: 23868
+positive: 23867
 negative: 7029
 release_date: 2016-08-23
 genre:

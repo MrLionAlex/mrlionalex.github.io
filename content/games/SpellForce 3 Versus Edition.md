@@ -1,6 +1,6 @@
 ﻿---
 created: 2024-08-04 08:00
-updated:
+updated: 2026-12-14T05:08
 type: Game
 draft: true
 title: "SpellForce 3: Versus Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 19.6
 last_played: 2024-08-04
-positive: 1132
-negative: 373
+positive: 1239
+negative: 406
 release_date: 2020-11-03
 genre:
   - RPG

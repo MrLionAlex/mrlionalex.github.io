@@ -1,6 +1,6 @@
 ---
 created: 2026-11-09 08:00
-updated: 2026-12-13T22:46
+updated: 2026-12-14T05:29
 draft: false
 title: Probably Stolen
 aliases:
@@ -8,8 +8,8 @@ category:
   - games
 playtime: 9.9
 last_played: 2026-11-09
-positive: 38054
-negative: 1886
+positive: 38197
+negative: 1890
 release_date: 2026-10-28
 genre:
   - Indie

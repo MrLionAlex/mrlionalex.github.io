@@ -1,6 +1,6 @@
 ﻿---
 created: 2023-01-07 08:00
-updated: 2026-12-12T06:25
+updated: 2026-12-14T04:29
 type: Game
 draft: true
 title: Besiege
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.4
 last_played: 2023-01-07
-positive: 45952
-negative: 2330
+positive: 45963
+negative: 2332
 release_date: 2020-02-18
 genre:
   - Indie

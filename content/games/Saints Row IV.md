@@ -1,6 +1,6 @@
 ---
 created: 2015-01-07 08:00
-updated: 2026-12-13T21:26
+updated: 2026-12-14T04:10
 type: Game
 draft: true
 title: Saints Row IV
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 20.4
 last_played: 2015-01-07
-positive: 50472
-negative: 7152
+positive: 50475
+negative: 7153
 release_date: 2013-08-22
 genre:
   - Action

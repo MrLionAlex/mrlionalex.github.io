@@ -1,6 +1,6 @@
 ---
 created: 2018-01-05 08:00
-updated: 2026-12-13T21:12
+updated: 2026-12-14T04:04
 type: Game
 draft: true
 title: "The Witcher 2: Assassins of Kings Enhanced Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.8
 last_played: 2018-01-05
-positive: 73233
-negative: 8438
+positive: 73245
+negative: 8442
 release_date: 2012-04-16
 genre:
   - Rpg

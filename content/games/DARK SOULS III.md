@@ -1,6 +1,6 @@
 ---
 created: 2020-12-30 08:00
-updated: 2026-12-12T06:06
+updated: 2026-12-14T04:32
 type: Game
 draft: false
 title: DARK SOULS III
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 49.8
 last_played: 2020-12-30
-positive: 265561
-negative: 15771
+positive: 265604
+negative: 15773
 release_date: 2016-04-11
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2023-07-25 08:00
-updated: 2026-12-13T22:07
+updated: 2026-12-14T04:51
 draft: false
 title: Contraband Police
 aliases:
@@ -8,7 +8,7 @@ category:
   - games
 playtime: 3.3
 last_played: 2023-07-25
-positive: 24084
+positive: 24090
 negative: 1259
 release_date: 2023-03-08
 genre:
