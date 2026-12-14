@@ -1,6 +1,6 @@
 ﻿---
 created: 2024-05-25 08:00
-updated: 2026-12-13T22:18
+updated: 2026-12-14T05:02
 type: Game
 draft: true
 title: Hades
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 15.3
 last_played: 2024-05-25
-positive: 283205
+positive: 283256
 negative: 5868
 release_date: 2020-09-17
 genre:

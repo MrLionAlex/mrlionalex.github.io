@@ -1,6 +1,6 @@
 ﻿---
 created: 2023-05-08 08:00
-updated: 2026-12-13T05:09
+updated: 2026-12-14T04:43
 type: Game
 draft: true
 title: We Were Here
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.9
 last_played: 2023-05-08
-positive: 30113
-negative: 3698
+positive: 30117
+negative: 3699
 release_date: 2017-02-03
 genre:
   - Action

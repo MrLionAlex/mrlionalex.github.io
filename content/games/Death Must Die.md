@@ -1,6 +1,6 @@
 ---
 created: 2026-10-20 08:00
-updated: 2026-12-13T22:33
+updated: 2026-12-14T05:17
 type: Game
 draft: true
 title: Death Must Die
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 41.8
 last_played: 2026-10-20
-positive: 18940
-negative: 2126
+positive: 18941
+negative: 2128
 release_date: 2023-11-14
 genre:
   - Action

@@ -1,6 +1,6 @@
 ﻿---
 created: 2018-07-28 08:00
-updated: 2026-12-13T05:04
+updated: 2026-12-14T04:38
 type: Game
 draft: true
 title: Kingdom Rush Frontiers
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 8.1
 last_played: 2018-07-28
-positive: 10238
+positive: 10243
 negative: 363
 release_date: 2016-07-25
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2015-11-22 08:00
-updated:
+updated: 2026-12-14T04:26
 type: Game
 draft: true
 title: The Expendabros
@@ -10,7 +10,7 @@ category:
 playtime: 0.5
 last_played: 2015-11-22
 positive: 17754
-negative: 505
+negative: 504
 release_date: 2014-08-05
 genre:
   - Action

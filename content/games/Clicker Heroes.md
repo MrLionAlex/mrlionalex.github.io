@@ -1,6 +1,6 @@
 ﻿---
 created: 2021-04-10 08:00
-updated: 2026-12-12T06:25
+updated: 2026-12-14T04:31
 type: Game
 draft: true
 title: Clicker Heroes
@@ -10,7 +10,7 @@ category:
 playtime: 11.9
 last_played: 2021-04-10
 positive: 55750
-negative: 6496
+negative: 6497
 release_date: 2015-05-13
 genre:
   - Adventure

@@ -1,6 +1,6 @@
 ﻿---
 created: 2012-12-01 08:00
-updated: 2026-12-13T04:14
+updated: 2026-12-14T04:08
 type: Game
 draft: true
 title: The Binding of Isaac
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.3
 last_played: 2012-12-01
-positive: 46710
-negative: 2748
+positive: 46714
+negative: 2747
 release_date: 2011-09-28
 genre:
   - Action

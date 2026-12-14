@@ -1,6 +1,6 @@
 ﻿---
 created: 2020-10-22 08:00
-updated: 2026-12-13T05:19
+updated: 2026-12-14T04:54
 type: Game
 draft: true
 title: Nova Drift
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 9.9
 last_played: 2020-10-22
-positive: 12519
+positive: 12520
 negative: 564
 release_date: 2024-08-12
 genre:

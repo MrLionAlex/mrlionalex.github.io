@@ -1,6 +1,6 @@
 ---
 created: 2023-04-28 08:00
-updated: 2026-12-13T21:30
+updated: 2026-12-14T04:14
 type: Game
 draft: true
 title: Age of Empires II (2013)
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 54.0
 last_played: 2023-04-28
-positive: 81509
+positive: 81513
 negative: 3553
 release_date: 2013-04-09
 genre:

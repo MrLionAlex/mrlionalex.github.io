@@ -1,6 +1,6 @@
 ---
 created: 2023-12-01 08:00
-updated:
+updated: 2026-12-14T04:23
 type: Game
 draft: true
 title: Stellaris
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 28.8
 last_played: 2023-12-01
-positive: 120237
-negative: 20720
+positive: 120235
+negative: 20772
 release_date: 2016-05-09
 genre:
   - Simulation

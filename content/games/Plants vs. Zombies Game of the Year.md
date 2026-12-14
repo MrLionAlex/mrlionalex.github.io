@@ -1,6 +1,6 @@
 ---
 created: 2017-08-20 08:00
-updated: 2026-12-13T21:09
+updated: 2026-12-14T04:01
 type: Game
 draft: true
 title: "Plants vs. Zombies: Game of the Year"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.7
 last_played: 2017-08-20
-positive: 142183
-negative: 3375
+positive: 142218
+negative: 3376
 release_date: 2009-05-05
 genre:
   - Strategy
