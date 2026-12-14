@@ -35,5 +35,5 @@ steamId: 335300
 
 ---
 ## Ссылки
-- [[DARK SOULS III]]
+- [[Dark Souls III]]
 - [[Sekiro Shadows Die Twice]]

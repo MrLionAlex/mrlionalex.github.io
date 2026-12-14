@@ -7,7 +7,7 @@ title: Deep Rock Galactic
 aliases:
 category:
   - games
-playtime: 68.0
+playtime: 68
 last_played: 2026-02-21
 positive: 299557
 negative: 8303
@@ -23,7 +23,7 @@ tags:
   - shooter
   - exploration
   - loot
-game_status: Ожидает
+game_status: Брошено
 rating: 6
 platform:
   - fullpc

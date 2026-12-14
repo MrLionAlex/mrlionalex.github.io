@@ -3,7 +3,7 @@ created: 2026-12-12 08:00
 updated: 2026-12-13T05:35
 type: Game
 draft: false
-title: "PlateUp!"
+title: PlateUp!
 aliases:
 category:
   - games
@@ -22,7 +22,7 @@ tags:
   - local_co-op
   - cute
   - funny
-game_status: Ожидает
+game_status: Играю
 rating: 6
 platform:
   - fullpc
