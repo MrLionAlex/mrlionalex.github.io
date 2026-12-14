@@ -1,6 +1,7 @@
 ﻿---
 created: 2026-09-26 08:00
 updated: 2026-12-14T04:00
+type: Game
 draft: true
 title: Dota 2
 aliases:

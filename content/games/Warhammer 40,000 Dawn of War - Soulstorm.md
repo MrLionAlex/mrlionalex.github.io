@@ -1,6 +1,7 @@
 ﻿---
 created: 2024-08-08 08:00
 updated: 2026-12-12T06:15
+type: Game
 draft: true
 title: "Warhammer 40,000: Dawn of War - Soulstorm"
 aliases:

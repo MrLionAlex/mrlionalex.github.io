@@ -1,6 +1,7 @@
 ---
 created: 2024-09-04 08:00
 updated: 2026-12-14T04:46
+type: Game
 draft: false
 title: Disco Elysium
 aliases:

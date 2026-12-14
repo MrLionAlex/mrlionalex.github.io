@@ -1,6 +1,7 @@
 ---
 created: 2023-01-06 08:00
 updated: 2026-12-13T21:35
+type: Game
 draft: false
 title: How to Survive
 aliases:

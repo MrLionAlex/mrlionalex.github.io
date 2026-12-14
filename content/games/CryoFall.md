@@ -1,6 +1,7 @@
 ---
 created: 2023-06-24 08:00
 updated: 2026-12-12T08:07
+type: Game
 draft: false
 title: CryoFall
 aliases:

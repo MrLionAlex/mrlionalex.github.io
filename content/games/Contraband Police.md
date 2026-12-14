@@ -1,6 +1,7 @@
 ---
 created: 2023-07-25 08:00
 updated: 2026-12-14T04:51
+type: Game
 draft: false
 title: Contraband Police
 aliases:

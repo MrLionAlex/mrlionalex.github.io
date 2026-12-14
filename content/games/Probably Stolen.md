@@ -1,6 +1,7 @@
 ---
 created: 2026-11-09 08:00
 updated: 2026-12-14T05:29
+type: Game
 draft: false
 title: Probably Stolen
 aliases:

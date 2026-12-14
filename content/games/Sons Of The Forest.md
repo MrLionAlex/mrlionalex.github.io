@@ -1,6 +1,7 @@
 ---
 created: 2026-11-06 08:00
 updated: 2026-12-14T05:06
+type: Game
 draft: false
 title: Sons Of The Forest
 aliases:

@@ -1,6 +1,7 @@
 ---
 created: 2025-06-18 08:00
 updated: 2026-12-12T03:50:19
+type: Game
 draft: false
 title: Crypt Custodian
 aliases:

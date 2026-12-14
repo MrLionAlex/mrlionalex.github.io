@@ -1,6 +1,7 @@
 ---
 created: 2026-05-18 08:00
 updated: 2026-12-13T05:33
+type: Game
 draft: false
 title: "KARMA: The Dark World"
 aliases:

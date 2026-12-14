@@ -1,6 +1,7 @@
 ---
 created: 2026-04-29 08:00
 updated: 2026-12-12T03:50:19
+type: Game
 draft: false
 title: The Lightkeeper
 aliases:

@@ -1,6 +1,7 @@
 ---
 created: 2024-09-21 08:00
 updated: 2026-12-12T03:50:19
+type: Game
 draft: true
 title: Anomaly Exit
 aliases:

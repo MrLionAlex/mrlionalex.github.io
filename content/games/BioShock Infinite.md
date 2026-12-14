@@ -1,6 +1,7 @@
 ---
 created: 2021-06-11 08:00
 updated: 2026-12-13T04:03
+type: Game
 draft: false
 title: BioShock Infinite
 aliases:

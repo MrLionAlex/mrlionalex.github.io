@@ -1,6 +1,7 @@
 ---
 created: 2025-04-05 08:00
 updated: 2026-12-14T05:06
+type: Game
 draft: false
 title: Against the Storm
 aliases:

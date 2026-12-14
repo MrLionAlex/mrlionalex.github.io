@@ -1,6 +1,7 @@
 ---
 created: 2026-12-11 08:00
 updated: 2026-12-12T05:59
+type: Game
 draft: false
 title: "Alien Shooter 2: Reloaded"
 aliases:

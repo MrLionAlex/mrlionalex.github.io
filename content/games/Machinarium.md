@@ -1,6 +1,7 @@
 ---
 created: 2023-03-19 08:00
 updated: 2026-12-14T04:05
+type: Game
 draft: false
 title: Machinarium
 aliases:

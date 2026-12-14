@@ -1,6 +1,7 @@
 ---
 created: 2025-05-04 08:00
 updated: 2026-12-14T04:07
+type: Game
 draft: false
 title: Alan Wake
 aliases:

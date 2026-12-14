@@ -1,6 +1,7 @@
 ---
 created: 2025-05-30 08:00
 updated: 2026-12-12T06:04
+type: Game
 draft: false
 title: Armello
 aliases:

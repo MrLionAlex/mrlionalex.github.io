@@ -1,6 +1,7 @@
 ---
 created: 2025-03-23 08:00
 updated: 2026-12-14T05:24
+type: Game
 draft: false
 title: A Game About Digging A Hole
 aliases:

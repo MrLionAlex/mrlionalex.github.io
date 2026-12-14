@@ -1,6 +1,7 @@
 ---
 created: 2017-06-26 08:00
 updated: 2026-12-12T06:06
+type: Game
 draft: true
 title: Fran Bow
 aliases:

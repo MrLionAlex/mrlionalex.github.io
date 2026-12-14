@@ -1,6 +1,7 @@
 ---
 created: 2024-04-28 08:00
 updated: 2026-12-12T08:08
+type: Game
 draft: false
 title: Cat Quest II
 aliases:

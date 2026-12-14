@@ -1,6 +1,7 @@
 ---
 created: 2025-08-03 08:00
 updated: 2026-12-13T04:33
+type: Game
 draft: false
 title: 7 Days to Die
 aliases:
