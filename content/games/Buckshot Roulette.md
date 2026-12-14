@@ -1,6 +1,7 @@
 ---
 created: 2024-11-27 08:00
 updated: 2026-12-14T05:20
+type: Game
 draft: false
 title: Buckshot Roulette
 aliases:

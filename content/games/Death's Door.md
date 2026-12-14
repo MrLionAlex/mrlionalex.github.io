@@ -1,6 +1,7 @@
 ---
 created: 2026-08-24 08:00
 updated: 2026-12-14T04:56
+type: Game
 draft: false
 title: Death's Door
 aliases:

@@ -1,6 +1,7 @@
 ---
 created: 2014-03-02 08:00
 updated: 2026-12-12T05:59
+type: Game
 draft: false
 title: Samorost 2
 aliases:

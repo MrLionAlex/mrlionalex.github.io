@@ -1,6 +1,7 @@
 ---
 created: 2026-09-22 08:00
 updated: 2026-12-14T05:10
+type: Game
 draft: false
 title: Lies of P
 aliases:

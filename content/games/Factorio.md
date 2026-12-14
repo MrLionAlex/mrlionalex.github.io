@@ -1,6 +1,7 @@
 ---
 created: 2026-07-24 08:00
 updated: 2026-12-13T05:01
+type: Game
 draft: false
 title: Factorio
 aliases:

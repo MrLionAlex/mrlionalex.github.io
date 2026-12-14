@@ -1,6 +1,7 @@
 ---
 created: 2026-08-05 08:00
 updated: 2026-12-14T04:51
+type: Game
 draft: false
 title: "A Plague Tale: Innocence"
 aliases:

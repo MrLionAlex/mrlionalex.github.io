@@ -1,6 +1,7 @@
 ---
 created: 2026-02-27 08:00
 updated: 2026-12-13T21:39
+type: Game
 draft: false
 title: Darkwood
 aliases:

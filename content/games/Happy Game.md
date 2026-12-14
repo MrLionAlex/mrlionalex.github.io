@@ -1,6 +1,7 @@
 ---
 created: 2026-01-25 08:00
 updated: 2026-12-12T08:09
+type: Game
 draft: false
 title: Happy Game
 aliases:

@@ -1,6 +1,7 @@
 ---
 created: 2026-09-10 08:00
 updated: 2026-12-13T22:43
+type: Game
 draft: false
 title: How to Fish
 aliases:

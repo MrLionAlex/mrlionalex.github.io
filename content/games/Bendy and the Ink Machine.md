@@ -1,6 +1,7 @@
 ---
 created: 2026-01-23 08:00
 updated: 2026-12-14T04:46
+type: Game
 draft: false
 title: Bendy and the Ink Machine
 aliases:
