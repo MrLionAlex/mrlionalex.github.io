@@ -3,7 +3,7 @@ created: 2020-12-30 08:00
 updated: 2026-12-14T04:32
 type: Game
 draft: false
-title: DARK SOULS III
+title: Dark Souls III
 aliases:
 category:
   - games

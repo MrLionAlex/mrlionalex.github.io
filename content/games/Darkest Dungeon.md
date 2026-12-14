@@ -23,7 +23,7 @@ tags:
   - difficult
   - turn-based
   - lovecraft
-game_status: Ожидает
+game_status: Играю
 rating: 6
 platform:
   - switch

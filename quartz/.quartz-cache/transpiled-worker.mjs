@@ -13257,13 +13257,15 @@ function parseMarker(node) {
     for (const k of keys) if (props[k] != null) return String(props[k]);
     return void 0;
   }, "get");
-  const type = get("dataType", "data-type") ?? "";
+  const type = get("Type", "type") ?? "";
   if (!type) return null;
   return {
     type,
-    folder: get("dataFolder", "data-folder") || void 0,
-    order: get("dataOrder", "data-order") || void 0,
-    limit: Number(get("dataLimit", "data-limit") ?? 10)
+    folder: get("folder") || void 0,
+    filter: get("filter") || void 0,
+    filterValue: get("filterValue", "filter-value") || void 0,
+    order: get("order") || void 0,
+    limit: Number(get("limit") ?? 10)
   };
 }
 __name(parseMarker, "parseMarker");
@@ -13330,13 +13332,15 @@ var CarouselSections = /* @__PURE__ */ __name(({ tree, allFiles, fileData }) => 
     const orderField = s.order ?? "";
     const items = allFiles.filter(
       (f) => f.slug?.startsWith(`${folder}/`) && f.frontmatter?.type === s.type
+    ).filter(
+      (f) => f.frontmatter?.[s.filter] === s.filterValue
     ).sort((a, b) => {
       const da = Date.parse(String(a.frontmatter?.[orderField] ?? ""));
       const db = Date.parse(String(b.frontmatter?.[orderField] ?? ""));
       const va = Number.isNaN(da) ? -Infinity : da;
       const vb = Number.isNaN(db) ? -Infinity : db;
       return vb - va;
-    }).slice(0, s.limit ?? 10);
+    }).slice(0, s.limit);
     if (items.length === 0) return null;
     const linkTarget = s.link ?? `${folder}/index`;
     return /* @__PURE__ */ React.createElement("section", { class: "carousel-section", "data-type": s.type }, /* @__PURE__ */ React.createElement("h2", null, /* @__PURE__ */ React.createElement("a", { href: isAbsolute(linkTarget) ? linkTarget : resolveRelative(fileData.slug, linkTarget) }, s.title)), /* @__PURE__ */ React.createElement("div", { class: "carousel-track" }, items.map((g) => renderGameCard(g, fileData.slug))), /* @__PURE__ */ React.createElement("hr", { class: "carousel-divider" }));

@@ -22,6 +22,8 @@ const ICON_KEYS: Record<string, string> = {
 type Section = {
     type: string
     folder?: string
+    filter?: string
+    filterValue?: string
     order?: string
     limit?: number
     title: string
@@ -34,19 +36,21 @@ function parseMarker(node: Element): Partial<Section> | null {
     if (!cls.includes("carousel-marker")) return null
 
     const props = node.properties ?? {}
-    // hast нормализует data-* в camelCase
+    // hast нормализует в camelCase
     const get = (...keys: string[]) => {
         for (const k of keys) if (props[k] != null) return String(props[k])
         return undefined
     }
-    const type = get("dataType", "data-type") ?? ""
+    const type = get("Type", "type") ?? ""
     if (!type) return null
 
     return {
         type,
-        folder: get("dataFolder", "data-folder") || undefined,
-        order: get("dataOrder", "data-order") || undefined,
-        limit: Number(get("dataLimit", "data-limit") ?? 10),
+        folder: get("folder") || undefined,
+        filter: get("filter") || undefined,
+        filterValue: get("filterValue","filter-value") || undefined,
+        order: get("order") || undefined,
+        limit: Number(get("limit") ?? 10),
     }
 }
 
@@ -148,7 +152,11 @@ const CarouselSections: QuartzComponent = ({ tree, allFiles, fileData }: QuartzC
                     .filter(
                         (f) =>
                             f.slug?.startsWith(`${folder}/`) &&
-                            f.frontmatter?.type === s.type,
+                            f.frontmatter?.type === s.type
+                    )
+                    .filter(
+                        (f) => 
+                            f.frontmatter?.[s.filter] === s.filterValue
                     )
                     .sort((a, b) => {
                         const da = Date.parse(String(a.frontmatter?.[orderField] ?? ""))
@@ -157,7 +165,7 @@ const CarouselSections: QuartzComponent = ({ tree, allFiles, fileData }: QuartzC
                         const vb = Number.isNaN(db) ? -Infinity : db
                         return vb - va
                     })
-                    .slice(0, s.limit ?? 10)
+                    .slice(0, s.limit)
 
                 if (items.length === 0) return null
 

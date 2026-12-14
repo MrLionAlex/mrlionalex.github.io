@@ -38,4 +38,4 @@ steamId: 814380
 ---
 ## Ссылки
 - [[DARK SOULS II Scholar of the First Sin]]
-- [[DARK SOULS III]]
+- [[Dark Souls III]]
