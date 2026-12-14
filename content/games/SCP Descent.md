@@ -17,7 +17,6 @@ genre:
 tags:
   - horror
   - puzzle
-  - atmospheric
 game_status: Пройдено
 rating: 3
 platform:

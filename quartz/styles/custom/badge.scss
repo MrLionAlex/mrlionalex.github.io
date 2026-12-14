@@ -29,6 +29,7 @@
 .badge-controller { -webkit-mask-image: url("/static/icons/controller.svg"); mask-image: url("/static/icons/controller.svg"); }
 .badge-switch { -webkit-mask-image: url("/static/icons/switch.svg"); mask-image: url("/static/icons/switch.svg");
     background-color: var(--aurora-red);
+    height: 1.4em;
 }
 .badge-pad { -webkit-mask-image: url("/static/icons/pad.svg"); mask-image: url("/static/icons/pad.svg"); }
 .badge-tv { -webkit-mask-image: url("/static/icons/tv.svg"); mask-image: url("/static/icons/tv.svg"); }

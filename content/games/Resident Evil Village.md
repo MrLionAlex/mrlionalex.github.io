@@ -20,7 +20,6 @@ tags:
   - survival_horror
   - gore
   - puzzle
-  - atmospheric
   - remake
 game_status: Пройдено
 rating: 6
