@@ -1,6 +1,6 @@
 ---
 created: 2019-06-12 08:00
-updated: 2026-12-13T21:12
+updated: 2026-12-14T22:53
 type: Game
 draft: false
 title: "S.T.A.L.K.E.R.: Clear Sky"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 1.9
 last_played: 2019-06-12
-positive: 15170
+positive: 15173
 negative: 2552
 release_date: 2008-09-15
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2025-05-10 08:00
-updated: 2026-12-12T06:04
+updated: 2026-12-14T22:48
 type: Game
 draft: false
 title: Cuphead
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.9
 last_played: 2025-05-10
-positive: 195068
-negative: 7582
+positive: 195125
+negative: 7583
 release_date: 2017-09-29
 genre:
   - Action

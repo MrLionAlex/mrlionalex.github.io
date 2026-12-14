@@ -1,6 +1,6 @@
 ---
 created: 2026-11-02 08:00
-updated:
+updated: 2026-12-14T22:52
 type: Game
 draft: false
 title: "Onimusha: Way of the Sword"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 16
 last_played: 2026-11-02
-positive: 59085
-negative: 1073
+positive: 0
+negative: 0
 release_date: 2026-09-04
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2026-11-19 08:00
-updated:
+updated: 2026-12-14T22:54
 type: Game
 draft: false
 title: Underkeep
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 19
 last_played: 2026-11-19
-positive: 1177
-negative: 114
+positive: 1660
+negative: 155
 release_date: 2026-11-05
 genre:
   - Adventure
