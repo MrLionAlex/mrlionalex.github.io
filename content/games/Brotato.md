@@ -20,6 +20,7 @@ tags:
   - bullet_hell
   - arena_shooter
   - rogue-like
+  - replay
 game_status: Брошено
 rating: 5
 platform:

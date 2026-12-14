@@ -28,10 +28,11 @@ tags:
 game_status: Брошено
 rating: 6
 platform:
+  - switch
   - tv
   - pc
   - controller
-  - switch
+
 cover: /static/games/covers/367520.jpg
 steamId: 367520
 ---
