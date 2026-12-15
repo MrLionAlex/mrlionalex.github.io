@@ -403,7 +403,4 @@ function setupMobileExplorerTouchScroll() {
   })
 }
 
-// ВРЕМЕННЫЙ ТЕСТ НАТИВНОГО touch-scroll: не вызываем ручной JS-слой, чтобы проверить,
-// крутится ли .explorer-content нативно при текущем position:absolute. Код функции
-// сохранён — вернём эту строку, если натив не сработает.
-// document.addEventListener("nav", setupMobileExplorerTouchScroll)
+document.addEventListener("nav", setupMobileExplorerTouchScroll)
