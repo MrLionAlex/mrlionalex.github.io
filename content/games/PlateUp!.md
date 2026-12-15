@@ -1,6 +1,6 @@
 ---
 created: 2026-12-12 08:00
-updated: 2026-12-14T22:52
+updated: 2026-12-15T04:22
 type: Game
 draft: false
 title: PlateUp!
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 22.6
 last_played: 2026-12-12
-positive: 18478
+positive: 18482
 negative: 1086
 release_date: 2022-08-04
 genre:
