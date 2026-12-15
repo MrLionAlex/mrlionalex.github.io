@@ -49,7 +49,8 @@
   @media all and ($mobile) {
     order: -1;
     height: initial;
-    // EC теперь in-flow внутри .explorer — overflow:hidden обрезал бы его по высоте.
+    // было overflow:hidden — обрезал бы in-flow .explorer-content (width 100vw).
+    // Колонку гамбургера держит flex, а не overflow.
     overflow: visible;
     flex-shrink: 0;
     align-self: flex-start;
@@ -217,60 +218,67 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
 
 .explorer {
   @media all and ($mobile) {
-    // ── Переписанный выезжающий проводник (нативный touch-scroll + уезд под полосу) ──
-    // Корень проблемы: .explorer-content был position:absolute/fixed — вынесен из потока,
-    // и Chromium на Android не давал ему нативный touch-scroll. Решение: сделать EC
-    // ОБЫЧНЫМ in-flow скролл-контейнером (position:static, overflow-y:auto). Тогда это
-    // стандартный прокручиваемый блок → палец крутит его нативно, без JS.
+    // ── Переписанный выезжающий проводник (нативный touch-scroll) ─────────────
+    // Раньше .explorer-content был position:absolute внутри узкого .explorer
+    // (flex 0 0 34px). Абсолютно спозиционированный scroll-контейнер без
+    // позиционированного родителя не получает нативный touch-scroll на Chromium/
+    // Android — палец его не крутил. Поэтому был написан ручной JS touch-scroll.
     //
-    // Раскрытие/закрытие — аккордеон по высоте (max-height), а не выезд через translateX:
-    //   • открыт  → max-height растёт, EC в потоке, скроллится нативно; при прокрутке
-    //     страницы уезжает под верхнюю sticky-полосу как весь контент.
-    //   • закрыт  → max-height схлопывается в 0 (overflow:hidden), остаётся гамбургер.
+    // Теперь .explorer-content становится ОБЫЧНЫМ in-flow скролл-контейнером
+    // (position:static, overflow-y:auto) — тогда натив работает как положено.
+    // А выезжающую анимацию меню переносим на обёртку .left.sidebar: именно она
+    // занимает экран и уезжает влево при закрытии. Гамбургер (.explorer) остаётся
+    // видимым над оверлеем (z-index).
     position: relative;
+    z-index: 102;
 
     &.collapsed {
-      flex: 0 0 auto;
+      flex: 0 0 34px;
 
+      // Закрыто: EC уезжает за левый край (анимация выезда), гамбургер виден.
       & > .explorer-content {
-        max-height: 0;
-        padding-top: 0;
-        padding-bottom: 0;
-        border: none;
-        overflow: hidden;
+        transform: translateX(-100vw);
+        visibility: hidden;
       }
     }
 
     &:not(.collapsed) {
-      flex: 0 0 auto;
+      flex: 0 0 34px;
 
+      // Открыто: EC на месте, виден.
       & > .explorer-content {
-        max-height: calc(100dvh - 6rem);
-        overflow-y: auto;
+        transform: translateX(0);
+        visibility: visible;
       }
     }
 
     .explorer-content {
       box-sizing: border-box;
       z-index: 100;
-      // in-flow скролл-контейнер — нативный touch-scroll (не absolute/fixed!).
+      // in-flow скролл-контейнер (не absolute!) — нативный touch-scroll.
       position: static;
       margin-top: 0;
       background-color: var(--light);
-      width: 100vw;
       max-width: 100vw;
+      width: 100vw;
       // Прокрутка списка пальцем (нативная).
       overflow-x: hidden;
       overflow-y: auto;
       overscroll-behavior: contain;
       -webkit-overflow-scrolling: touch;
       padding: 4rem 0 2rem 0;
-      // Плавное раскрытие/схлопывание аккордеона.
-      transition: max-height 300ms ease, padding 300ms ease;
+      height: 100dvh;
+      max-height: 100dvh;
+      transition:
+        transform 200ms ease,
+        visibility 200ms ease;
     }
 
-    // На мобильном grid + visibility:collapse у .folder-outer схлопывают высоту —
-    // возвращаем блочную раскладку, свёртку папки задаём через max-height вложенного <ul>.
+    // На мобильном grid + visibility:collapse у .folder-outer схлопывают высоту,
+    // из-за чего scrollHeight=.explorer-content не растёт и скроллить нечего.
+    // Возвращаем естественную блочную раскладку (display:block) — высота реальная,
+    // а свёртку папки задаём через max-height вложенного <ul>, чтобы и скролл работал,
+    // и папки снова схлопывались.
     .explorer-content .folder-outer {
       display: block;
       visibility: visible;
@@ -286,7 +294,9 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       max-height: none;
     }
 
-    // base.scss жмёт корневой ul.overflow в max-height:100% — снимаем, чтобы список рос.
+    // Глобальный base.scss жмёт корневой ul.overflow в max-height:100% (для TOC/Backlinks).
+    // На мобильном это прижимает список к высоте .explorer-content и переполнения нет —
+    // скроллить нечего. Снимаем ограничение, чтобы список рос до полной высоты.
     .explorer-content > ul.overflow {
       max-height: none;
       overflow-y: visible;
@@ -307,7 +317,8 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       }
     }
 
-    // Длинное название не влезает — обрезаем переполнение по ширине меню.
+    // Длинное название не влезает в одну строку и при закрытии проводника
+    // выглядывает «последний символ». Обрезаем переполнение по ширине меню.
     .explorer-content a,
     .explorer-content li {
       overflow-wrap: break-word;
