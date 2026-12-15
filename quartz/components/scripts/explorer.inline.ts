@@ -312,8 +312,6 @@ function setupMobileExplorerTouchScroll() {
 
   let startY = 0
   let startScrollTop = 0
-  let lastY = 0
-  let lastTime = 0
   // сглаженная скорость по нескольким последним кадрам (px/ms)
   const samples: { y: number; t: number }[] = []
   let velocity = 0
@@ -327,11 +325,11 @@ function setupMobileExplorerTouchScroll() {
     }
   }
 
-  // сглаженная скорость за ~последние 100мс движения — как у нативного momentum,
-  // а не мгновенная дельта (она шумит и даёт резкий старт)
+  // сглаженная скорость за ~последние 150мс движения — как у нативного momentum,
+  // а не мгновенная дельта (она шумит и даёт резкий старт + подёргивания)
   const updateVelocity = (y: number, t: number) => {
     samples.push({ y, t })
-    while (samples.length && t - samples[0].t > 100) samples.shift()
+    while (samples.length && t - samples[0].t > 150) samples.shift()
     if (samples.length >= 2) {
       const first = samples[0]
       const last = samples[samples.length - 1]
@@ -347,7 +345,6 @@ function setupMobileExplorerTouchScroll() {
       stopInertia() // гасим инерцию, если палец коснулся во время докатывания
       const t = e.touches[0]
       startY = t.clientY
-      lastY = t.clientY
       startScrollTop = ec.scrollTop
       samples.length = 0
       velocity = 0
@@ -362,7 +359,6 @@ function setupMobileExplorerTouchScroll() {
       if (!dragging || e.touches.length !== 1) return
       const t = e.touches[0]
       updateVelocity(t.clientY, performance.now())
-      lastY = t.clientY
 
       const delta = startY - t.clientY // вверх палец → delta>0 → scrollTop растёт
       ec.scrollTop = startScrollTop + delta
@@ -375,14 +371,14 @@ function setupMobileExplorerTouchScroll() {
     (e: TouchEvent) => {
       dragging = false
       const maxScroll = ec.scrollHeight - ec.clientHeight
-      // нативный momentum: затухание ~0.99, старт от сглаженной скорости
+      // нативный momentum: старт от сглаженной скорости, плавное затухание
       if (Math.abs(velocity) > 0.1 && ec.scrollTop < maxScroll) {
-        let v = velocity * 15 // px/ms → px за кадр (~16мс), как у нативного scroll
+        let v = velocity * 12 // px/ms → px за кадр (~16мс); меньше множитель = меньше gap
         const friction = 0.99 // плавное затухание, как у браузера
         const step = () => {
           ec.scrollTop += -v // velocity>0 (палец вверх) → scrollTop растёт
           v *= friction
-          if (Math.abs(v) < 0.25 || ec.scrollTop <= 0 || ec.scrollTop >= maxScroll) {
+          if (Math.abs(v) < 0.15 || ec.scrollTop <= 0 || ec.scrollTop >= maxScroll) {
             inertiaRaf = undefined
             return
           }
