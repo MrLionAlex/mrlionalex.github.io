@@ -261,14 +261,22 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
 
     // На мобильном grid + visibility:collapse у .folder-outer схлопывают высоту,
     // из-за чего scrollHeight=.explorer-content не растёт и скроллить нечего.
-    // Возвращаем естественную блочную раскладку — высота становится реальной.
+    // Возвращаем естественную блочную раскладку (display:block) — высота реальная,
+    // а свёртку папки задаём через max-height вложенного <ul>, чтобы и скролл работал,
+    // и папки снова схлопывались.
     .explorer-content .folder-outer {
       display: block;
       visibility: visible;
     }
 
     .explorer-content .folder-outer > ul {
-      overflow: visible;
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 0.3s ease-in-out;
+    }
+
+    .explorer-content .folder-outer.open > ul {
+      max-height: none;
     }
 
     .mobile-explorer {
