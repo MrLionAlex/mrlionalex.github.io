@@ -403,5 +403,4 @@ function setupMobileExplorerTouchScroll() {
   })
 }
 
-// ТЕСТ: отключён, чтобы проверить чистый натив при position:fixed.
-// document.addEventListener("nav", setupMobileExplorerTouchScroll)
+document.addEventListener("nav", setupMobileExplorerTouchScroll)
