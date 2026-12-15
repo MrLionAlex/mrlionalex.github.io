@@ -266,7 +266,8 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       overflow-y: auto;
       overscroll-behavior: contain;
       -webkit-overflow-scrolling: touch;
-      padding: 4rem 0 2rem 0;
+      // Отступ сверху под sticky-полосу (заголовок+гамбургер), а не 4rem пустого серого.
+      padding: 1.5rem 0 2rem 0;
       height: 100dvh;
       max-height: 100dvh;
       transition:
