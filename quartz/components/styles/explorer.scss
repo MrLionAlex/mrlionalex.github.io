@@ -259,6 +259,18 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       visibility: hidden;
     }
 
+    // На мобильном grid + visibility:collapse у .folder-outer схлопывают высоту,
+    // из-за чего scrollHeight=.explorer-content не растёт и скроллить нечего.
+    // Возвращаем естественную блочную раскладку — высота становится реальной.
+    .explorer-content .folder-outer {
+      display: block;
+      visibility: visible;
+    }
+
+    .explorer-content .folder-outer > ul {
+      overflow: visible;
+    }
+
     .mobile-explorer {
       margin: 0;
       padding: 5px;
