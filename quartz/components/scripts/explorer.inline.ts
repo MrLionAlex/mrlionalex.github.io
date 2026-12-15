@@ -376,7 +376,10 @@ function setupMobileExplorerTouchScroll() {
       const maxScroll = ec.scrollHeight - ec.clientHeight
       // нативный momentum: старт от сглаженной скорости, плавное затухание.
       // множитель 7 — «тяжёлый» вязкий докат
-      if (Math.abs(velocity) > 0.1 && ec.scrollTop < maxScroll) {
+      // порог 0.4 px/ms: инерция включается только при реально резком свайпе, а не
+      // при медленном движении (иначе лёгкий сдвиг triggering momentum → «сдвигаю
+      // больше, чем двигал палец»)
+      if (Math.abs(velocity) > 0.4 && ec.scrollTop < maxScroll) {
         let v = velocity * 6 // px/ms → px за кадр (~16мс); меньше = тяжелее/вязче
         const friction = 0.997 // ещё вязче затухание — докат дольше катится
         // накопитель дробной части: браузер округляет scrollTop до целого, и потеря
