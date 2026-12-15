@@ -310,8 +310,13 @@ function setupMobileExplorerTouchScroll() {
   const ec = document.querySelector<HTMLElement>(".explorer-content")
   if (!ec) return
 
-  let lastY = 0 // Y последней применённой точки (для дельты от текущего, а не от старта)
-  // сглаженная скорость по нескольким последним кадрам (px/ms)
+  // Защита от дублей при клиент-side навигации: .explorer-content не пересоздаётся,
+  // поэтому без этого флага каждый nav вешал бы ещё по одному набору слушателей на
+  // тот же элемент → scrollTop суммировался (движение скачило больше, чем двигал палец).
+  if (ec.dataset.touchScroll) return
+  ec.dataset.touchScroll = "true"
+
+  let lastY = 0 // Y последней применённой точки (дельта от текущего, а не от старта)
   const samples: { y: number; t: number }[] = []
   let velocity = 0
   let dragging = false
@@ -324,8 +329,7 @@ function setupMobileExplorerTouchScroll() {
     }
   }
 
-  // сглаженная скорость за ~последние 150мс движения — как у нативного momentum,
-  // а не мгновенная дельта (она шумит и даёт резкий старт + подёргивания)
+  // сглаженная скорость за ~последние 150мс движения — как у нативного momentum
   const updateVelocity = (y: number, t: number) => {
     samples.push({ y, t })
     while (samples.length && t - samples[0].t > 150) samples.shift()
@@ -337,70 +341,66 @@ function setupMobileExplorerTouchScroll() {
     }
   }
 
-  ec.addEventListener(
-    "touchstart",
-    (e: TouchEvent) => {
-      if (e.touches.length !== 1) return
-      stopInertia() // гасим инерцию, если палец коснулся во время докатывания
-      const t = e.touches[0]
-      lastY = t.clientY
-      samples.length = 0
-      velocity = 0
-      dragging = true
-    },
-    { passive: true },
-  )
+  const onTouchStart = (e: TouchEvent) => {
+    if (e.touches.length !== 1) return
+    stopInertia() // гасим инерцию, если палец коснулся во время докатывания
+    const t = e.touches[0]
+    lastY = t.clientY
+    samples.length = 0
+    velocity = 0
+    dragging = true
+  }
 
-  ec.addEventListener(
-    "touchmove",
-    (e: TouchEvent) => {
-      if (!dragging || e.touches.length !== 1) return
-      const t = e.touches[0]
-      updateVelocity(t.clientY, performance.now())
+  const onTouchMove = (e: TouchEvent) => {
+    if (!dragging || e.touches.length !== 1) return
+    const t = e.touches[0]
+    updateVelocity(t.clientY, performance.now())
 
-      // дельта от ПОСЛЕДНЕЙ применённой точки, а не от стартовой. Иначе первые
-      // миллисекунды движения гасятся порогом и возникало ощущение паузы в начале.
-      const step = lastY - t.clientY // вверх палец → step>0 → scrollTop растёт
-      if (Math.abs(step) < 0.5) return // микро-дрейф на месте — не трогаем
+    // дельта от ПОСЛЕДНЕЙ применённой точки — начало движение мгновенное (без паузы)
+    const step = lastY - t.clientY // вверх палец → step>0 → scrollTop растёт
+    if (Math.abs(step) < 0.5) return // микро-дрейф на месте — не трогаем
 
-      ec.scrollTop += step // прикладываем сразу от текущего места — начало мгновенное
-      lastY = t.clientY
-    },
-    { passive: true },
-  )
+    ec.scrollTop += step // прикладываем сразу от текущего места
+    lastY = t.clientY
+  }
 
-  ec.addEventListener(
-    "touchend",
-    (e: TouchEvent) => {
-      dragging = false
-      const maxScroll = ec.scrollHeight - ec.clientHeight
-      // нативный momentum: старт от сглаженной скорости, плавное затухание.
-      // множитель 7 — «тяжёлый» вязкий докат
-      // порог 0.4 px/ms: инерция включается только при реально резком свайпе, а не
-      // при медленном движении (иначе лёгкий сдвиг triggering momentum → «сдвигаю
-      // больше, чем двигал палец»)
-      if (Math.abs(velocity) > 0.4 && ec.scrollTop < maxScroll) {
-        let v = velocity * 6 // px/ms → px за кадр (~16мс); меньше = тяжелее/вязче
-        const friction = 0.997 // ещё вязче затухание — докат дольше катится
-        // накопитель дробной части: браузер округляет scrollTop до целого, и потеря
-        // дробей между кадрами давала редкие микро-подёргивания — копим остаток
-        let carry = 0
-        const step2 = () => {
-          const move = -v
-          ec.scrollTop += move + carry // добавляем накопленный остаток
-          carry = (move + carry) % 1 // сохраняем дробную часть на следующий кадр
-          v *= friction
-          if (Math.abs(v) < 0.15 || ec.scrollTop <= 0 || ec.scrollTop >= maxScroll) {
-            inertiaRaf = undefined
-            return
-          }
-          inertiaRaf = requestAnimationFrame(step2)
+  const onTouchEnd = () => {
+    dragging = false
+    const maxScroll = ec.scrollHeight - ec.clientHeight
+    // momentum только при реально резком свайпе (порог 0.4 px/ms), не при медленном
+    if (Math.abs(velocity) > 0.4 && ec.scrollTop < maxScroll) {
+      let v = velocity * 6 // px/ms → px за кадр (~16мс); меньше = вязче
+      const friction = 0.997 // плавное затухание — докат дольше катится
+      // накопитель дробной части против микро-подёргиваний от округления scrollTop
+      let carry = 0
+      const step2 = () => {
+        const move = -v
+        ec.scrollTop += move + carry
+        carry = (move + carry) % 1
+        v *= friction
+        if (Math.abs(v) < 0.15 || ec.scrollTop <= 0 || ec.scrollTop >= maxScroll) {
+          inertiaRaf = undefined
+          return
         }
         inertiaRaf = requestAnimationFrame(step2)
       }
-    },
-    { passive: true },
-  )
+      inertiaRaf = requestAnimationFrame(step2)
+    }
+  }
+
+  ec.addEventListener("touchstart", onTouchStart, { passive: true })
+  ec.addEventListener("touchmove", onTouchMove, { passive: true })
+  ec.addEventListener("touchend", onTouchEnd, { passive: true })
+
+  // отписываемся перед следующей навигацией (иначе при client-side nav на тот же
+  // элемент слушатели копились → scrollTop суммировался)
+  window.addCleanup(() => {
+    stopInertia()
+    ec.removeEventListener("touchstart", onTouchStart)
+    ec.removeEventListener("touchmove", onTouchMove)
+    ec.removeEventListener("touchend", onTouchEnd)
+    delete ec.dataset.touchScroll
+  })
 }
 
 document.addEventListener("nav", setupMobileExplorerTouchScroll)
