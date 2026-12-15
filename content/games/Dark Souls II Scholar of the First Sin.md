@@ -3,7 +3,7 @@ created: 2020-12-07 08:00
 updated: 2026-12-13T21:45
 type: Game
 draft: false
-title: "DARK SOULS II: Scholar of the First Sin"
+title: "Dark Souls II: Scholar of the First Sin"
 aliases:
 category:
   - games
@@ -31,7 +31,7 @@ cover: /static/games/covers/335300.jpg
 steamId: 335300
 ---
 ## Описание
-**DARK SOULS II: Scholar of the First Sin** выводит свойственные серии мрачность и увлекательный процесс игры на новый уровень. Путешествуйте, сражайтесь с врагами, преодолевайте опасности и испытания.
+**Dark Souls II: Scholar of the First Sin** выводит свойственные серии мрачность и увлекательный процесс игры на новый уровень. Путешествуйте, сражайтесь с врагами, преодолевайте опасности и испытания.
 
 ---
 ## Ссылки
