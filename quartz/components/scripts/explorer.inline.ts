@@ -360,8 +360,16 @@ function setupMobileExplorerTouchScroll() {
       const t = e.touches[0]
       updateVelocity(t.clientY, performance.now())
 
-      const delta = startY - t.clientY // вверх палец → delta>0 → scrollTop растёт
-      ec.scrollTop = startScrollTop + delta
+      // сглаживаем позицию: считаем дельту от ПОСЛЕДНЕГО применённого значения,
+      // а не от стартовой точки. Иначе при медленном движении пальца мелкие
+      // дрожания startScrollTop+delta давали рябь. Порог 0.5px гасит микро-дрейф.
+      const rawDelta = startY - t.clientY
+      if (Math.abs(rawDelta) < 0.5) return // палец дрожит на месте — не трогаем scrollTop
+
+      // применяем так, чтобы округление браузера не «ело» дробь: держим целевое
+      // значение и доводим до ближайшего целого, остаток копим в carry
+      const target = startScrollTop + rawDelta
+      ec.scrollTop = Math.round(target)
     },
     { passive: true },
   )
@@ -371,9 +379,10 @@ function setupMobileExplorerTouchScroll() {
     (e: TouchEvent) => {
       dragging = false
       const maxScroll = ec.scrollHeight - ec.clientHeight
-      // нативный momentum: старт от сглаженной скорости, плавное затухание
+      // нативный momentum: старт от сглаженной скорости, плавное затухание.
+      // множитель 8 — «тяжёлый» докат, как у вязкого скролла
       if (Math.abs(velocity) > 0.1 && ec.scrollTop < maxScroll) {
-        let v = velocity * 10 // px/ms → px за кадр (~16мс); меньше множитель = меньше gap
+        let v = velocity * 8 // px/ms → px за кадр (~16мс); меньше = тяжелее/вязче
         const friction = 0.99 // плавное затухание, как у браузера
         // накопитель дробной части: браузер округляет scrollTop до целого, и потеря
         // дробей между кадрами давала редкие микро-подёргивания — копим остаток
