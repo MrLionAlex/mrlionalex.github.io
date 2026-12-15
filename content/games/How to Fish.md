@@ -21,7 +21,7 @@ tags:
   - fishing
   - shooter
 game_status: Пройдено
-rating: 5
+rating: 6
 platform:
   - fullpc
   - kb

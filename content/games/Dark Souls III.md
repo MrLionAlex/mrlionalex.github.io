@@ -24,7 +24,7 @@ tags:
   - story
   - lore
 game_status: Ожидает
-rating: 6
+rating:
 platform:
   - fullpc
   - controller
@@ -32,9 +32,9 @@ cover: /static/games/covers/374320.jpg
 steamId: 374320
 ---
 ## Описание
-Dark Souls продолжит испытывать игроков на прочность в новой главе знаменитой серии, собравшей множество наград и определившей лицо жанра. Соберитесь с духом и погрузитесь во тьму!
+**Dark Souls III** продолжит испытывать игроков на прочность в новой главе знаменитой серии, собравшей множество наград и определившей лицо жанра. Соберитесь с духом и погрузитесь во тьму!
 
 ---
 ## Ссылки
-- [[DARK SOULS II Scholar of the First Sin]]
+- [[Dark Souls II Scholar of the First Sin]]
 - [[Sekiro Shadows Die Twice]]

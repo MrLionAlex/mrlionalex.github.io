@@ -20,6 +20,6 @@ draft: false
 [[games/index|Последние Игры]]
 </div>
 
-<div class="carousel-marker" type="Game" folder="games" filter="game_status" filter-value="Ожидает" limit="10">
+<div class="carousel-marker" type="Game" folder="games" filter="game_status" filter-value="Ожидает" order="created" limit="10">
 [[games/index|Ожидают]]
 </div>

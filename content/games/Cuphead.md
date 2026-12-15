@@ -25,7 +25,7 @@ tags:
   - indie
   - hand-drawn
 game_status: Ожидает
-rating: 6
+rating:
 platform:
   - tv
   - pc

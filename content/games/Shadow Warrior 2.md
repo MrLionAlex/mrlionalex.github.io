@@ -7,7 +7,7 @@ title: Shadow Warrior 2
 aliases:
 category:
   - games
-playtime: 4.0
+playtime: 4
 last_played: 2024-08-05
 positive: 21103
 negative: 3111
@@ -23,7 +23,7 @@ tags:
   - ninja
   - shooter
 game_status: Брошено
-rating: 4
+rating: 3
 platform:
   - fullpc
   - kb
