@@ -279,6 +279,19 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       max-height: none;
     }
 
+    // Глобальный base.scss жмёт корневой ul.overflow в max-height:100% (для TOC/Backlinks).
+    // На мобильном это прижимает список к высоте .explorer-content и переполнения нет —
+    // скроллить нечего. Снимаем ограничение, чтобы список рос до полной высоты.
+    .explorer-content > ul.overflow {
+      max-height: none;
+      overflow-y: visible;
+    }
+
+    div:has(> .overflow) {
+      max-height: none;
+      overflow-y: visible;
+    }
+
     .mobile-explorer {
       margin: 0;
       padding: 5px;
