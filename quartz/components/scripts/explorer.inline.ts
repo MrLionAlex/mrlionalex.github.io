@@ -310,8 +310,7 @@ function setupMobileExplorerTouchScroll() {
   const ec = document.querySelector<HTMLElement>(".explorer-content")
   if (!ec) return
 
-  let startY = 0
-  let startScrollTop = 0
+  let lastY = 0 // Y последней применённой точки (для дельты от текущего, а не от старта)
   // сглаженная скорость по нескольким последним кадрам (px/ms)
   const samples: { y: number; t: number }[] = []
   let velocity = 0
@@ -344,8 +343,7 @@ function setupMobileExplorerTouchScroll() {
       if (e.touches.length !== 1) return
       stopInertia() // гасим инерцию, если палец коснулся во время докатывания
       const t = e.touches[0]
-      startY = t.clientY
-      startScrollTop = ec.scrollTop
+      lastY = t.clientY
       samples.length = 0
       velocity = 0
       dragging = true
@@ -360,16 +358,13 @@ function setupMobileExplorerTouchScroll() {
       const t = e.touches[0]
       updateVelocity(t.clientY, performance.now())
 
-      // сглаживаем позицию: считаем дельту от ПОСЛЕДНЕГО применённого значения,
-      // а не от стартовой точки. Иначе при медленном движении пальца мелкие
-      // дрожания startScrollTop+delta давали рябь. Порог 0.5px гасит микро-дрейф.
-      const rawDelta = startY - t.clientY
-      if (Math.abs(rawDelta) < 0.5) return // палец дрожит на месте — не трогаем scrollTop
+      // дельта от ПОСЛЕДНЕЙ применённой точки, а не от стартовой. Иначе первые
+      // миллисекунды движения гасятся порогом и возникало ощущение паузы в начале.
+      const step = lastY - t.clientY // вверх палец → step>0 → scrollTop растёт
+      if (Math.abs(step) < 0.5) return // микро-дрейф на месте — не трогаем
 
-      // применяем так, чтобы округление браузера не «ело» дробь: держим целевое
-      // значение и доводим до ближайшего целого, остаток копим в carry
-      const target = startScrollTop + rawDelta
-      ec.scrollTop = Math.round(target)
+      ec.scrollTop += step // прикладываем сразу от текущего места — начало мгновенное
+      lastY = t.clientY
     },
     { passive: true },
   )
@@ -380,14 +375,14 @@ function setupMobileExplorerTouchScroll() {
       dragging = false
       const maxScroll = ec.scrollHeight - ec.clientHeight
       // нативный momentum: старт от сглаженной скорости, плавное затухание.
-      // множитель 8 — «тяжёлый» докат, как у вязкого скролла
+      // множитель 7 — «тяжёлый» вязкий докат
       if (Math.abs(velocity) > 0.1 && ec.scrollTop < maxScroll) {
-        let v = velocity * 8 // px/ms → px за кадр (~16мс); меньше = тяжелее/вязче
-        const friction = 0.99 // плавное затухание, как у браузера
+        let v = velocity * 7 // px/ms → px за кадр (~16мс); меньше = тяжелее/вязче
+        const friction = 0.995 // чуть вязче затухание — докат дольше
         // накопитель дробной части: браузер округляет scrollTop до целого, и потеря
         // дробей между кадрами давала редкие микро-подёргивания — копим остаток
         let carry = 0
-        const step = () => {
+        const step2 = () => {
           const move = -v
           ec.scrollTop += move + carry // добавляем накопленный остаток
           carry = (move + carry) % 1 // сохраняем дробную часть на следующий кадр
@@ -396,9 +391,9 @@ function setupMobileExplorerTouchScroll() {
             inertiaRaf = undefined
             return
           }
-          inertiaRaf = requestAnimationFrame(step)
+          inertiaRaf = requestAnimationFrame(step2)
         }
-        inertiaRaf = requestAnimationFrame(step)
+        inertiaRaf = requestAnimationFrame(step2)
       }
     },
     { passive: true },
