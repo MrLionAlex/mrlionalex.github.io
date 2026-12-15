@@ -373,10 +373,15 @@ function setupMobileExplorerTouchScroll() {
       const maxScroll = ec.scrollHeight - ec.clientHeight
       // нативный momentum: старт от сглаженной скорости, плавное затухание
       if (Math.abs(velocity) > 0.1 && ec.scrollTop < maxScroll) {
-        let v = velocity * 12 // px/ms → px за кадр (~16мс); меньше множитель = меньше gap
+        let v = velocity * 10 // px/ms → px за кадр (~16мс); меньше множитель = меньше gap
         const friction = 0.99 // плавное затухание, как у браузера
+        // накопитель дробной части: браузер округляет scrollTop до целого, и потеря
+        // дробей между кадрами давала редкие микро-подёргивания — копим остаток
+        let carry = 0
         const step = () => {
-          ec.scrollTop += -v // velocity>0 (палец вверх) → scrollTop растёт
+          const move = -v
+          ec.scrollTop += move + carry // добавляем накопленный остаток
+          carry = (move + carry) % 1 // сохраняем дробную часть на следующий кадр
           v *= friction
           if (Math.abs(v) < 0.15 || ec.scrollTop <= 0 || ec.scrollTop >= maxScroll) {
             inertiaRaf = undefined
