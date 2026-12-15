@@ -304,7 +304,8 @@ function setFolderState(folderElement: HTMLElement, collapsed: boolean) {
 // --- Ручной touch-scroll для мобильного explorer ---------------------------
 // На Android нативный touch-scroll не доходит до .explorer-content (он absolutely
 // позиционирован внутри overflow:hidden родителя), поэтому палец его не крутит,
-// хотя программно scrollTo работает. Реализуем прокрутку вручную через JS.
+// хотя программно scrollTo работает. Реализуем прокрутку вручную через JS,
+// включая инерцию после отпускания пальца.
 function setupMobileExplorerTouchScroll() {
   const ec = document.querySelector<HTMLElement>(".explorer-content")
   if (!ec) return
@@ -313,13 +314,22 @@ function setupMobileExplorerTouchScroll() {
   let startScrollTop = 0
   let lastY = 0
   let lastTime = 0
-  let velocity = 0
+  let velocity = 0 // px/ms
   let dragging = false
+  let inertiaRaf: number | undefined = undefined
+
+  const stopInertia = () => {
+    if (inertiaRaf !== undefined) {
+      cancelAnimationFrame(inertiaRaf)
+      inertiaRaf = undefined
+    }
+  }
 
   ec.addEventListener(
     "touchstart",
     (e: TouchEvent) => {
       if (e.touches.length !== 1) return
+      stopInertia() // гасим инерцию, если палец коснулся во время докатывания
       const t = e.touches[0]
       startY = t.clientY
       lastY = t.clientY
@@ -337,7 +347,7 @@ function setupMobileExplorerTouchScroll() {
       if (!dragging || e.touches.length !== 1) return
       const t = e.touches[0]
       const now = performance.now()
-      // дельта от предыдущей точки → скорость для инерции
+      // скорость по последнему движению (px/ms), сглаживаем
       velocity = (t.clientY - lastY) / Math.max(now - lastTime, 1)
       lastY = t.clientY
       lastTime = now
@@ -352,6 +362,22 @@ function setupMobileExplorerTouchScroll() {
     "touchend",
     () => {
       dragging = false
+      // запускаем инерцию, если скорость заметная и есть куда катиться
+      const maxScroll = ec.scrollHeight - ec.clientHeight
+      if (Math.abs(velocity) > 0.05 && ec.scrollTop < maxScroll) {
+        let v = velocity * 16 // px/ms → px за кадр ~16ms
+        const friction = 0.95 // затухание
+        const step = () => {
+          v *= friction
+          if (Math.abs(v) < 0.1 || ec.scrollTop <= 0 || ec.scrollTop >= maxScroll) {
+            inertiaRaf = undefined
+            return
+          }
+          ec.scrollTop += -v // velocity>0 = палец вверх → контент вверх → scrollTop растёт
+          inertiaRaf = requestAnimationFrame(step)
+        }
+        inertiaRaf = requestAnimationFrame(step)
+      }
     },
     { passive: true },
   )
