@@ -218,17 +218,16 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
 
 .explorer {
   @media all and ($mobile) {
-    // ── Переписанный выезжающий проводник (нативный touch-scroll) ─────────────
-    // Раньше .explorer-content был position:absolute внутри узкого .explorer
-    // (flex 0 0 34px). Абсолютно спозиционированный scroll-контейнер без
-    // позиционированного родителя не получает нативный touch-scroll на Chromium/
-    // Android — палец его не крутил. Поэтому был написан ручной JS touch-scroll.
+    // ── Выезжающий проводник на мобильном ────────────────────────────────────
+    // .explorer-content — absolute оверлей поверх тонкой sticky-панели (.sidebar.left).
+    // Ключевое: EC вынесен из потока (absolute), поэтому НЕ растягивает панель до 100dvh
+    // (иначе она превращалась в огромную серую полосу под которую уходил контент).
+    // Гамбургер (.explorer) — точка привязки (position:relative, z-index:102), а сам EC
+    // накрывает экран (width:100vw) и выезжает через translateX при закрытии.
     //
-    // Теперь .explorer-content становится ОБЫЧНЫМ in-flow скролл-контейнером
-    // (position:static, overflow-y:auto) — тогда натив работает как положено.
-    // А выезжающую анимацию меню переносим на обёртку .left.sidebar: именно она
-    // занимает экран и уезжает влево при закрытии. Гамбургер (.explorer) остаётся
-    // видимым над оверлеем (z-index).
+    // Прокрутка списка пальцем — через JS touch-scroll (setupMobileExplorerTouchScroll):
+    // абсолютно-спозиционированный scroll-контейнер не получает нативный touch-scroll в
+    // Chromium/Android, поэтому палец крутит его вручную (см. explorer.inline.ts).
     position: relative;
     z-index: 102;
 
@@ -264,7 +263,7 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       background-color: var(--light);
       max-width: 100vw;
       width: 100vw;
-      // Прокрутка списка пальцем (нативная).
+      // Прокрутка списка пальцем — через JS touch-scroll.
       overflow-x: hidden;
       overflow-y: auto;
       overscroll-behavior: contain;
