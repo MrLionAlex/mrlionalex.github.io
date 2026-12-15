@@ -306,6 +306,11 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
 
 .mobile-no-scroll {
   @media all and ($mobile) {
+    // При открытом мобильном explorer <html> имеет overflow-y:auto и перехватывает
+    // вертикальный жест пальца до того, как тот дойдёт до .explorer-content.
+    // Блокируем прокрутку html по вертикали — тогда pan уходит в сам скроллящийся
+    // список (.explorer-content), а не в корневой документ.
     overscroll-behavior: none;
+    overflow-y: hidden !important;
   }
 }
