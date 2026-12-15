@@ -301,6 +301,15 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
         stroke: var(--darkgray);
       }
     }
+
+    // Длинное название не влезает в одну строку и при закрытии проводника
+    // выглядывает «последний символ». Обрезаем переполнение по ширине меню.
+    .explorer-content a,
+    .explorer-content li {
+      overflow-wrap: break-word;
+      word-break: break-word;
+      min-width: 0;
+    }
   }
 }
 
