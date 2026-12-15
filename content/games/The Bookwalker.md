@@ -1,6 +1,6 @@
 ---
 created: 2025-04-06 08:00
-updated: 2026-12-12T03:50:18
+updated: 2026-12-15T04:29
 type: Game
 draft: false
 title: The Bookwalker
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.6
 last_played: 2025-04-06
-positive: 1987
-negative: 167
+positive: 1842
+negative: 162
 release_date: 2023-06-22
 genre:
   - Adventure
