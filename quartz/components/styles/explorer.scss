@@ -49,9 +49,9 @@
   @media all and ($mobile) {
     order: -1;
     height: initial;
-    // было overflow:hidden — обрезал бы in-flow .explorer-content (width 100vw).
-    // Колонку гамбургера держит flex, а не overflow.
-    overflow: visible;
+    // EC теперь position:fixed (вне потока), поэтому overflow:hidden здесь больше
+    // его не режет — просто страховка для колонки гамбургера.
+    overflow: hidden;
     flex-shrink: 0;
     align-self: flex-start;
     margin-top: auto;
@@ -255,8 +255,11 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
     .explorer-content {
       box-sizing: border-box;
       z-index: 100;
-      // in-flow скролл-контейнер (не absolute!) — нативный touch-scroll.
-      position: static;
+      // fixed относительно viewport → оверлей на весь экран (не вынесенный absolute,
+      // не in-flow). Fixed-элемент с overflow:auto нативно скроллится пальцем.
+      position: fixed;
+      top: 0;
+      left: 0;
       margin-top: 0;
       background-color: var(--light);
       max-width: 100vw;
