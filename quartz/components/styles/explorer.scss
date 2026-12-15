@@ -49,7 +49,9 @@
   @media all and ($mobile) {
     order: -1;
     height: initial;
-    overflow: hidden;
+    // было overflow:hidden — обрезал бы in-flow .explorer-content (width 100vw).
+    // Колонку гамбургера держит flex, а не overflow.
+    overflow: visible;
     flex-shrink: 0;
     align-self: flex-start;
     margin-top: auto;
@@ -216,9 +218,24 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
 
 .explorer {
   @media all and ($mobile) {
+    // ── Переписанный выезжающий проводник (нативный touch-scroll) ─────────────
+    // Раньше .explorer-content был position:absolute внутри узкого .explorer
+    // (flex 0 0 34px). Абсолютно спозиционированный scroll-контейнер без
+    // позиционированного родителя не получает нативный touch-scroll на Chromium/
+    // Android — палец его не крутил. Поэтому был написан ручной JS touch-scroll.
+    //
+    // Теперь .explorer-content становится ОБЫЧНЫМ in-flow скролл-контейнером
+    // (position:static, overflow-y:auto) — тогда натив работает как положено.
+    // А выезжающую анимацию меню переносим на обёртку .left.sidebar: именно она
+    // занимает экран и уезжает влево при закрытии. Гамбургер (.explorer) остаётся
+    // видимым над оверлеем (z-index).
+    position: relative;
+    z-index: 102;
+
     &.collapsed {
       flex: 0 0 34px;
 
+      // Закрыто: EC уезжает за левый край (анимация выезда), гамбургер виден.
       & > .explorer-content {
         transform: translateX(-100vw);
         visibility: hidden;
@@ -228,6 +245,7 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
     &:not(.collapsed) {
       flex: 0 0 34px;
 
+      // Открыто: EC на месте, виден.
       & > .explorer-content {
         transform: translateX(0);
         visibility: visible;
@@ -237,18 +255,13 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
     .explorer-content {
       box-sizing: border-box;
       z-index: 100;
-      position: absolute;
-      top: 0;
-      left: 0;
+      // in-flow скролл-контейнер (не absolute!) — нативный touch-scroll.
+      position: static;
       margin-top: 0;
       background-color: var(--light);
       max-width: 100vw;
       width: 100vw;
-      transform: translateX(-100vw);
-      transition:
-        transform 200ms ease,
-        visibility 200ms ease;
-      // Прокрутка списка на мобильном (было overflow:hidden — палец не скроллил).
+      // Прокрутка списка пальцем (нативная).
       overflow-x: hidden;
       overflow-y: auto;
       overscroll-behavior: contain;
@@ -256,7 +269,9 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       padding: 4rem 0 2rem 0;
       height: 100dvh;
       max-height: 100dvh;
-      visibility: hidden;
+      transition:
+        transform 200ms ease,
+        visibility 200ms ease;
     }
 
     // На мобильном grid + visibility:collapse у .folder-outer схлопывают высоту,
