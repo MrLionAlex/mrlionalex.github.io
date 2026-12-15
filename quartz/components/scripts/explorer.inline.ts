@@ -299,3 +299,62 @@ window.addEventListener("resize", function () {
 function setFolderState(folderElement: HTMLElement, collapsed: boolean) {
   return collapsed ? folderElement.classList.remove("open") : folderElement.classList.add("open")
 }
+
+
+// --- Ручной touch-scroll для мобильного explorer ---------------------------
+// На Android нативный touch-scroll не доходит до .explorer-content (он absolutely
+// позиционирован внутри overflow:hidden родителя), поэтому палец его не крутит,
+// хотя программно scrollTo работает. Реализуем прокрутку вручную через JS.
+function setupMobileExplorerTouchScroll() {
+  const ec = document.querySelector<HTMLElement>(".explorer-content")
+  if (!ec) return
+
+  let startY = 0
+  let startScrollTop = 0
+  let lastY = 0
+  let lastTime = 0
+  let velocity = 0
+  let dragging = false
+
+  ec.addEventListener(
+    "touchstart",
+    (e: TouchEvent) => {
+      if (e.touches.length !== 1) return
+      const t = e.touches[0]
+      startY = t.clientY
+      lastY = t.clientY
+      startScrollTop = ec.scrollTop
+      lastTime = performance.now()
+      velocity = 0
+      dragging = true
+    },
+    { passive: true },
+  )
+
+  ec.addEventListener(
+    "touchmove",
+    (e: TouchEvent) => {
+      if (!dragging || e.touches.length !== 1) return
+      const t = e.touches[0]
+      const now = performance.now()
+      // дельта от предыдущей точки → скорость для инерции
+      velocity = (t.clientY - lastY) / Math.max(now - lastTime, 1)
+      lastY = t.clientY
+      lastTime = now
+
+      const delta = startY - t.clientY // вверх палец → delta>0 → scrollTop растёт
+      ec.scrollTop = startScrollTop + delta
+    },
+    { passive: true },
+  )
+
+  ec.addEventListener(
+    "touchend",
+    () => {
+      dragging = false
+    },
+    { passive: true },
+  )
+}
+
+document.addEventListener("nav", setupMobileExplorerTouchScroll)
