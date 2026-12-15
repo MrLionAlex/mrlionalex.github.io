@@ -234,11 +234,6 @@ li:has(> .folder-outer:not(.open)) > .folder-container > svg {
       }
     }
 
-    // Experiments: дать EC позиционированного предка, чтобы Chromium снова считал
-    // его нативно скроллящимся при touch (absolutely-positioned scroll-контейнер без
-    // позиционированного родителя не получает native touch-scroll).
-    position: relative;
-
     .explorer-content {
       box-sizing: border-box;
       z-index: 100;
