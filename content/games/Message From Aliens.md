@@ -26,6 +26,7 @@ tags:
   - sci-fi
   - puzzle
   - minimalist
+  - logic
 ---
 
 ## Описание

@@ -31,6 +31,8 @@ platform:
   - fullpc
   - kb
   - mouse
+cover: /static/games/covers/207170.jpg
+steamId: 207170
 ---
 ## Описание
 Используйте Dungeon Editor, чтобы создавать совершенно новые приключения и испытания для игроков по всему миру.

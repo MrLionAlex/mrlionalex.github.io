@@ -24,6 +24,7 @@ tags:
   - fantasy
   - puzzle
   - old_school
+  - grid-based_movement
 game_status: Пройдено
 rating: 5
 platform:
