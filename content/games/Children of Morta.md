@@ -1,6 +1,6 @@
 ---
 created: 2025-01-08 08:00
-updated: 2026-12-14T04:29
+updated: 2026-12-16T04:09
 type: Game
 draft: false
 title: Children of Morta
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 14.8
 last_played: 2025-01-08
-positive: 16560
-negative: 2110
+positive: 16562
+negative: 2111
 release_date: 2019-09-03
 genre:
   - Action

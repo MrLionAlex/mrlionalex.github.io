@@ -1,6 +1,6 @@
 ---
 created: 2023-07-30 08:00
-updated: 2026-12-14T22:52
+updated: 2026-12-16T04:46
 type: Game
 draft: false
 title: "Pathfinder: Wrath of the Righteous - Enhanced Edition"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 128.9
 last_played: 2023-07-30
-positive: 29031
-negative: 5972
+positive: 29050
+negative: 5978
 release_date: 2021-09-02
 genre:
   - Adventure

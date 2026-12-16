@@ -1,6 +1,6 @@
 ---
 created: 2025-12-18 08:00
-updated: 2026-12-14T04:55
+updated: 2026-12-16T04:49
 type: Game
 draft: false
 title: Resident Evil 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 14.7
 last_played: 2025-12-18
-positive: 157831
-negative: 4721
+positive: 157930
+negative: 4726
 release_date: 2019-01-24
 genre:
   - Action

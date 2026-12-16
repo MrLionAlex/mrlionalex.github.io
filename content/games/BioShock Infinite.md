@@ -1,6 +1,6 @@
 ---
 created: 2021-06-11 08:00
-updated: 2026-12-14T22:47
+updated: 2026-12-16T04:05
 type: Game
 draft: false
 title: BioShock Infinite
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 20.8
 last_played: 2021-06-11
-positive: 103046
-negative: 7299
+positive: 103078
+negative: 7316
 release_date: 
 genre:
   - Action

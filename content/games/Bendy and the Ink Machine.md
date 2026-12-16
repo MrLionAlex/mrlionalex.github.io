@@ -1,6 +1,6 @@
 ---
 created: 2026-01-23 08:00
-updated: 2026-12-14T04:46
+updated: 2026-12-16T04:04
 type: Game
 draft: false
 title: Bendy and the Ink Machine
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.0
 last_played: 2026-01-23
-positive: 24345
-negative: 2609
+positive: 24363
+negative: 2611
 release_date: 2017-04-27
 genre:
   - Adventure
