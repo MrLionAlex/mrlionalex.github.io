@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-05-02 08:00
 updated: 2026-12-12T08:06
 type: Game
-draft: true
+draft: false
 title: We Were Here Too
 aliases:
 category:
@@ -14,22 +14,18 @@ negative: 2015
 release_date: 2018-02-02
 genre:
   - Adventure
-  - Casual
-  - Indie
 tags:
-  - online_co-op
-  - escape_room
   - puzzle
   - co-op
-  - horror
-  - multiplayer
-  - investigation
-  - action-adventure
-  - first-person
-  - atmospheric
-game_status:
-rating:
+  - mystery
+  - adventure
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/677160.jpg
 steamId: 677160
 ---

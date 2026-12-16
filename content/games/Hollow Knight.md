@@ -20,7 +20,6 @@ tags:
   - metroidvania
   - platformer
   - difficult
-  - 2d
   - indie
   - exploration
   - atmospheric
@@ -32,7 +31,6 @@ platform:
   - tv
   - pc
   - controller
-
 cover: /static/games/covers/367520.jpg
 steamId: 367520
 ---

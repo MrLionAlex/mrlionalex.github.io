@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2024-05-18 08:00
 updated: 2026-12-12T08:06
 type: Game
@@ -27,7 +27,6 @@ tags:
   - co-op
   - funny
   - action
-  - 2d
 game_status:
 rating:
 platform:

@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2020-01-02 08:00
 updated: 2026-12-12T08:07
 type: Game
-draft: true
+draft: false
 title: Death Crown
 aliases:
 category:
@@ -16,21 +16,20 @@ genre:
   - Indie
   - Strategy
 tags:
-  - wargame
-  - pixel_graphics
   - strategy
   - tower_defense
   - tactical
   - difficult
-  - management
-  - war
-  - zombies
   - fantasy
-game_status:
-rating:
+  - pixel
+  - indie
+game_status: Пройдено
+rating: 4
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/814530.jpg
 steamId: 814530
 ---
 ## Описание
-Death Crown это минималистичная RTS в 1bit стиле, где Вам предстоит побыть самой Смертью, командовать ее легионами, и покарать королевство людей за самоуверенность.
+**Death Crown** это минималистичная RTS в 1bit стиле, где Вам предстоит побыть самой Смертью, командовать ее легионами, и покарать королевство людей за самоуверенность.

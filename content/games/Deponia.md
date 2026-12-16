@@ -16,26 +16,21 @@ genre:
   - Adventure
   - Indie
 tags:
-  - point_click
-  - adventure
   - comedy
   - puzzle
-  - singleplayer
   - funny
   - indie
-  - story_rich
-  - 2d
   - dark_humor
-game_status:
-rating:
+  - story
+  - point_and_click
+game_status: Пройдено
+rating: 5
 platform:
+  - tv
+  - pc
+  - mouse
 cover: /static/games/covers/214340.jpg
 steamId: 214340
 ---
-
 ## Описание
 Добро пожаловать на гигантскую мусорную свалку под названием Депония! Среди огромного числа ее жителей есть один простой, но очень своенравный паренек Руфус, который никак не может смириться со своей жалкой судьбой.
-
-## Отзыв
-
-## Ссылки

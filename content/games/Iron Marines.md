@@ -23,7 +23,6 @@ tags:
   - scifi
   - singleplayer
   - action
-  - 2d
   - adventure
   - aliens
   - indie

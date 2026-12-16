@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-04-26 08:00
 updated: 2026-12-14T05:09
 type: Game
@@ -21,10 +21,8 @@ tags:
   - story_rich
   - action
   - cyberpunk
-  - 2d_platformer
   - adventure
   - singleplayer
-  - 2d
   - indie
   - action-adventure
 game_status:

@@ -24,7 +24,6 @@ tags:
   - puzzle
   - exploration
   - atmospheric
-  - 3d
   - surreal
   - immersive_sim
 game_status: Пройдено

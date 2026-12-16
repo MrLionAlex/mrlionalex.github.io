@@ -13,12 +13,19 @@ release_date: 2026-02-10
 genre:
   - Adventure
   - Indie
-game_status:
-rating:
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
+  - twitch
 cover: /static/games/covers/3300800.jpg
 steamId: 3300800
+tags:
+  - indie
+  - point_and_click
+  - puzzle
+  - relaxing
 ---
-
 ## Описание
-HER TREES : PUZZLE DREAM — это уникальная игра-головоломка в жанре «укажи и кликни», в которой вы перемещаете и комбинируете объекты, чтобы решать задачи.Разгадайте странные головоломки, скрытые в снах.
+**HER TREES : PUZZLE DREAM** — это уникальная игра-головоломка в жанре #point_and_click , в которой вы перемещаете и комбинируете объекты, чтобы решать задачи.Разгадайте странные головоломки, скрытые в снах.

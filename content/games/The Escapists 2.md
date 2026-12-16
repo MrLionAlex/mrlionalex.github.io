@@ -7,7 +7,7 @@ title: The Escapists 2
 aliases:
 category:
   - games
-playtime: 2.0
+playtime: 2
 last_played: 2020-01-01
 positive: 24402
 negative: 2489
@@ -22,7 +22,6 @@ tags:
   - pixel_graphics
   - online_coop
   - coop
-  - 2d
   - local_coop
   - crafting
   - simulation

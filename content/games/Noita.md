@@ -22,7 +22,6 @@ tags:
   - dungeon_crawler
   - sandbox
   - indie
-  - 2d
   - open_world
   - perma_death
   - pixel

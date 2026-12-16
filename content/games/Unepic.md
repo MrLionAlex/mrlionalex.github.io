@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2021-07-22 08:00
 updated:
 type: Game
@@ -23,7 +23,6 @@ tags:
   - platformer
   - action
   - comedy
-  - 2d
   - exploration
   - fantasy
   - adventure

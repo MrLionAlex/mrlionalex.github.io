@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2015-11-08 08:00
 updated: 2026-12-12T06:25
 type: Game
@@ -22,7 +22,6 @@ tags:
   - singleplayer
   - simulation
   - base-building
-  - 2d
   - building
   - pixel_graphics
   - resource_management

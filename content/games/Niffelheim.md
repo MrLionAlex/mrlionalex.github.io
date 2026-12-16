@@ -21,7 +21,6 @@ tags:
   - co-op
   - crafting
   - sandbox
-  - 2d
   - survival
   - base-building
   - online_co-op

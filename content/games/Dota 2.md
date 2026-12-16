@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-09-26 08:00
 updated: 2026-12-14T04:00
 type: Game
-draft: true
+draft: false
 title: Dota 2
 aliases:
 category:
@@ -13,23 +13,20 @@ positive: 2288242
 negative: 561375
 release_date: 2013-07-09
 genre:
-  - Action
   - Strategy
   - Free To Play
 tags:
   - free_to_play
   - moba
-  - multiplayer
   - strategy
-  - e-sports
-  - team-based
-  - competitive
-  - action
-  - online_co-op
-  - pvp
-game_status:
-rating:
+  - co-op
+game_status: Брошено
+rating: 3
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/570.jpg
 steamId: 570
 ---

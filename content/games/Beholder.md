@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2025-02-07 08:00
 updated: 2026-12-14T04:40
 type: Game
@@ -13,23 +13,23 @@ positive: 21620
 negative: 1904
 release_date: 2016-11-09
 genre:
-  - Adventure
   - Indie
-  - Strategy
+  - Simulation
 tags:
   - choices_matter
   - dystopian
-  - political_sim
-  - strategy
-  - singleplayer
   - atmospheric
   - dark
-  - story_rich
   - simulation
   - multiple_endings
-game_status:
-rating:
+  - indie
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/475550.jpg
 steamId: 475550
 ---

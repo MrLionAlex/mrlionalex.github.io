@@ -21,7 +21,6 @@ tags:
   - co-op
   - platformer
   - local_co-op
-  - 2d
   - indie
   - hand-drawn
 game_status: Ожидает

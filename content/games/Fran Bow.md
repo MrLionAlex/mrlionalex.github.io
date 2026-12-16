@@ -2,12 +2,12 @@
 created: 2017-06-26 08:00
 updated: 2026-12-12T06:06
 type: Game
-draft: true
+draft: false
 title: Fran Bow
 aliases:
 category:
   - games
-playtime: 6.0
+playtime: 6
 last_played: 2017-06-26
 positive: 20613
 negative: 536
@@ -24,9 +24,11 @@ tags:
   - indie
   - dark
   - atmospheric
-game_status:
-rating:
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/362680.jpg
 steamId: 362680
 ---

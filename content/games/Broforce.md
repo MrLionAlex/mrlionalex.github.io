@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-01-01 08:00
 updated: 2026-12-13T21:39
 type: Game
-draft: true
+draft: false
 title: Broforce
 aliases:
 category:
@@ -19,20 +19,19 @@ genre:
   - Indie
 tags:
   - action
-  - pixel_graphics
   - co-op
-  - 2d
   - local_co-op
-  - platformer
-  - multiplayer
   - indie
   - shooter
   - side_scroller
-game_status:
-rating:
+  - pixel
+game_status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/274190.jpg
 steamId: 274190
 ---
 ## Описание
-Broforce — это ода свободе и динамичный сайд-скроллер, где тебе предстоит управлять хорошо вооруженной, но плохо финансируемой околовоенной организацией, которая привыкла решать вопросы исключительно силой.
+**Broforce** — это ода свободе и динамичный сайд-скроллер, где тебе предстоит управлять хорошо вооруженной, но плохо финансируемой околовоенной организацией, которая привыкла решать вопросы исключительно силой.

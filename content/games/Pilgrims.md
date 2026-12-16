@@ -13,17 +13,15 @@ positive: 5534
 negative: 201
 release_date: 2019-10-07
 genre:
-  - Adventure
   - Casual
   - Indie
 tags:
-  - handdrawn
   - stylized
   - short
   - funny
   - cartoon
-  - 2d
   - point_and_click
+  - hand-drawn
 game_status: Пройдено
 rating: 5
 platform:

@@ -16,19 +16,13 @@ genre:
   - Action
   - Casual
   - Indie
-  - Simulation
-  - Strategy
 tags:
-  - 2d_platformer
-  - pixel_graphics
   - local_co-op
-  - retro
   - action
-  - online_co-op
-  - 2d
   - shooter
-  - simulation
   - tactical
+  - co-op
+  - platformer
 game_status: Пройдено
 rating: 6
 platform:

@@ -18,14 +18,11 @@ genre:
 tags:
   - puzzle
   - mystery
-  - point_click
   - atmospheric
   - hidden_object
-  - horror
-  - adventure
   - indie
-  - singleplayer
-  - lovecraftian
+  - lovecraft
+  - point_and_click
 game_status:
 rating:
 platform:

@@ -19,7 +19,6 @@ tags:
   - local_co-op
   - cute
   - platformer
-  - 2d
   - puzzle
   - difficult
 game_status: Пройдено

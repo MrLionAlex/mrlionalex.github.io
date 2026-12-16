@@ -20,7 +20,6 @@ genre:
 tags:
   - sandbox
   - survival
-  - 2d
   - adventure
   - crafting
   - building

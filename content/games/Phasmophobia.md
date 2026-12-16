@@ -18,21 +18,19 @@ genre:
   - Early access
 tags:
   - horror
-  - online_coop
-  - multiplayer
-  - psychological_horror
-  - coop
-  - vr
   - supernatural
-  - firstperson
-  - investigation
   - dark
-game_status:
-rating:
+  - co-op
+game_status: Брошено
+rating: 3
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - twitch
 cover: /static/games/covers/739630.jpg
 steamId: 739630
 ---
-
 ## Описание
 Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.

@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2025-04-13 08:00
 updated:
 type: Game
@@ -25,7 +25,6 @@ tags:
   - sandbox
   - tower_defense
   - strategy
-  - 2d
 game_status:
 rating:
 platform:

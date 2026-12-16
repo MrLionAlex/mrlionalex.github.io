@@ -25,7 +25,6 @@ tags:
   - turnbased
   - singleplayer
   - action
-  - 2d
   - satire
 game_status:
 rating:

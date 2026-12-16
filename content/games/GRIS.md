@@ -2,12 +2,12 @@
 created: 2019-12-22 08:00
 updated: 2026-12-14T04:48
 type: Game
-draft: true
+draft: false
 title: GRIS
 aliases:
 category:
   - games
-playtime: 2.0
+playtime: 2
 last_played: 2019-12-22
 positive: 81402
 negative: 3336
@@ -16,19 +16,20 @@ genre:
   - Adventure
   - Indie
 tags:
-  - beautiful
   - atmospheric
-  - great_soundtrack
   - indie
   - female_protagonist
   - adventure
-  - handdrawn
   - platformer
-  - singleplayer
   - relaxing
-game_status:
-rating:
+  - soundtrack
+  - hand-drawn
+game_status: Пройдено
+rating: 6
 platform:
+  - tv
+  - pc
+  - controller
 cover: /static/games/covers/683320.jpg
 steamId: 683320
 ---

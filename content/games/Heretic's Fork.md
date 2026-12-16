@@ -1,9 +1,9 @@
-﻿---
+---
 created: 2024-07-31 08:00
 updated: 2026-12-12T08:11
 type: Game
-draft: true
-title: "Heretic's Fork"
+draft: false
+title: Heretic's Fork
 aliases:
 category:
   - games
@@ -13,24 +13,19 @@ positive: 3080
 negative: 511
 release_date: 2023-09-13
 genre:
-  - Action
   - Casual
   - Indie
-  - Strategy
 tags:
   - deckbuilding
-  - tower_defense
   - arcade
-  - strategy
   - card_game
-  - action
-  - roguelike_deckbuilder
-  - 2d
-  - bullet_hell
-  - tactical
-game_status:
-rating:
+  - rogue-like
+game_status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/2181610.jpg
 steamId: 2181610
 ---

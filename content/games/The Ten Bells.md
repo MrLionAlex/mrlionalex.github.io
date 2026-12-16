@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2025-07-15 08:00
 updated:
 type: Game
@@ -22,7 +22,6 @@ tags:
   - psychological_horror
   - horror
   - dark
-  - 3d
   - first-person
   - nonlinear
   - narrative

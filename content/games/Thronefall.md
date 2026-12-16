@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2025-03-05 08:00
 updated: 2026-12-14T05:17
 type: Game
@@ -26,7 +26,6 @@ tags:
   - action_rts
   - base-building
   - building
-  - 3d
 game_status:
 rating:
 platform:

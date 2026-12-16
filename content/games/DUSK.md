@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-01-04 08:00
 updated: 2026-12-13T05:06
 type: Game
-draft: true
+draft: false
 title: DUSK
 aliases:
 category:
@@ -16,19 +16,20 @@ genre:
   - Action
   - Indie
 tags:
-  - boomer_shooter
   - fps
   - retro
   - shooter
   - fast-paced
   - horror
-  - old_school
   - gore
-  - first-person
-  - great_soundtrack
-game_status:
-rating:
+  - soundtrack
+  - indie
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/519860.jpg
 steamId: 519860
 ---

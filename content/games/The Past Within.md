@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-05-02 08:00
 updated: 2026-12-14T05:09
 type: Game
-draft: true
+draft: false
 title: The Past Within
 aliases:
 category:
@@ -18,19 +18,18 @@ genre:
 tags:
   - co-op
   - puzzle
-  - online_co-op
-  - multiplayer
-  - escape_room
-  - horror
   - mystery
-  - point_&_click
   - adventure
   - psychological_horror
-game_status:
-rating:
+  - point_and_click
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
+  - co-op
 cover: /static/games/covers/1515210.jpg
 steamId: 1515210
 ---
 ## Описание
-The Past Within — новый кооперативный опыт от Rusty Lake! Играйте вместе с надежным человеком: один будет в Прошлом, другой — в Будущем. Изучайте окружение и передавайте информацию партнеру. Решайте головоломки и раскройте план Альберта Вандербума.
+**The Past Within** — новый кооперативный опыт от Rusty Lake! Играйте вместе с надежным человеком: один будет в Прошлом, другой — в Будущем. Изучайте окружение и передавайте информацию партнеру. Решайте головоломки и раскройте план Альберта Вандербума.
