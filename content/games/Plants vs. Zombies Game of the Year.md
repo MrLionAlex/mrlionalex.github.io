@@ -22,7 +22,6 @@ tags:
   - casual
   - classic
   - great_soundtrack
-  - 2d
   - comedy
   - family_friendly
 game_status:

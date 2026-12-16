@@ -25,8 +25,8 @@ tags:
   - building
   - adventure
   - exploration
-  - handdrawn
   - atmospheric
+  - hand-drawn
 game_status:
 rating:
 platform:

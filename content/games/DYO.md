@@ -20,7 +20,6 @@ tags:
   - co-op
   - puzzle
   - platformer
-  - 2d
 game_status: Брошено
 rating: 5
 platform:

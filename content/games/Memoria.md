@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2016-12-06 08:00
 updated:
 type: Game
@@ -17,15 +17,14 @@ genre:
   - Indie
 tags:
   - adventure
-  - point_&_click
   - puzzle
   - story_rich
   - singleplayer
-  - 2d
   - fantasy
   - classic
   - retro
-  - 1990's
+  - 90s
+  - point_and_click
 game_status:
 rating:
 platform:

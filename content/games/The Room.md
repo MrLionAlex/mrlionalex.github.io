@@ -13,19 +13,14 @@ positive: 29920
 negative: 702
 release_date: 2014-07-28
 genre:
-  - Adventure
   - Indie
 tags:
   - puzzle
   - mystery
-  - point_click
   - atmospheric
-  - singleplayer
-  - adventure
   - hidden_object
   - indie
-  - short
-  - horror
+  - point_and_click
 game_status:
 rating:
 platform:

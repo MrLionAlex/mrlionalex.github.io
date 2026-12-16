@@ -21,7 +21,6 @@ tags:
   - free_to_play
   - action
   - pixel_graphics
-  - 2d
   - multiplayer
   - local_coop
   - shooter

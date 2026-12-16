@@ -24,7 +24,6 @@ tags:
   - firstperson
   - pixel_graphics
   - actionadventure
-  - 3d
   - walking_simulator
   - conversation
 game_status:

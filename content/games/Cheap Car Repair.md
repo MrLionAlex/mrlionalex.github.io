@@ -2,7 +2,7 @@
 created: 2026-07-23 08:00
 updated: 2026-12-13T12:12:00
 type: Game
-draft: true
+draft: false
 title: Cheap Car Repair
 aliases:
 category:
@@ -23,6 +23,11 @@ platform:
   - twitch
 cover: /static/games/covers/2904040.jpg
 steamId: 2904040
+tags:
+  - funny
+  - physics
+  - simulation
+  - 90s
 ---
 ## Описание
 «Может, и не дешевле всех, зато кое-как работает» — твой новый девиз! Вернись в Польшу 90-х и управляй собственной автомастерской. Экономь на всём, на чём только можно, зарабатывай деньги и берегись разъярённых клиентов!

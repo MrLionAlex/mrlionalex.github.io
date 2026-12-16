@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2025-04-29 08:00
 updated:
 type: Game
@@ -21,11 +21,8 @@ tags:
   - hidden_object
   - horror
   - adventure
-  - point_&_click
   - puzzle
-  - 2d
-  - minimalist
-  - first-person
+  - point_and_click
 game_status:
 rating:
 platform:

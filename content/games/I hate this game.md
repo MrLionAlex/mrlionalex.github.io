@@ -7,7 +7,7 @@ title: I hate this game
 aliases:
 category:
   - games
-playtime: 4.0
+playtime: 4
 last_played: 2020-01-08
 positive: 2326
 negative: 173
@@ -18,7 +18,6 @@ tags:
   - indie
   - puzzle
   - logic
-  - 2d
   - minimalist
   - platformer
   - funny

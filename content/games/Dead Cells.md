@@ -20,13 +20,9 @@ tags:
   - adventure
   - rogue-like
   - metroidvania
-  - action_roguelike
-  - pixel_graphics
-  - 2d
   - rogue-lite
   - souls-like
   - hack_and_slash
-  - replay_value
 game_status: Брошено
 rating: 5
 platform:

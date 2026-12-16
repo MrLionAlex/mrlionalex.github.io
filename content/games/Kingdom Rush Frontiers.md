@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2018-07-28 08:00
 updated: 2026-12-14T04:38
 type: Game
@@ -17,7 +17,6 @@ genre:
 tags:
   - tower_defense
   - strategy
-  - 2d
   - singleplayer
   - difficult
   - fantasy

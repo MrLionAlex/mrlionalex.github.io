@@ -1,9 +1,9 @@
-﻿---
+---
 created: 2019-05-06 08:00
 updated: 2026-12-13T04:45
 type: Game
-draft: true
-title: "Don't Starve Together"
+draft: false
+title: Don't Starve Together
 aliases:
 category:
   - games
@@ -14,25 +14,21 @@ negative: 19464
 release_date: 2016-04-21
 genre:
   - Action
-  - Adventure
   - Indie
-  - RPG
-  - Simulation
-  - Strategy
 tags:
   - survival
-  - open_world_survival_craft
-  - multiplayer
   - co-op
   - open_world
-  - adventure
   - crafting
-  - online_co-op
   - sandbox
   - difficult
-game_status:
-rating:
+game_status: Брошено
+rating: 3
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/322330.jpg
 steamId: 322330
 ---

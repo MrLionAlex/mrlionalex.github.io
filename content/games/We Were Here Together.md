@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-12-14 08:00
 updated: 2026-12-14T04:54
 type: Game
-draft: true
+draft: false
 title: We Were Here Together
 aliases:
 category:
@@ -14,22 +14,18 @@ negative: 2646
 release_date: 2019-10-10
 genre:
   - Adventure
-  - Casual
-  - Indie
 tags:
   - puzzle
-  - online_co-op
-  - co-op_campaign
-  - escape_room
-  - story_rich
   - co-op
-  - exploration
-  - multiplayer
   - adventure
-  - linear
-game_status:
-rating:
+  - mystery
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/865360.jpg
 steamId: 865360
 ---

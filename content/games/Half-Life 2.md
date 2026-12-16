@@ -7,7 +7,7 @@ title: Half-Life 2
 aliases:
 category:
   - games
-playtime: 8.0
+playtime: 8
 last_played: 2015-06-23
 positive: 201660
 negative: 4730
@@ -18,16 +18,16 @@ tags:
   - fps
   - action
   - sci-fi
-  - classic
-  - singleplayer
-  - story_rich
   - shooter
-  - first-person
   - adventure
   - dystopian
-game_status:
-rating:
+  - story
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/220.jpg
 steamId: 220
 ---

@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-03-20 08:00
 updated: 2026-12-12T08:12
 type: Game
@@ -14,17 +14,10 @@ negative: 136
 release_date: 2024-07-28
 genre:
   - Action
-  - Adventure
 tags:
-  - adventure
   - action
   - horror
   - fps
-  - action-adventure
-  - surreal
-  - realistic
-  - survival_horror
-  - 3d_platformer
   - supernatural
 game_status:
 rating:

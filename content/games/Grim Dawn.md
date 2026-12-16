@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2020-08-05 08:00
 updated: 2026-12-13T21:29
 type: Game
-draft: true
+draft: false
 title: Grim Dawn
 aliases:
 category:
@@ -15,22 +15,20 @@ release_date: 2016-02-25
 genre:
   - Action
   - Adventure
-  - Indie
   - RPG
 tags:
-  - action_rpg
   - hack_and_slash
   - loot
   - isometric
   - dark_fantasy
   - rpg
-  - dungeon_crawler
   - co-op
-  - singleplayer
-  - character_customization
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/219990.jpg
 steamId: 219990
 ---

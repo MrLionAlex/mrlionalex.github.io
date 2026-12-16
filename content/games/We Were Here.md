@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-05-08 08:00
 updated: 2026-12-14T04:43
 type: Game
-draft: true
+draft: false
 title: We Were Here
 aliases:
 category:
@@ -18,19 +18,17 @@ genre:
   - Indie
   - Free To Play
 tags:
-  - free_to_play
   - co-op
   - puzzle
-  - escape_room
-  - multiplayer
-  - horror
-  - co-op_campaign
   - mystery
-  - psychological_horror
   - adventure
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/582500.jpg
 steamId: 582500
 ---

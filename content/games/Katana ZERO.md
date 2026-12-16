@@ -21,7 +21,6 @@ tags:
   - cyberpunk
   - indie
   - hack_and_slash
-  - 2d
   - pixel
   - soundtrack
   - story

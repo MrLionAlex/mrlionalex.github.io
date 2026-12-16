@@ -21,7 +21,6 @@ tags:
   - psychological_horror
   - story
   - atmospheric
-  - 2d
   - indie
   - noir
   - metroidvania

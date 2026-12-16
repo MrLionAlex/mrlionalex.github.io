@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2016-09-08 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Dragon Age: Origins"
 aliases:
 category:
@@ -17,17 +17,18 @@ genre:
 tags:
   - rpg
   - fantasy
-  - story_rich
-  - singleplayer
   - multiple_endings
   - choices_matter
   - adventure
-  - character_customization
-  - real-time_with_pause
   - atmospheric
-game_status:
-rating:
+  - story
+  - realtime_with_pause
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/17450.jpg
 steamId: 17450
 ---

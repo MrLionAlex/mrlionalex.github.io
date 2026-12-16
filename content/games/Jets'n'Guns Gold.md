@@ -1,9 +1,9 @@
-﻿---
+---
 created: 2024-09-15 08:00
 updated:
 type: Game
 draft: true
-title: "Jets'n'Guns Gold"
+title: Jets'n'Guns Gold
 aliases:
 category:
   - games
@@ -23,7 +23,6 @@ tags:
   - indie
   - bullet_hell
   - difficult
-  - 2d
   - arcade
   - old_school
 game_status:

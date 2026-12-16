@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2023-09-17 08:00
 updated: 2026-12-13T21:13
 type: Game
@@ -19,19 +19,18 @@ genre:
   - Indie
   - RPG
 tags:
-  - puzzle-platformer
-  - action-adventure
   - platformer
-  - 2d_platformer
   - co-op
   - puzzle
   - fantasy
   - local_co-op
-  - online_co-op
-  - family_friendly
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/35720.jpg
 steamId: 35720
 ---

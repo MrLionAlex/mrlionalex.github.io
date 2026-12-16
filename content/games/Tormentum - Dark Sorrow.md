@@ -1,6 +1,6 @@
-﻿---
+---
 created: 2016-12-31 08:00
-updated:
+updated: 2026-12-16T12:22:00
 type: Game
 draft: true
 title: Tormentum - Dark Sorrow
@@ -17,21 +17,22 @@ genre:
   - Casual
   - Indie
 tags:
-  - point_&_click
-  - horror
   - psychological_horror
   - puzzle
-  - story_rich
   - mystery
   - dark_fantasy
   - dark
   - adventure
   - atmospheric
-game_status:
-rating:
+  - story
+  - point_and_click
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/335000.jpg
 steamId: 335000
 ---
 ## Описание
-TORMENTUM — мрачная приключенческая игра в жанре Point &amp; Click. Её атмосфера кошмарного сна вдохновлена работами художников Ганса Рудольфа Гигера и Здзислава Бексиньского. На визуальный стиль и настроение игры также сильно повлияли миры Demon's Souls и Dark Seed.
+**TORMENTUM** — мрачная приключенческая игра в жанре #point_and_click. Её атмосфера кошмарного сна вдохновлена работами художников Ганса Рудольфа Гигера и Здзислава Бексиньского. На визуальный стиль и настроение игры также сильно повлияли миры **Demon's Souls** и **Dark Seed**.

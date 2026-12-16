@@ -22,7 +22,6 @@ tags:
   - great_soundtrack
   - side_scroller
   - bullet_hell
-  - 2d
   - colorful
   - war
   - violent

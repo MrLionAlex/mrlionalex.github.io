@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2019-12-22 08:00
 updated: 2026-12-12T08:06
 type: Game
-draft: true
+draft: false
 title: Blazing Chrome
 aliases:
 category:
@@ -18,17 +18,19 @@ genre:
 tags:
   - action
   - retro
-  - pixel_graphics
   - indie
   - side_scroller
-  - shoot_'em_up
-  - 2d
   - arcade
   - shooter
   - local_co-op
-game_status:
-rating:
+  - pixel
+game_status: Брошено
+rating: 5
 platform:
+  - tv
+  - pc
+  - controller
+  - co-op
 cover: /static/games/covers/609110.jpg
 steamId: 609110
 ---

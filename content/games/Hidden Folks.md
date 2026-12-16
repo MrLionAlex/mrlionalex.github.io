@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-08-24 08:00
 updated: 2026-12-12T06:27
 type: Game
-draft: true
+draft: false
 title: Hidden Folks
 aliases:
 category:
@@ -13,7 +13,6 @@ positive: 7421
 negative: 211
 release_date: 2017-02-15
 genre:
-  - Adventure
   - Casual
   - Indie
 tags:
@@ -21,15 +20,14 @@ tags:
   - casual
   - hand-drawn
   - indie
-  - puzzle
-  - point_&_click
   - relaxing
   - funny
-  - 2d
-  - singleplayer
-game_status:
-rating:
+  - point_and_click
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/435400.jpg
 steamId: 435400
 ---

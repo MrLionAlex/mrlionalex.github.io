@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2012-12-01 08:00
 updated: 2026-12-14T04:08
 type: Game
@@ -18,16 +18,14 @@ genre:
   - Indie
   - RPG
 tags:
-  - action_roguelike
   - rogue-like
   - indie
-  - replay_value
   - difficult
   - procedural_generation
   - dark
-  - action
   - top-down
-  - great_soundtrack
+  - soundtrack
+  - replay
 game_status:
 rating:
 platform:

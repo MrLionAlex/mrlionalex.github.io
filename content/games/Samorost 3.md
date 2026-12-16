@@ -16,13 +16,12 @@ genre:
   - Adventure
   - Casual
 tags:
-  - handdrawn
   - stylized
   - surreal
-  - 2d
   - atmospheric
   - puzzle
   - point_and_click
+  - hand-drawn
 game_status: Пройдено
 rating: 6
 platform:

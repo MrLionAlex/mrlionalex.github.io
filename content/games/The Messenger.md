@@ -21,11 +21,9 @@ tags:
   - pixel_graphics
   - metroidvania
   - ninja
-  - 2d
   - great_soundtrack
   - indie
   - action
-  - 2d_platformer
 game_status:
 rating:
 platform:

@@ -23,10 +23,9 @@ tags:
   - turnbased_strategy
   - rpg
   - strategy
-  - 2d
   - choices_matter
-  - story_rich
-  - handdrawn
+  - story
+  - hand-drawn
 game_status:
 rating:
 platform:

@@ -15,19 +15,11 @@ release_date: 2025-06-17
 genre:
   - Action
   - Indie
-  - Rpg
 tags:
-  - bullet_heaven
-  - action_roguelike
-  - roguelite
   - bullet_hell
-  - action_rpg
-  - roguelike
-  - crafting
-  - rpg
   - hack_and_slash
-  - action
-game_status:
+  - rogue-like
+game_status: Брошено
 rating:
 platform:
 cover: /static/games/covers/2066020.jpg

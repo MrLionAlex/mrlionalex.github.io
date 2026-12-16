@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2024-12-13 08:00
 updated: 2026-12-14T05:03
 type: Game
@@ -7,7 +7,7 @@ title: "Potion Craft: Alchemist Simulator"
 aliases:
 category:
   - games
-playtime: 50.0
+playtime: 50
 last_played: 2024-12-13
 positive: 35853
 negative: 2743
@@ -23,7 +23,6 @@ tags:
   - medieval
   - management
   - indie
-  - 2d
   - resource_management
   - sandbox
 game_status:

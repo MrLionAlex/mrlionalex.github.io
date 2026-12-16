@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-05-25 08:00
 updated: 2026-12-14T05:02
 type: Game
-draft: true
+draft: false
 title: Hades
 aliases:
 category:
@@ -15,21 +15,19 @@ release_date: 2020-09-17
 genre:
   - Action
   - Indie
-  - RPG
 tags:
-  - action_roguelike
-  - rogue-lite
   - hack_and_slash
   - mythology
   - indie
   - action
   - rogue-like
-  - singleplayer
-  - great_soundtrack
-  - story_rich
-game_status:
-rating:
+  - story
+  - soundtrack
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/1145360.jpg
 steamId: 1145360
 ---

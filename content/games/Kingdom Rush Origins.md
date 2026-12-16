@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2019-12-07 08:00
 updated: 2026-12-12T08:07
 type: Game
@@ -7,7 +7,7 @@ title: Kingdom Rush Origins
 aliases:
 category:
   - games
-playtime: 6.0
+playtime: 6
 last_played: 2019-12-07
 positive: 7441
 negative: 367
@@ -18,7 +18,6 @@ genre:
 tags:
   - tower_defense
   - strategy
-  - 2d
   - singleplayer
   - difficult
   - casual

@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2019-12-28 08:00
 updated: 2026-12-12T08:06
 type: Game
@@ -21,7 +21,6 @@ tags:
   - gore
   - platformer
   - pixel_graphics
-  - 2d
   - great_soundtrack
   - side_scroller
   - violent

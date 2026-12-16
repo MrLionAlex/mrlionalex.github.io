@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2018-06-29 08:00
 updated: 2026-12-13T21:55
 type: Game
@@ -23,7 +23,6 @@ tags:
   - building
   - singleplayer
   - management
-  - 2d
   - sandbox
   - simulation
 game_status:

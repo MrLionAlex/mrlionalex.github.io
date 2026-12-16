@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2023-11-22 08:00
 updated: 2026-12-12T06:27
 type: Game
@@ -16,16 +16,12 @@ genre:
   - Adventure
   - Casual
 tags:
-  - exploration
   - hidden_object
-  - horror
   - psychological_horror
   - puzzle
-  - point_&_click
   - female_protagonist
   - adventure
-  - first-person
-  - 2d
+  - point_and_click
 game_status:
 rating:
 platform:

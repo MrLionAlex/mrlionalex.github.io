@@ -20,11 +20,10 @@ tags:
   - souls-like
   - dark_fantasy
   - action
-  - action_rpg
   - steampunk
-  - third_person
   - dark
   - story
+  - rpg
 game_status: Брошено
 rating: 6
 platform:
@@ -35,5 +34,5 @@ cover: /static/games/covers/1627720.jpg
 steamId: 1627720
 ---
 ## Описание
-Lies of P — захватывающая игра в жанре soulslike, в которой знакомый сюжет сказки «Пиноккио» развернется в мрачных, но элегантных декорациях Прекрасной эпохи.
+**Lies of P** — захватывающая игра в жанре soulslike, в которой знакомый сюжет сказки «Пиноккио» развернется в мрачных, но элегантных декорациях Прекрасной эпохи.
 

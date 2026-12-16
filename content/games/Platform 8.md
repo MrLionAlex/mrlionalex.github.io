@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2024-06-14 08:00
 updated:
 type: Game
@@ -25,7 +25,6 @@ tags:
   - hidden_object
   - exploration
   - immersive_sim
-  - 3d
   - first-person
 game_status:
 rating:

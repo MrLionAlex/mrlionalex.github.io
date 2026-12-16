@@ -7,7 +7,7 @@ title: "Defender's Quest: Valley of the Forgotten"
 aliases:
 category:
   - games
-playtime: 20.0
+playtime: 20
 last_played: 2025-04-25
 positive: 2583
 negative: 144
@@ -19,7 +19,6 @@ tags:
   - tower_defense
   - female_protagonist
   - strategy
-  - 2d
   - fantasy
   - pixel
 game_status: Пройдено

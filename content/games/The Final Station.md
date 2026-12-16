@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2017-06-25 08:00
 updated: 2026-12-12T06:27
 type: Game
@@ -21,7 +21,6 @@ tags:
   - post-apocalyptic
   - survival
   - indie
-  - 2d
   - adventure
   - zombies
   - action
