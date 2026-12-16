@@ -21,6 +21,7 @@ tags:
   - horror
   - indie
   - replay
+  - lo-fi
 game_status: Пройдено
 rating: 5
 platform:

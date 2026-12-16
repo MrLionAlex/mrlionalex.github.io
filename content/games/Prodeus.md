@@ -2,7 +2,7 @@
 created: 2025-10-22 08:00
 updated: 2026-12-12T08:08
 type: Game
-draft: true
+draft: false
 title: Prodeus
 aliases:
 category:
@@ -14,7 +14,6 @@ negative: 408
 release_date: 2022-09-23
 genre:
   - Action
-  - Casual
   - Indie
 tags:
   - fps

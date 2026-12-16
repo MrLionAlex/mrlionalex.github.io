@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-12-29 08:00
 updated: 2026-12-14T04:59
 type: Game
-draft: true
+draft: false
 title: Timberborn
 aliases:
 category:
@@ -19,17 +19,17 @@ genre:
 tags:
   - city_builder
   - colony_sim
-  - voxel
   - sandbox
   - automation
-  - building
-  - nature
   - management
   - base-building
-  - survival
-game_status:
-rating:
+  - strategy
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1062090.jpg
 steamId: 1062090
 ---

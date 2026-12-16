@@ -21,6 +21,7 @@ tags:
   - sci-fi
   - aliens
   - futuristic
+  - remaster
 game_status: Пройдено
 rating: 5
 platform:

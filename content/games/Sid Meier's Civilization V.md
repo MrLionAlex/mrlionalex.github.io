@@ -2,7 +2,7 @@
 created: 2025-06-27 08:00
 updated: 2026-12-14T04:01
 type: Game
-draft: true
+draft: false
 title: Sid Meier's Civilization V
 aliases:
 category:
@@ -15,23 +15,21 @@ release_date: 2010-09-23
 genre:
   - Strategy
 tags:
-  - turnbased_strategy
   - strategy
-  - turnbased
-  - multiplayer
   - historical
   - 4x
-  - addictive
-  - singleplayer
-  - hex_grid
-  - grand_strategy
-game_status:
-rating:
+  - hex
+  - turn-based_strategy
+  - replay
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/8930.jpg
 steamId: 8930
 ---
-
 ## Описание
 Create, discover, and download new player-created maps, scenarios, interfaces, and more!
 

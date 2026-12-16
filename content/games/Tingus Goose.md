@@ -2,7 +2,7 @@
 created: 2026-08-29 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Tingus Goose
 aliases:
 category:
@@ -13,14 +13,18 @@ release_date: 2025-12-01
 genre:
   - Casual
   - Indie
-  - Simulation
-  - Strategy
-game_status:
-rating:
+game_status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - mouse
+  - twitch
 cover: /static/games/covers/3629780.jpg
 steamId: 3629780
+tags:
+  - psychological_horror
+  - management
+  - idle
 ---
-
 ## Описание
 Tingus Goose — это странно-прекрасная ленивая игра, где ты выращиваешь гусиное дерево, соединяешь гусят и смотришь, как хаос превращается в прибыль. Создавай причудливые линии, открывай апгрейды и найди дзен в гусиной экономике.

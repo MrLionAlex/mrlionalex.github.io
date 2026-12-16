@@ -18,7 +18,6 @@ tags:
   - fps
   - action
   - co-op
-  - comedy
   - shooter
   - aliens
 game_status: Пройдено

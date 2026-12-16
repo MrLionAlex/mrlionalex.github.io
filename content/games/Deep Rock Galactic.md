@@ -7,7 +7,7 @@ title: Deep Rock Galactic
 aliases:
 category:
   - games
-playtime: 68.0
+playtime: 68
 last_played: 2026-02-21
 positive: 299686
 negative: 8308
@@ -19,7 +19,6 @@ tags:
   - co-op
   - pve
   - fps
-  - class-based
   - shooter
   - exploration
   - loot

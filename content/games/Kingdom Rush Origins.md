@@ -2,7 +2,7 @@
 created: 2019-12-07 08:00
 updated: 2026-12-12T08:07
 type: Game
-draft: true
+draft: false
 title: Kingdom Rush Origins
 aliases:
 category:
@@ -18,16 +18,15 @@ genre:
 tags:
   - tower_defense
   - strategy
-  - singleplayer
-  - difficult
-  - casual
-  - building
-  - tactical
-  - medieval
-  - cartoony
-game_status:
-rating:
+  - cartoon
+  - fantasy
+  - funny
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/816340.jpg
 steamId: 816340
 ---

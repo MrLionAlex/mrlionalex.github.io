@@ -2,7 +2,7 @@
 created: 2020-10-31 08:00
 updated: 2026-12-13T21:40
 type: Game
-draft: true
+draft: false
 title: The Room
 aliases:
 category:
@@ -21,13 +21,14 @@ tags:
   - hidden_object
   - indie
   - point_and_click
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/288160.jpg
 steamId: 288160
 ---
-
 ## Описание
 A mysterious invitation leads to the attic of an abandoned house. In the room is a cast-iron safe laced with strange carvings and on top, a note from your distant companion. It promises something ancient and astonishing concealed in the iron chamber - you need only find a way in.
 

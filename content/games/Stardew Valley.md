@@ -1,35 +1,35 @@
-﻿---
+---
 created: 2022-11-06 08:00
 updated: 2026-12-13T04:59
 type: Game
-draft: true
+draft: false
 title: Stardew Valley
 aliases:
 category:
   - games
-playtime: 82.0
+playtime: 82
 last_played: 2022-11-06
 positive: 897035
 negative: 13363
 release_date: 2016-02-26
 genre:
   - Indie
-  - RPG
   - Simulation
 tags:
-  - farming_sim
-  - pixel_graphics
-  - multiplayer
-  - life_sim
-  - rpg
   - relaxing
   - simulation
-  - agriculture
   - sandbox
   - crafting
-game_status:
-rating:
+  - pixel
+  - indie
+  - garden
+game_status: Пройдено
+rating: 6
 platform:
+  - switch
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/413150.jpg
 steamId: 413150
 ---

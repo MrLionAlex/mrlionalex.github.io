@@ -20,7 +20,6 @@ tags:
   - western
   - tactical
   - isometric
-  - assassins
   - difficult
   - realtime_tactics
 game_status: Брошено

@@ -2,7 +2,7 @@
 created: 2016-12-31 08:00
 updated: 2026-12-16T12:22:00
 type: Game
-draft: true
+draft: false
 title: Tormentum - Dark Sorrow
 aliases:
 category:

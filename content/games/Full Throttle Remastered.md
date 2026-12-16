@@ -21,6 +21,7 @@ tags:
   - story
   - soundtrack
   - 90s
+  - remaster
 game_status: Пройдено
 rating: 6
 platform:

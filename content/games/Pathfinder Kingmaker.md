@@ -23,8 +23,9 @@ tags:
   - choices_matter
   - story
   - realtime_with_pause
+  - old_school
 game_status: Пройдено
-rating: 6
+rating: 7
 platform:
   - fullpc
   - kb
@@ -37,4 +38,4 @@ steamId: 640820
 
 ---
 ## Ссылки
-- [[Pathfinder Wrath of the Righteous - Enhanced Edition]]
+- [[Pathfinder Wrath of the Righteous]]

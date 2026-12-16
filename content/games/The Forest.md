@@ -17,13 +17,12 @@ genre:
   - Adventure
 tags:
   - survival
-  - horror
   - open_world
   - crafting
   - adventure
-  - building
   - survival_horror
   - action
+  - base-building
 game_status: Пройдено
 rating: 6
 platform:

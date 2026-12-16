@@ -7,7 +7,7 @@ title: Old Market Simulator
 aliases:
 category:
   - games
-playtime: 13.0
+playtime: 13
 last_played: 2025-08-07
 positive: 3178
 negative: 383
@@ -16,8 +16,10 @@ genre:
   - Simulation
 tags:
   - simulation
-  - online_co-op
   - management
+  - trading
+  - co-op
+  - cute
 game_status: Пройдено
 rating: 5
 platform:

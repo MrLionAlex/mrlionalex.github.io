@@ -37,4 +37,4 @@ A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the 
 
 ---
 ## Ссылки
-- [[Control Ultimate Edition]]
+- [[Control]]

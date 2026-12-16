@@ -22,6 +22,7 @@ tags:
   - atmospheric
   - sci-fi
   - philosophical
+  - dystopian
 game_status: Пройдено
 rating: 5
 platform:

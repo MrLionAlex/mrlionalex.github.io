@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2012-11-25 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Legend of Grimrock
 aliases:
 category:
@@ -22,14 +22,15 @@ tags:
   - grid-based_movement
   - indie
   - fantasy
-  - old_school
   - adventure
-  - party-based_rpg
-  - singleplayer
-  - first-person
-game_status:
-rating:
+  - puzzle
+  - old_school
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 ---
 ## Описание
 Используйте Dungeon Editor, чтобы создавать совершенно новые приключения и испытания для игроков по всему миру.

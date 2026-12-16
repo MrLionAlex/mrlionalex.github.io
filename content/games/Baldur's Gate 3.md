@@ -40,6 +40,6 @@ steamId: 1086940
 
 ---
 ## Ссылки
-- [[Baldur's Gate II Enhanced Edition]]
-- [[Icewind Dale Enhanced Edition]]
-- [[Neverwinter Nights Enhanced Edition]]
+- [[Baldur's Gate 2]]
+- [[Icewind Dale]]
+- [[Neverwinter Nights]]

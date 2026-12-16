@@ -1,8 +1,8 @@
 ---
 created: 2017-09-27 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: "Kingdom: New Lands"
 aliases:
 category:
@@ -14,31 +14,30 @@ negative: 1428
 release_date: 2016-08-09
 genre:
   - Indie
-  - Simulation
   - Strategy
+  - Adventure
 tags:
   - tower_defense
-  - basebuilding
-  - survival
   - minimalist
-  - exploration
-  - roguelike
-  - roguelite
   - strategy
-  - building
-  - colony_sim
-game_status:
-rating:
+  - base-building
+  - medieval
+  - fantasy
+  - atmospheric
+  - pixel
+  - indie
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
 cover: /static/games/covers/496300.jpg
 steamId: 496300
 ---
 
 ## Описание
-В игре Kingdom: New Lands вы столкнетесь с различными задачами, справиться с которыми помогут предметы, персонажи и загадочные статуи. Однако сначала вам предстоит понять, как именно использовать эту помощь в постройке и защите собственного королевства.
+**В игре Kingdom: New Lands** вы столкнетесь с различными задачами, справиться с которыми помогут предметы, персонажи и загадочные статуи. Однако сначала вам предстоит понять, как именно использовать эту помощь в постройке и защите собственного королевства.
 
 ---
 ## Ссылки
-- [[Kingdom Classic]]
 - [[Kingdom Two Crowns]]
-- [[Kingdom Eighties]]

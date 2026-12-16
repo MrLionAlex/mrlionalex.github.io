@@ -18,7 +18,6 @@ genre:
 tags:
   - casual
   - funny
-  - colorful
   - nature
   - cute
   - stylized

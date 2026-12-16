@@ -2,7 +2,7 @@
 created: 2025-05-06 08:00
 updated: 2026-12-13T21:50
 type: Game
-draft: true
+draft: false
 title: Rise of the Tomb Raider
 aliases:
 category:
@@ -19,19 +19,15 @@ tags:
   - adventure
   - action
   - female_protagonist
-  - singleplayer
-  - third_person
-  - open_world
-  - exploration
-  - actionadventure
-  - story_rich
   - survival
-game_status:
-rating:
+  - story
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/391220.jpg
 steamId: 391220
 ---
-
 ## Описание
 Издание Rise of the Tomb Raider: 20 Year Celebration включает в себя базовую версию игры и сезонный пропуск со всеми доступными дополнениями. Исследуйте поместье Крофт в новом дополнении Blood Ties и защищайте его от зомби в режиме Lara's Nightmare.

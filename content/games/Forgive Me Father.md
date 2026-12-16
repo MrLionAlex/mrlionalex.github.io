@@ -18,11 +18,11 @@ genre:
 tags:
   - fps
   - action
-  - retro
   - indie
   - stylized
   - lovecraft
   - shooter
+  - old_school
 game_status: Брошено
 rating: 5
 platform:

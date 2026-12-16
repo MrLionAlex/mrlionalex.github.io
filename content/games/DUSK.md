@@ -24,6 +24,7 @@ tags:
   - gore
   - soundtrack
   - indie
+  - old_school
 game_status: Брошено
 rating: 5
 platform:

@@ -13,10 +13,8 @@ positive: 38329
 negative: 1892
 release_date: 2026-10-28
 genre:
-  - Indie
   - Simulation
 tags:
-  - shop_keeper
   - simulation
   - trading
   - cyberpunk

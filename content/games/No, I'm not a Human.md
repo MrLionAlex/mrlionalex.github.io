@@ -1,8 +1,8 @@
 ---
 created: 2025-10-23 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: No, I'm not a Human
 aliases:
 category:
@@ -12,12 +12,21 @@ last_played: 2025-10-23
 release_date: 2025-09-15
 genre:
   - Indie
-  - Simulation
-game_status:
-rating:
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/3180070.jpg
 steamId: 3180070
+tags:
+  - psychological_horror
+  - indie
+  - story
+  - replay
+  - choices_matter
 ---
 
 ## Описание

@@ -19,7 +19,6 @@ tags:
   - strategy
   - city_builder
   - base-building
-  - building
   - management
   - resource_management
   - colony_sim

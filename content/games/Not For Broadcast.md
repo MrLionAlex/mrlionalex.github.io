@@ -18,9 +18,9 @@ genre:
 tags:
   - choices_matter
   - simulation
-  - dark_comedy
   - multiple_endings
   - 80s
+  - dark_humor
 game_status: Брошено
 rating: 4
 platform:

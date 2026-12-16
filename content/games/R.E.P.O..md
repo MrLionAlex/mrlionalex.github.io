@@ -19,6 +19,7 @@ tags:
   - co-op
   - physics
   - stealth
+  - replay
 game_status: Брошено
 rating: 5
 platform:

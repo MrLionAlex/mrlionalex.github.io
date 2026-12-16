@@ -20,6 +20,7 @@ tags:
   - shooter
   - isometric
   - indie
+  - old_school
 game_status: Пройдено
 rating: 5
 platform:

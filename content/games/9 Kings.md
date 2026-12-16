@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-01-20 08:00
 updated: 2026-12-14T05:20
 type: Game
-draft: true
+draft: false
 title: 9 Kings
 aliases:
 category:
@@ -13,23 +13,18 @@ positive: 23316
 negative: 1834
 release_date: 2026-11-12
 genre:
-  - RPG
   - Strategy
-  - Early Access
 tags:
   - strategy
   - rogue-like
-  - rpg
   - fantasy
-  - roguelike_deckbuilder
-  - rogue-lite
   - card_game
   - deckbuilding
-  - replay_value
-  - difficult
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/2784470.jpg
 steamId: 2784470
 ---

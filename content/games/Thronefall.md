@@ -2,7 +2,7 @@
 created: 2025-03-05 08:00
 updated: 2026-12-14T05:17
 type: Game
-draft: true
+draft: false
 title: Thronefall
 aliases:
 category:
@@ -13,22 +13,20 @@ positive: 22606
 negative: 951
 release_date: 2024-10-11
 genre:
-  - Action
   - Indie
   - Strategy
 tags:
   - tower_defense
   - strategy
   - city_builder
-  - minimalist
   - medieval
-  - action
-  - action_rts
   - base-building
-  - building
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/2239150.jpg
 steamId: 2239150
 ---

@@ -24,6 +24,7 @@ tags:
   - adventure
   - story
   - choices_matter
+  - old_school
 game_status: Пройдено
 rating: 6
 platform:

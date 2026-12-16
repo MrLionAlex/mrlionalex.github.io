@@ -21,6 +21,7 @@ tags:
   - platformer
   - puzzle
   - difficult
+  - minimalist
 game_status: Пройдено
 rating: 7
 platform:

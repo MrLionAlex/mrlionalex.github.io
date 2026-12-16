@@ -2,7 +2,7 @@
 created: 2021-10-13 08:00
 updated: 2026-12-13T21:44
 type: Game
-draft: true
+draft: false
 title: Frostpunk
 aliases:
 category:
@@ -22,8 +22,7 @@ tags:
   - strategy
   - colony_sim
   - steampunk
-  - building
-  - basebuilding
+  - base-building
 game_status: Пройдено
 rating: 6
 platform:

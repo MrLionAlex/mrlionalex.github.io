@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-02-21 08:00
 updated: 2026-12-12T06:23
 type: Game
-draft: true
+draft: false
 title: XCOM 2
 aliases:
 category:
@@ -18,21 +18,20 @@ tags:
   - strategy
   - turn-based_combat
   - tactical
-  - character_customization
-  - rpg
-  - turn-based_tactics
-  - singleplayer
   - sci-fi
-  - war
-  - military
-game_status:
-rating:
+  - base-building
+  - aliens
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/268500.jpg
 steamId: 268500
 ---
 ## Описание
-XCOM2 - это продолжение признанной игроками и критиками стратегии XCOM: Enemy Unknown. Двадцать лет минуло с тех пор, как человечество проиграло войну с захватчиками из другого мира, и на Земле теперь царит новый порядок. После лет работы в подполье, остаткам XCOM предстоит восстать из пепла и сокрушить врага.
+**XCOM 2** - это продолжение признанной игроками и критиками стратегии **XCOM: Enemy Unknown**. Двадцать лет минуло с тех пор, как человечество проиграло войну с захватчиками из другого мира, и на Земле теперь царит новый порядок. После лет работы в подполье, остаткам XCOM предстоит восстать из пепла и сокрушить врага.
 
 ---
 ## Ссылки

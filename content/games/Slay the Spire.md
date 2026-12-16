@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2025-12-26 08:00
 updated: 2026-12-13T05:12
 type: Game
@@ -16,19 +16,15 @@ genre:
   - Indie
   - Strategy
 tags:
-  - roguelike_deckbuilder
   - card_game
-  - card_battler
   - rogue-like
   - deckbuilding
-  - turn-based
   - strategy
-  - singleplayer
-  - rogue-lite
-  - replay_value
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/646570.jpg
 steamId: 646570
 ---

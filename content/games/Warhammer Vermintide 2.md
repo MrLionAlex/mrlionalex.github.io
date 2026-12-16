@@ -1,37 +1,35 @@
-﻿---
+---
 created: 2024-01-25 08:00
 updated: 2026-12-14T04:42
 type: Game
-draft: true
+draft: false
 title: "Warhammer: Vermintide 2"
 aliases:
 category:
   - games
-playtime: 43.0
+playtime: 43
 last_played: 2024-01-25
 positive: 77413
 negative: 13963
 release_date: 2018-03-08
 genre:
   - Action
-  - Indie
-  - RPG
 tags:
   - co-op
   - dark_fantasy
   - hack_and_slash
-  - multiplayer
-  - online_co-op
   - dwarves
   - gore
-  - pve
-  - first-person
   - fantasy
-game_status:
-rating:
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/552500.jpg
 steamId: 552500
 ---
 ## Описание
-Продолжение одобренной критиками игры Vermintide — это революционная экшн-игра, что поражает своей картинкой и выводит на новый уровень кооперативные игры от первого лица. Скорее вступайте в сражение!
+Продолжение одобренной критиками игры **Vermintide** — это революционная экшн-игра, что поражает своей картинкой и выводит на новый уровень кооперативные игры от первого лица. Скорее вступайте в сражение!

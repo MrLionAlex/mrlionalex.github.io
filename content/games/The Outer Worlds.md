@@ -14,9 +14,10 @@ negative: 4325
 release_date: 2020-10-23
 genre:
   - RPG
+  - Action
+  - Adventure
 tags:
   - open_world
-  - action_rpg
   - rpg
   - exploration
   - fps
@@ -24,6 +25,7 @@ tags:
   - choices_matter
   - sci-fi
   - story
+  - action
 game_status: Пройдено
 rating: 5
 platform:

@@ -18,14 +18,9 @@ genre:
 tags:
   - simulation
   - management
-  - medical_sim
-  - building
   - funny
-  - singleplayer
-  - strategy
   - sandbox
   - indie
-  - comedy
 game_status:
 rating:
 platform:

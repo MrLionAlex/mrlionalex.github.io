@@ -2,7 +2,7 @@
 created: 2020-01-01 08:00
 updated: 2026-12-13T05:12
 type: Game
-draft: true
+draft: false
 title: The Escapists 2
 aliases:
 category:
@@ -17,18 +17,18 @@ genre:
   - Simulation
   - Strategy
 tags:
-  - multiplayer
   - strategy
-  - pixel_graphics
-  - online_coop
-  - coop
-  - local_coop
   - crafting
   - simulation
-  - singleplayer
-game_status:
-rating:
+  - co-op
+  - local_co-op
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/641990.jpg
 steamId: 641990
 ---

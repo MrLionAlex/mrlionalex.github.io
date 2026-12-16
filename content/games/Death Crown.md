@@ -19,7 +19,6 @@ tags:
   - strategy
   - tower_defense
   - tactical
-  - difficult
   - fantasy
   - pixel
   - indie

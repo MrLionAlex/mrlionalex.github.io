@@ -2,7 +2,7 @@
 created: 2023-02-02 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: The Banner Saga
 aliases:
 category:
@@ -13,29 +13,29 @@ positive: 11999
 negative: 1516
 release_date: 2014-01-14
 genre:
-  - Indie
   - Rpg
-  - Strategy
+  - Indie
 tags:
-  - tactical_rpg
-  - turnbased
-  - strategy_rpg
-  - turnbased_strategy
-  - rpg
-  - strategy
   - choices_matter
   - story
   - hand-drawn
-game_status:
-rating:
+  - tactical
+  - turn-based_combat
+  - fantasy
+  - atmospheric
+  - indie
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/237990.jpg
 steamId: 237990
 ---
-
 ## Описание
 Погрузитесь в эпическую ролевую сагу о викингах, в которой каждое решение напрямую влияет на сюжет. Собирайте союзников, путешествуя со своим караваном по удивительному, но опасному маршруту.
 
-## Отзыв
-
+---
 ## Ссылки
+- [[The Banner Saga 2]]

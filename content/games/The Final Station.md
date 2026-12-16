@@ -2,7 +2,7 @@
 created: 2017-06-25 08:00
 updated: 2026-12-12T06:27
 type: Game
-draft: true
+draft: false
 title: The Final Station
 aliases:
 category:
@@ -17,7 +17,6 @@ genre:
   - Adventure
   - Indie
 tags:
-  - pixel_graphics
   - post-apocalyptic
   - survival
   - indie
@@ -26,9 +25,12 @@ tags:
   - action
   - trains
   - atmospheric
-game_status:
-rating:
+  - pixel
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/435530.jpg
 steamId: 435530
 ---

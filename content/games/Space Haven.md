@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-04-25 08:00
 updated: 2026-12-12T08:08
 type: Game
-draft: true
+draft: false
 title: Space Haven
 aliases:
 category:
@@ -14,23 +14,22 @@ negative: 1519
 release_date: 2026-05-13
 genre:
   - Indie
-  - RPG
   - Simulation
-  - Strategy
 tags:
   - base-building
   - space
   - colony_sim
-  - simulation
-  - strategy
   - survival
   - sci-fi
   - sandbox
-  - city_builder
   - management
-game_status:
-rating:
+  - replay
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/979110.jpg
 steamId: 979110
 ---

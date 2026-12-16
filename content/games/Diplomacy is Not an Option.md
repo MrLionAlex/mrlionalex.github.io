@@ -17,10 +17,10 @@ genre:
 tags:
   - medieval
   - zombies
-  - basebuilding
   - colony_sim
   - tower_defense
   - difficult
+  - city_builder
 game_status: Брошено
 rating: 5
 platform:

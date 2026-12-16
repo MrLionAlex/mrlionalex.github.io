@@ -13,13 +13,10 @@ positive: 36431
 negative: 1596
 release_date: 2021-08-11
 genre:
-  - Racing
   - Simulation
 tags:
   - simulation
-  - sandbox
-  - moddable
-  - driving
+  - cars
 game_status: Брошено
 rating: 5
 platform:

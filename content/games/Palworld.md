@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2026-09-08 08:00
 updated: 2026-12-14T05:10
 type: Game
-draft: true
+draft: false
 title: Palworld
 aliases:
 category:
@@ -15,22 +15,19 @@ release_date: 2026-07-09
 genre:
   - Action
   - Adventure
-  - Indie
-  - RPG
 tags:
   - open_world
   - survival
-  - creature_collector
-  - multiplayer
-  - open_world_survival_craft
-  - online_co-op
   - crafting
-  - indie
   - co-op
   - adventure
-game_status:
+  - action
+game_status: Ожидает
 rating:
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1623730.jpg
 steamId: 1623730
 ---

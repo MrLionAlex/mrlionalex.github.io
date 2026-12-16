@@ -2,7 +2,7 @@
 created: 2018-07-28 08:00
 updated: 2026-12-14T04:38
 type: Game
-draft: true
+draft: false
 title: Kingdom Rush Frontiers
 aliases:
 category:
@@ -14,19 +14,19 @@ negative: 363
 release_date: 2016-07-25
 genre:
   - Strategy
+  - Indie
 tags:
   - tower_defense
   - strategy
-  - singleplayer
-  - difficult
   - fantasy
-  - choices_matter
   - funny
-  - casual
-  - magic
-game_status:
-rating:
+  - indie
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/458710.jpg
 steamId: 458710
 ---

@@ -2,7 +2,7 @@
 created: 2018-06-29 08:00
 updated: 2026-12-13T21:55
 type: Game
-draft: true
+draft: false
 title: Oxygen Not Included
 aliases:
 category:
@@ -20,16 +20,16 @@ tags:
   - base-building
   - survival
   - resource_management
-  - building
-  - singleplayer
   - management
   - sandbox
-  - simulation
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/457140.jpg
 steamId: 457140
 ---
 ## Описание
-Oxygen Not Included — симулятор космической колонии. В недрах инопланетного астероида вашему трудолюбивому экипажу предстоит постичь тонкости разных наук, дать отпор диковинным формам жизни и освоить чудеса космических технологий — таков путь к выживанию... и возможному процветанию.
+**Oxygen Not Included** — симулятор космической колонии. В недрах инопланетного астероида вашему трудолюбивому экипажу предстоит постичь тонкости разных наук, дать отпор диковинным формам жизни и освоить чудеса космических технологий — таков путь к выживанию... и возможному процветанию.

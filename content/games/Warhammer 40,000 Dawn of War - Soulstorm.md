@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-08-08 08:00
 updated: 2026-12-12T06:15
 type: Game
-draft: true
+draft: false
 title: "Warhammer 40,000: Dawn of War - Soulstorm"
 aliases:
 category:
@@ -18,16 +18,13 @@ tags:
   - warhammer_40k
   - strategy
   - rts
-  - base-building
   - sci-fi
-  - multiplayer
-  - real-time
-  - games_workshop
-  - singleplayer
-  - futuristic
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/9450.jpg
 steamId: 9450
 ---
@@ -37,6 +34,6 @@ steamId: 9450
 ---
 ## Ссылки
 - [[Warhammer 40,000 Boltgun]]
-- [[Warhammer 40,000 Dawn of War II - Anniversary Edition]]
-- [[Warhammer 40,000 Space Marine - Anniversary Edition]]
+- [[Warhammer 40,000 Dawn of War II]]
+- [[Warhammer 40,000 Space Marine]]
 - [[Warhammer 40,000 Space Marine 2]]

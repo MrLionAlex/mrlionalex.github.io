@@ -7,7 +7,7 @@ title: Crysis Remastered
 aliases:
 category:
   - games
-playtime: 6.0
+playtime: 6
 last_played: 2024-08-01
 positive: 9972
 negative: 3146
@@ -21,6 +21,7 @@ tags:
   - sci-fi
   - aliens
   - futuristic
+  - remaster
 game_status: Пройдено
 rating: 5
 platform:

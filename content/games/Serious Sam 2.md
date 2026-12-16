@@ -18,7 +18,6 @@ tags:
   - action
   - fps
   - co-op
-  - comedy
   - shooter
   - funny
   - aliens

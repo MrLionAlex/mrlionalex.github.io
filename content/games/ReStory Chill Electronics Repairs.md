@@ -1,8 +1,8 @@
 ---
 created: 2026-08-13 08:00
-updated:
+updated: 2026-12-12T12:12:00
 type: Game
-draft: true
+draft: false
 title: "ReStory: Chill Electronics Repairs"
 aliases:
 category:
@@ -13,12 +13,19 @@ release_date: 2026-08-06
 genre:
   - Indie
   - Simulation
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - mouse
+  - twitch
 cover: /static/games/covers/3812600.jpg
 steamId: 3812600
+tags:
+  - trading
+  - management
+  - cute
+  - indie
 ---
-
 ## Описание
 Управляйте уютной мастерской по ремонту электроники в Токио середины 2000-х. Развивайте бизнес, ремонтируйте культовые игровые приставки, мобильники, плееры и другие олдскульные девайсы. Общайтесь с клиентами и принимайте важные решения, которые повлияют на их жизни и судьбу вашей мастерской.

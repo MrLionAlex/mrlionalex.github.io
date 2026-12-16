@@ -17,7 +17,6 @@ genre:
   - Adventure
   - Indie
 tags:
-  - multiplayer
   - rogue-like
   - hack_and_slash
   - dungeon_crawler

@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-09-21 08:00
 updated: 2026-12-14T05:10
 type: Game
-draft: true
+draft: false
 title: V Rising
 aliases:
 category:
@@ -15,21 +15,20 @@ release_date: 2024-05-08
 genre:
   - Action
   - Adventure
-  - Massively Multiplayer
 tags:
   - survival
   - open_world
   - base-building
   - vampires
-  - multiplayer
   - crafting
-  - online_co-op
-  - pve
-  - building
-  - character_customization
-game_status:
-rating:
+  - co-op
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/1604030.jpg
 steamId: 1604030
 ---

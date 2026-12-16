@@ -7,28 +7,21 @@ title: "The Dungeon Of Naheulbeuk: The Amulet Of Chaos"
 aliases:
 category:
   - games
-playtime: 41.0
+playtime: 41
 last_played: 2024-11-04
 positive: 6104
 negative: 852
 release_date: 2020-09-17
 genre:
-  - Action
   - Adventure
-  - Indie
   - RPG
-  - Strategy
 tags:
   - rpg
-  - turn-based_tactics
   - adventure
-  - turn-based
-  - singleplayer
-  - strategy
-  - turn-based_strategy
-  - action
-  - character_customization
   - dungeon_crawler
+  - turn-based_combat
+  - funny
+  - fantasy
 game_status: Пройдено
 rating: 6
 platform:

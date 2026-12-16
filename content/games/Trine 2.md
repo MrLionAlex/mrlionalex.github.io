@@ -2,7 +2,7 @@
 created: 2023-09-17 08:00
 updated: 2026-12-13T21:13
 type: Game
-draft: true
+draft: false
 title: Trine 2
 aliases:
 category:

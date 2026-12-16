@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-01-15 08:00
 updated: 2026-12-13T05:30
 type: Game
-draft: true
+draft: false
 title: Loop Hero
 aliases:
 category:
@@ -14,22 +14,21 @@ negative: 2484
 release_date: 2021-03-04
 genre:
   - Indie
-  - RPG
   - Strategy
 tags:
-  - tactical
   - rogue-like
-  - pixel_graphics
   - deckbuilding
-  - rogue-lite
   - indie
-  - choices_matter
-  - resource_management
   - card_game
-  - strategy_rpg
-game_status:
-rating:
+  - pixel
+  - management
+game_status: Брошено
+rating: 5
 platform:
+  - switch
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1282730.jpg
 steamId: 1282730
 ---

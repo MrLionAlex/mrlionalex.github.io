@@ -17,11 +17,11 @@ genre:
 tags:
   - cats
   - hidden_object
-  - cozy
   - puzzle
   - minimalist
   - relaxing
   - point_and_click
+  - cute
 game_status: Пройдено
 rating: 5
 platform:

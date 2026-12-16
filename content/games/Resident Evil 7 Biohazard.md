@@ -23,7 +23,7 @@ tags:
   - gore
   - puzzle
   - atmospheric
-  - remake
+  - adventure
 game_status: Пройдено
 rating: 7
 platform:

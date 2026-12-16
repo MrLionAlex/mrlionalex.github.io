@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-05-25 08:00
 updated: 2026-12-13T04:20
 type: Game
-draft: true
+draft: false
 title: Starbound
 aliases:
 category:
@@ -15,23 +15,23 @@ release_date: 2016-07-22
 genre:
   - Action
   - Adventure
-  - Casual
   - Indie
-  - RPG
 tags:
-  - open_world_survival_craft
   - sandbox
   - survival
   - space
   - adventure
   - crafting
-  - pixel_graphics
-  - online_co-op
-  - multiplayer
   - open_world
-game_status:
-rating:
+  - co-op
+  - base-building
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/211820.jpg
 steamId: 211820
 ---

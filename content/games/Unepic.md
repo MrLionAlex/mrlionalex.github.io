@@ -1,8 +1,8 @@
 ---
 created: 2021-07-22 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Unepic
 aliases:
 category:
@@ -15,20 +15,20 @@ release_date: 2014-07-25
 genre:
   - Action
   - Indie
-  - RPG
 tags:
-  - rpg
   - indie
-  - metroidvania
   - platformer
   - action
   - comedy
   - exploration
   - fantasy
   - adventure
-game_status:
-rating:
+  - pixel
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
 cover: /static/games/covers/233980.jpg
 steamId: 233980
 ---

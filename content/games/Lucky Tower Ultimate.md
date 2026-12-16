@@ -1,8 +1,8 @@
 ---
 created: 2026-06-27 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Lucky Tower Ultimate
 aliases:
 category:
@@ -17,7 +17,6 @@ genre:
   - Indie
 tags:
   - dungeon_crawler
-  - procedural_generation
   - adventure
   - dark_humor
   - difficult
@@ -28,11 +27,10 @@ game_status: Брошено
 rating: 5
 platform:
   - fullpc
-  - kb
-  - mouse
+  - controller
   - twitch
 cover: /static/games/covers/1700270.jpg
 steamId: 1700270
 ---
 ## Описание
-Попробуйте сбежать из ужасной, жутко смешной и вероломно меняющейся башни в мультяшном roguelite-приключении для геройских героев с нешуточным чувством юмора!
+Попробуйте сбежать из ужасной, жутко смешной и вероломно меняющейся башни в мультяшном #rogue-like приключении для геройских героев с нешуточным чувством юмора!

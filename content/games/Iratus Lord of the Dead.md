@@ -20,13 +20,12 @@ tags:
   - rpg
   - strategy
   - indie
-  - turnbased_combat
   - roguelike
   - villain_protagonist
   - dark_fantasy
   - roguelite
   - dark
-  - turnbased
+  - turn-based_combat
 game_status:
 rating:
 platform:

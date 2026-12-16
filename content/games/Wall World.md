@@ -15,12 +15,10 @@ release_date: 2023-04-05
 genre:
   - Indie
 tags:
-  - rogue-lite
-  - mining
-  - tower_defense
   - rogue-like
   - exploration
   - mechs
+  - indie
 game_status: Пройдено
 rating: 6
 platform:

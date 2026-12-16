@@ -14,23 +14,20 @@ negative: 1161
 release_date: 2018-02-27
 genre:
   - Indie
-  - Rpg
-  - Simulation
   - Strategy
 tags:
   - strategy
-  - turnbased_strategy
   - indie
-  - pixel_graphics
-  - turnbased_tactics
   - mechs
-  - roguelike
-  - puzzle
-  - turnbased
-  - roguelite
-game_status:
-rating:
+  - pixel
+  - rogue-like
+  - turn-based_combat
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/590380.jpg
 steamId: 590380
 ---

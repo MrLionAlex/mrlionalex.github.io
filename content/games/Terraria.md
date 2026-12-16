@@ -22,7 +22,6 @@ tags:
   - survival
   - adventure
   - crafting
-  - building
   - exploration
   - pixel
 game_status: Пройдено

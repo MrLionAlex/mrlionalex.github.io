@@ -16,12 +16,11 @@ genre:
   - Strategy
   - Free To Play
 tags:
-  - free_to_play
   - moba
   - strategy
   - co-op
 game_status: Брошено
-rating: 3
+rating: 4
 platform:
   - fullpc
   - kb

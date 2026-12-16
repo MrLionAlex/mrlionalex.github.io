@@ -19,8 +19,8 @@ genre:
 tags:
   - action
   - souls-like
-  - action-adventure
   - samurai
+  - adventure
 game_status: Пройдено
 rating: 7
 platform:

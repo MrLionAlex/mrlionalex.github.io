@@ -23,7 +23,6 @@ tags:
   - hand-drawn
   - exploration
   - casual
-  - platformer
   - indie
 game_status: Пройдено
 rating: 3

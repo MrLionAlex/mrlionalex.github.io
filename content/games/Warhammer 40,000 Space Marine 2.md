@@ -2,7 +2,7 @@
 created: 2025-03-10 08:00
 updated: 2026-12-14T05:15
 type: Game
-draft: true
+draft: false
 title: "Warhammer 40,000: Space Marine 2"
 aliases:
 category:
@@ -15,25 +15,25 @@ release_date: 2024-09-09
 genre:
   - Action
   - Adventure
-  - Rpg
 tags:
-  - coop
   - action
-  - thirdperson_shooter
-  - multiplayer
-  - pve
   - adventure
-  - third_person
-  - actionadventure
-  - scifi
-  - singleplayer
-game_status:
-rating:
+  - co-op
+  - sci-fi
+  - warhammer_40k
+  - shooter
+  - hack_and_slash
+  - gore
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/2183900.jpg
 steamId: 2183900
 ---
-
 ## Описание
 Обретите сверхчеловеческую мощь космодесантника. Пустите в ход смертоносные навыки и разрушительное оружие, чтобы истребить безжалостных тиранидов. Защитите Империум в ярких одиночных боях или многопользовательских режимах с видом от третьего лица.
 
@@ -41,5 +41,5 @@ steamId: 2183900
 ## Ссылки
 - [[Warhammer 40,000 Boltgun]]
 - [[Warhammer 40,000 Dawn of War - Soulstorm]]
-- [[Warhammer 40,000 Dawn of War II - Anniversary Edition]]
-- [[Warhammer 40,000 Space Marine - Anniversary Edition]]
+- [[Warhammer 40,000 Dawn of War II]]
+- [[Warhammer 40,000 Space Marine]]
