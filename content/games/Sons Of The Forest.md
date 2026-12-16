@@ -21,9 +21,7 @@ tags:
   - co-op
   - survival_horror
   - base-building
-  - horror
   - crafting
-  - building
 game_status: Пройдено
 rating: 7
 platform:

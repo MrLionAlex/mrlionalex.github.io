@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-10-05 08:00
 updated: 2026-12-13T05:27
 type: Game
-draft: true
+draft: false
 title: Mindustry
 aliases:
 category:
@@ -19,15 +19,15 @@ tags:
   - base-building
   - tower_defense
   - resource_management
-  - rts
   - strategy
-  - building
   - sandbox
-  - multiplayer
   - co-op
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1127400.jpg
 steamId: 1127400
 ---

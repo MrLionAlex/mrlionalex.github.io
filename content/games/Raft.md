@@ -20,7 +20,6 @@ tags:
   - co-op
   - crafting
   - open_world
-  - building
   - base-building
   - adventure
 game_status: Брошено

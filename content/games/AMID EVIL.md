@@ -2,7 +2,7 @@
 created: 2023-01-29 08:00
 updated: 2026-12-12T08:06
 type: Game
-draft: true
+draft: false
 title: AMID EVIL
 aliases:
 category:
@@ -16,19 +16,17 @@ genre:
   - Action
   - Adventure
 tags:
-  - old_school
-  - boomer_shooter
-  - arena_shooter
   - fps
   - sci-fi
   - magic
-  - surreal
   - shooter
-  - first-person
-  - psychedelic
-game_status:
-rating:
+  - action
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/673130.jpg
 steamId: 673130
 ---

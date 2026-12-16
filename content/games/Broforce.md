@@ -14,8 +14,6 @@ negative: 1500
 release_date: 2015-10-15
 genre:
   - Action
-  - Adventure
-  - Casual
   - Indie
 tags:
   - action
@@ -23,7 +21,6 @@ tags:
   - local_co-op
   - indie
   - shooter
-  - side_scroller
   - pixel
 game_status: Брошено
 rating: 4

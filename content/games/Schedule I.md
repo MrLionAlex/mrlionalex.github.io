@@ -21,14 +21,14 @@ genre:
 tags:
   - simulation
   - crime
-  - coop
   - management
   - multiplayer
   - open_world
   - firstperson
   - crafting
   - automation
-  - basebuilding
+  - base-building
+  - co-op
 game_status:
 rating:
 platform:

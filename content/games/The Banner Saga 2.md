@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-02-03 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: The Banner Saga 2
 aliases:
 category:
@@ -13,25 +13,29 @@ positive: 2869
 negative: 325
 release_date: 2016-04-19
 genre:
+  - Rpg
   - Indie
-  - RPG
-  - Strategy
 tags:
-  - rpg
-  - story_rich
-  - strategy
-  - turn-based_strategy
-  - indie
   - choices_matter
-  - atmospheric
-  - turn-based
+  - story
+  - hand-drawn
+  - tactical
+  - turn-based_combat
   - fantasy
-  - singleplayer
-game_status:
-rating:
+  - atmospheric
+  - indie
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/281640.jpg
 steamId: 281640
 ---
 ## Описание
-Игра The Banner Saga 2 – это продолжение захватывающей саги, получившей множество наград и номинированной на премию BAFTA. Игра начинается вскоре после событий The Banner Saga.
+Игра **The Banner Saga 2** – это продолжение захватывающей саги, получившей множество наград и номинированной на премию BAFTA. Игра начинается вскоре после событий [[The Banner Saga]].
+
+---
+## Ссылки
+- [[The Banner Saga]]

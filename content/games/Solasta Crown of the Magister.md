@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-02-10 08:00
 updated: 2026-12-13T05:26
 type: Game
-draft: true
+draft: false
 title: "Solasta: Crown of the Magister"
 aliases:
 category:
@@ -15,21 +15,22 @@ release_date: 2021-05-27
 genre:
   - Adventure
   - RPG
-  - Strategy
 tags:
   - fantasy
   - rpg
-  - character_customization
-  - story_rich
   - turn-based_combat
   - adventure
   - choices_matter
-  - top-down
-  - strategy_rpg
-  - co-op_campaign
-game_status:
-rating:
+  - story
+  - replay
+  - co-op
+  - dungeons_and_dragons
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1096530.jpg
 steamId: 1096530
 ---

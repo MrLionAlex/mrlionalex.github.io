@@ -15,18 +15,13 @@ release_date: 2014-06-11
 genre:
   - Action
   - Indie
-  - RPG
 tags:
   - action
   - shooter
   - top-down
   - gore
   - indie
-  - top-down_shooter
   - local_co-op
-  - twin_stick_shooter
-  - rpg
-  - classic
 game_status: Пройдено
 rating: 5
 platform:

@@ -2,7 +2,7 @@
 created: 2024-07-30 08:00
 updated: 2026-12-14T04:55
 type: Game
-draft: true
+draft: false
 title: Songs of Conquest
 aliases:
 category:
@@ -14,25 +14,25 @@ negative: 1779
 release_date: 2024-05-20
 genre:
   - Adventure
-  - Rpg
   - Strategy
 tags:
-  - local_multiplayer
-  - turnbased_tactics
   - tactical
   - 4x
-  - turnbased_strategy
-  - turnbased_combat
   - fantasy
-  - strategy_rpg
-  - pixel_graphics
   - strategy
-game_status:
-rating:
+  - pixel
+  - co-op
+  - local_co-op
+  - turn-based_strategy
+  - turn-based_combat
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/867210.jpg
 steamId: 867210
 ---
-
 ## Описание
 Создавайте армии, изучайте заклинания и ведите свою империю к вечной славе в пошаговой стратегии, собравшей в себе лучшие из классических механик.

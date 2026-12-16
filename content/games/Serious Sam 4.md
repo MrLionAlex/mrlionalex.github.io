@@ -19,7 +19,6 @@ tags:
   - fps
   - co-op
   - shooter
-  - comedy
   - aliens
 game_status: Брошено
 rating: 4

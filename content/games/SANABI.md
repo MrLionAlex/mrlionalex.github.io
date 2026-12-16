@@ -2,7 +2,7 @@
 created: 2026-04-26 08:00
 updated: 2026-12-14T05:09
 type: Game
-draft: true
+draft: false
 title: SANABI
 aliases:
 category:
@@ -17,19 +17,21 @@ genre:
   - Adventure
   - Indie
 tags:
-  - pixel_graphics
-  - story_rich
   - action
   - cyberpunk
   - adventure
-  - singleplayer
   - indie
-  - action-adventure
-game_status:
-rating:
+  - pixel
+  - platformer
+  - story
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - controller
+  - twitch
 cover: /static/games/covers/1562700.jpg
 steamId: 1562700
 ---
 ## Описание
-SANABI — это увлекательный экшен-платформер, действие которого разворачивается в антиутопическом мире. Вы — легендарный ветеран с механической рукой, которая поможет прыгать с утесов и небоскребов, уворачиваться от пуль и побеждать противников.
+**SANABI** — это увлекательный экшен-платформер, действие которого разворачивается в антиутопическом мире. Вы — легендарный ветеран с механической рукой, которая поможет прыгать с утесов и небоскребов, уворачиваться от пуль и побеждать противников.

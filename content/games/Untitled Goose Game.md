@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-03-02 08:00
 updated: 2026-12-14T04:54
 type: Game
-draft: true
+draft: false
 title: Untitled Goose Game
 aliases:
 category:
@@ -13,22 +13,21 @@ positive: 22260
 negative: 1039
 release_date: 2020-09-23
 genre:
-  - Action
   - Indie
 tags:
   - funny
-  - villain_protagonist
-  - multiplayer
   - co-op
   - cute
   - puzzle
   - comedy
   - indie
   - stealth
-  - singleplayer
-game_status:
-rating:
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - controller
+  - twitch
 cover: /static/games/covers/837470.jpg
 steamId: 837470
 ---

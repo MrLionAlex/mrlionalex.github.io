@@ -2,7 +2,7 @@
 created: 2024-12-13 08:00
 updated: 2026-12-14T05:03
 type: Game
-draft: true
+draft: false
 title: "Potion Craft: Alchemist Simulator"
 aliases:
 category:
@@ -13,23 +13,22 @@ positive: 35853
 negative: 2743
 release_date: 2022-12-13
 genre:
-  - Indie
   - Simulation
 tags:
   - crafting
-  - singleplayer
   - relaxing
   - simulation
   - medieval
   - management
   - indie
   - resource_management
-  - sandbox
-game_status:
-rating:
+game_status: Пройдено
+rating: 7
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/1210320.jpg
 steamId: 1210320
 ---
 ## Описание
-Potion Craft – симулятор алхимика, в котором вы физически взаимодействуете с ингредиентами и инструментами в процессе варки зелий. Придумывайте новые рецепты, привлекайте клиентов и экспериментируйте! На вас рассчитывает весь город!
+**Potion Craft** – симулятор алхимика, в котором вы физически взаимодействуете с ингредиентами и инструментами в процессе варки зелий. Придумывайте новые рецепты, привлекайте клиентов и экспериментируйте! На вас рассчитывает весь город!

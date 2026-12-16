@@ -23,6 +23,7 @@ tags:
   - puzzle
   - atmospheric
   - remake
+  - adventure
 game_status: Брошено
 rating: 5
 platform:

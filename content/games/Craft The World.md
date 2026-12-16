@@ -20,9 +20,9 @@ tags:
   - colony_sim
   - crafting
   - sandbox
-  - building
   - survival
   - indie
+  - base-building
 game_status: Пройдено
 rating: 5
 platform:

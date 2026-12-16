@@ -1,6 +1,6 @@
 ---
 created: 2026-02-26 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
 draft: true
 title: Summer of '58
@@ -18,21 +18,20 @@ genre:
   - Simulation
 tags:
   - horror
-  - thriller
   - atmospheric
   - psychological_horror
   - walking_simulator
-  - firstperson
-  - cinematic
   - realistic
-  - psychological
-  - dark
-game_status:
-rating:
+  - adventure
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/1609080.jpg
 steamId: 1609080
 ---
-
 ## Описание
 Летом 2008 года. Главный герой, по просьбам подписчиков, отправляется в Россию, чтобы исследовать заброшенный лагерь «Юность». Местные жители говорят, что в этом месте обитают неупокоенные души. Это нужно будет проверить.

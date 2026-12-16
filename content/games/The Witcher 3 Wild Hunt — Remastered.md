@@ -37,4 +37,4 @@ steamId: 292030
 
 ---
 ## Ссылки
-- [[The Witcher 2 Assassins of Kings Enhanced Edition]]
+- [[The Witcher 2 Assassins of Kings]]

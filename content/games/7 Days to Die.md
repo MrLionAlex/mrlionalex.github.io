@@ -18,15 +18,13 @@ genre:
 tags:
   - survival
   - zombies
-  - multiplayer
   - open_world
   - base-building
   - post-apocalyptic
   - voxel
-  - building
   - co-op
 game_status: Пройдено
-rating: "6"
+rating: 6
 platform:
   - fullpc
   - kb

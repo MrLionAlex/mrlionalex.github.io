@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-07-03 08:00
 updated: 2026-12-14T04:46
 type: Game
-draft: true
+draft: false
 title: "Remnant: From the Ashes"
 aliases:
 category:
@@ -22,14 +22,14 @@ tags:
   - co-op
   - rpg
   - adventure
-  - third-person_shooter
-  - multiplayer
-  - online_co-op
   - shooter
   - post-apocalyptic
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/617290.jpg
 steamId: 617290
 ---

@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2022-12-06 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Xenonauts
 aliases:
 category:
@@ -14,22 +14,20 @@ negative: 517
 release_date: 2014-06-16
 genre:
   - Indie
-  - Simulation
   - Strategy
 tags:
-  - turn-based_tactics
-  - turn-based_strategy
   - turn-based_combat
   - base-building
-  - grand_strategy
   - management
-  - singleplayer
   - strategy
   - tactical
   - aliens
-game_status:
-rating:
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/223830.jpg
 steamId: 223830
 ---

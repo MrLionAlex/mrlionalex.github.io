@@ -19,11 +19,11 @@ tags:
   - action
   - retro
   - indie
-  - side_scroller
   - arcade
   - shooter
   - local_co-op
   - pixel
+  - old_school
 game_status: Брошено
 rating: 5
 platform:
@@ -35,4 +35,4 @@ cover: /static/games/covers/609110.jpg
 steamId: 609110
 ---
 ## Описание
-Люди в Blazing Chrome находятся на грани вымирания, тщетно пытаясь урвать хотя бы крохи власти у своих безжалостных стальных хозяев, захвативших мир.
+Люди в **Blazing Chrome** находятся на грани вымирания, тщетно пытаясь урвать хотя бы крохи власти у своих безжалостных стальных хозяев, захвативших мир.

@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-07-02 08:00
 updated: 2026-12-14T04:52
 type: Game
-draft: true
+draft: false
 title: The Riftbreaker
 aliases:
 category:
@@ -21,20 +21,19 @@ genre:
   - Strategy
 tags:
   - base-building
-  - online_co-op
-  - multiplayer
   - tower_defense
-  - survival
-  - action_rpg
   - hack_and_slash
-  - exploration
   - sandbox
-  - building
-game_status:
-rating:
+  - co-op
+  - shooter
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/780310.jpg
 steamId: 780310
 ---
 ## Описание
-The Riftbreaker — динамичная игра в жанре выживания с элементами ролевого боевика и строительством базы. Играйте в одиночку или в кооперативе до 4 человек. Стройте свою базу, создавайте мощное оружие и исследуйте новые технологии, чтобы выжить.
+**The Riftbreaker** — динамичная игра в жанре выживания с элементами ролевого боевика и строительством базы. Играйте в одиночку или в кооперативе до 4 человек. Стройте свою базу, создавайте мощное оружие и исследуйте новые технологии, чтобы выжить.

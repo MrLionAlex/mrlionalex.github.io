@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-11-03 08:00
 updated: 2026-12-14T04:59
 type: Game
-draft: true
+draft: false
 title: Superliminal
 aliases:
 category:
@@ -13,22 +13,18 @@ positive: 27412
 negative: 1515
 release_date: 2020-11-05
 genre:
-  - Action
   - Adventure
 tags:
   - puzzle
-  - first-person
   - surreal
-  - psychological
   - physics
-  - singleplayer
-  - thriller
-  - story_rich
-  - psychedelic
-  - psychological_horror
-game_status:
-rating:
+  - adventure
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1049410.jpg
 steamId: 1049410
 ---

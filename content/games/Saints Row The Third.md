@@ -19,12 +19,7 @@ tags:
   - action
   - comedy
   - co-op
-  - third-person_shooter
   - funny
-  - character_customization
-  - sandbox
-  - third_person
-  - online_co-op
 game_status: Пройдено
 rating: 6
 platform:
@@ -36,7 +31,3 @@ steamId: 55230
 ---
 ## Описание
 Приготовьтесь стать участником самых нелепых событий из когда-либо виденных в играх, помогая Святым 3-й улицы в борьбе с Синдикатом!
-
----
-## Ссылки
-- [[Saints Row IV]]

@@ -1,8 +1,8 @@
 ---
 created: 2026-02-18 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Office After Hours
 aliases:
 category:
@@ -11,15 +11,23 @@ playtime: 1.7
 last_played: 2026-02-18
 release_date: 2025-06-02
 genre:
-  - Adventure
   - Indie
   - Simulation
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/3207300.jpg
 steamId: 3207300
+tags:
+  - psychological_horror
+  - walking_simulator
+  - anomaly_search
+  - indie
+  - mystery
 ---
-
 ## Описание
 Найди аномалии и найди скрытые подсказки, чтобы сбежать из офиса, где переработка становится странной, а эксперименты случаются чаще, чем перерывы на кофе.

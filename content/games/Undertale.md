@@ -2,7 +2,7 @@
 created: 2024-06-20 08:00
 updated: 2026-12-13T04:58
 type: Game
-draft: true
+draft: false
 title: Undertale
 aliases:
 category:
@@ -14,20 +14,21 @@ negative: 10719
 release_date: 2015-09-15
 genre:
   - Indie
-  - RPG
 tags:
-  - great_soundtrack
-  - story_rich
   - choices_matter
   - multiple_endings
-  - pixel_graphics
   - funny
-  - rpg
-  - singleplayer
   - indie
-game_status:
-rating:
+  - story
+  - soundtrack
+  - pixel
+  - cute
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/391540.jpg
 steamId: 391540
 ---

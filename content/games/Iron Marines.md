@@ -1,8 +1,8 @@
 ---
 created: 2019-12-14 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Iron Marines
 aliases:
 category:
@@ -13,26 +13,24 @@ positive: 1379
 negative: 399
 release_date: 2019-05-15
 genre:
-  - Action
   - Casual
   - Indie
   - Strategy
 tags:
-  - rts
   - strategy
-  - scifi
-  - singleplayer
-  - action
-  - adventure
   - aliens
   - indie
-  - cartoony
-game_status:
-rating:
+  - rts
+  - sci-fi
+  - cartoon
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/931280.jpg
 steamId: 931280
 ---
-
 ## Описание
 Стратегические бои в реальном времени и фантастические миры! Галактика зовет!

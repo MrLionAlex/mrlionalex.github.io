@@ -19,11 +19,9 @@ genre:
 tags:
   - colony_sim
   - crafting
-  - pve
   - base-building
   - survival
   - sandbox
-  - mining
 game_status: Брошено
 rating: 4
 platform:

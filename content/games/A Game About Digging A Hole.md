@@ -16,9 +16,7 @@ genre:
   - Adventure
   - Indie
 tags:
-  - mining
   - sandbox
-  - voxel
   - simulation
   - indie
 game_status: Пройдено

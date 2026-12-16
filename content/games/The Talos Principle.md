@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-05-18 08:00
 updated: 2026-12-13T21:36
 type: Game
-draft: true
+draft: false
 title: The Talos Principle
 aliases:
 category:
@@ -13,25 +13,25 @@ positive: 28029
 negative: 1431
 release_date: 2014-12-11
 genre:
-  - Action
   - Adventure
-  - Indie
 tags:
   - puzzle
   - philosophical
-  - first-person
   - sci-fi
-  - story_rich
   - atmospheric
-  - singleplayer
-  - great_soundtrack
   - robots
   - exploration
-game_status:
-rating:
+  - soundtrack
+  - story
+  - adventure
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/257510.jpg
 steamId: 257510
 ---
 ## Описание
-The Talos Principle - головоломка от первого лица в лучших традициях научно-философской фантастики. Разработана Croteam, создателями Serious Sam, в соавторстве с Томом Жубертом (FTL, The Swapper) и Йонасом Киратзесом (The Sea Will Claim Everything).
+**The Talos Principle** - головоломка от первого лица в лучших традициях научно-философской фантастики. Разработана Croteam, создателями Serious Sam, в соавторстве с Томом Жубертом (FTL, The Swapper) и Йонасом Киратзесом (The Sea Will Claim Everything).

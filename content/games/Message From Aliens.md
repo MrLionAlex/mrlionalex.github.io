@@ -1,8 +1,8 @@
 ---
 created: 2026-11-29 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Message From Aliens
 aliases:
 category:
@@ -13,11 +13,19 @@ release_date: 2026-11-01
 genre:
   - Indie
   - Strategy
-game_status:
-rating:
+game_status: Брошено
+rating: 7
 platform:
+  - fullpc
+  - mouse
+  - twitch
 cover: /static/games/covers/1858720.jpg
 steamId: 1858720
+tags:
+  - aliens
+  - sci-fi
+  - puzzle
+  - minimalist
 ---
 
 ## Описание

@@ -2,7 +2,7 @@
 created: 2014-07-30 08:00
 updated: 2026-12-13T04:14
 type: Game
-draft: true
+draft: false
 title: "XCOM: Enemy Unknown"
 aliases:
 category:
@@ -15,25 +15,23 @@ release_date: 2012-10-11
 genre:
   - Strategy
 tags:
-  - turnbased_strategy
   - tactical
   - strategy
-  - scifi
-  - turnbased
   - aliens
-  - singleplayer
-  - difficult
-  - basebuilding
-  - turnbased_tactics
-game_status:
-rating:
+  - sci-fi
+  - turn-based_combat
+  - base-building
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/200510.jpg
 steamId: 200510
 ---
-
 ## Описание
-The XCOM: Enemy Unknown - Slingshot Pack is Now Available!
+**The XCOM: Enemy Unknown** - Slingshot Pack is Now Available!
 
 ---
 ## Ссылки

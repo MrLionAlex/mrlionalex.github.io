@@ -2,7 +2,7 @@
 created: 2023-12-22 08:00
 updated: 2026-12-14T04:35
 type: Game
-draft: true
+draft: false
 title: "Shadow Tactics: Blades of the Shogun"
 aliases:
 category:
@@ -13,19 +13,15 @@ positive: 29768
 negative: 1237
 release_date: 2016-12-06
 genre:
-  - Indie
   - Strategy
 tags:
   - stealth
   - strategy
   - tactical
   - ninja
-  - real_time_tactics
-  - singleplayer
-  - indie
   - isometric
-  - assassins
   - historical
+  - realtime_tactics
 game_status: Пройдено
 rating: 7
 platform:

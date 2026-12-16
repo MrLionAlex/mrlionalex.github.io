@@ -23,6 +23,7 @@ tags:
   - puzzle
   - atmospheric
   - co-op
+  - adventure
 game_status: Пройдено
 rating: 5
 platform:

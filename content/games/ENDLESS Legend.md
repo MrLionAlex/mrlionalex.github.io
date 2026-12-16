@@ -18,7 +18,6 @@ genre:
 tags:
   - strategy
   - 4x
-  - turn-based
   - turn-based_strategy
   - fantasy
   - hex

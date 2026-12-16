@@ -1,9 +1,9 @@
-﻿---
+---
 created: 2023-04-22 08:00
 updated: 2026-12-13T04:16
 type: Game
-draft: true
-title: "Orcs Must Die! 2"
+draft: false
+title: Orcs Must Die! 2
 aliases:
 category:
   - games
@@ -14,24 +14,20 @@ negative: 1036
 release_date: 2012-07-30
 genre:
   - Action
-  - Adventure
-  - Indie
-  - RPG
-  - Strategy
 tags:
   - tower_defense
   - co-op
   - action
-  - strategy
-  - online_co-op
   - indie
-  - third_person
-  - multiplayer
-  - rpg
-  - third-person_shooter
-game_status:
-rating:
+  - fantasy
+  - orcs
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/201790.jpg
 steamId: 201790
 ---

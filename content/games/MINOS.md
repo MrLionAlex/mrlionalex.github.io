@@ -20,8 +20,9 @@ tags:
   - puzzle
   - strategy
   - rogue-like
+  - tactical
 game_status: Брошено
-rating: "6"
+rating: 6
 platform:
   - fullpc
   - kb

@@ -13,19 +13,12 @@ positive: 7846
 negative: 548
 release_date: 2023-11-29
 genre:
-  - Adventure
-  - Indie
   - Simulation
 tags:
   - psychological_horror
   - walking_simulator
-  - horror
-  - first-person
-  - puzzle
-  - exploration
   - atmospheric
-  - surreal
-  - immersive_sim
+  - anomaly_search
 game_status: Пройдено
 rating: 6
 platform:
@@ -37,4 +30,8 @@ cover: /static/games/covers/2653790.jpg
 steamId: 2653790
 ---
 ## Описание
-You are trapped in an endless underground passageway. Observe your surroundings carefully to reach &quot;The Exit 8&quot;.
+You are trapped in an endless underground passageway. Observe your surroundings carefully to reach **The Exit 8**.
+
+---
+## Ссылки
+- [[Platform 8]]

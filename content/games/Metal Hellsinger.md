@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-05-18 08:00
 updated: 2026-12-14T04:59
 type: Game
-draft: true
+draft: false
 title: "Metal: Hellsinger"
 aliases:
 category:
@@ -19,18 +19,19 @@ tags:
   - rhythm
   - fps
   - atmospheric
-  - singleplayer
   - music
   - shooter
   - action
   - demons
-  - first-person
-  - combat
-game_status:
-rating:
+  - soundtrack
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1061910.jpg
 steamId: 1061910
 ---
 ## Описание
-Сокрушайте врагов, следуя за тактом метала и своей мести, в адском путешествии по восьми областям преисподней. Пусть они боятся ритма. Metal: Hellsinger — ритм-шутер от первого лица, где вас ждет множество демонов, крутого оружия и тяжелой музыки.
+Сокрушайте врагов, следуя за тактом метала и своей мести, в адском путешествии по восьми областям преисподней. Пусть они боятся ритма. **Metal: Hellsinger** — ритм-шутер от первого лица, где вас ждет множество демонов, крутого оружия и тяжелой музыки.

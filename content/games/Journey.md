@@ -7,7 +7,7 @@ title: Journey
 aliases:
 category:
   - games
-playtime: 4.0
+playtime: 4
 last_played: 2024-12-13
 positive: 33257
 negative: 2078
@@ -16,7 +16,6 @@ genre:
   - Adventure
   - Indie
 tags:
-  - beautiful
   - atmospheric
   - adventure
   - indie

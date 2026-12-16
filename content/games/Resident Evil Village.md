@@ -14,13 +14,14 @@ negative: 4703
 release_date: 2021-05-07
 genre:
   - Action
+  - Adventure
 tags:
   - zombies
   - action
   - survival_horror
   - gore
   - puzzle
-  - remake
+  - adventure
 game_status: Пройдено
 rating: 6
 platform:

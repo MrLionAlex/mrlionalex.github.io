@@ -17,10 +17,9 @@ genre:
 tags:
   - horror
   - multiple_endings
-  - psychological
-  - mythology
   - story
   - cinematic
+  - psychological_horror
 game_status: Пройдено
 rating: 6
 platform:

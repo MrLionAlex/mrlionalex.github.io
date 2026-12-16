@@ -22,8 +22,6 @@ tags:
   - co-op
   - local_co-op
   - cute
-  - cult
-  - singleplayer
   - dungeon_crawler
   - rogue-like
   - colony_sim

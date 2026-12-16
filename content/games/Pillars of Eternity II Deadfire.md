@@ -24,6 +24,7 @@ tags:
   - story
   - realtime_with_pause
   - adventure
+  - old_school
 game_status: Брошено
 rating: 6
 platform:

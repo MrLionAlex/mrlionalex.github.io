@@ -2,7 +2,7 @@
 created: 2026-03-03 08:00
 updated: 2026-12-14T04:58
 type: Game
-draft: true
+draft: false
 title: Unrailed!
 aliases:
 category:
@@ -13,23 +13,21 @@ positive: 12985
 negative: 899
 release_date: 2020-09-23
 genre:
-  - Action
   - Casual
   - Indie
 tags:
-  - multiplayer
   - co-op
-  - online_co-op
   - local_co-op
   - casual
   - trains
-  - local_multiplayer
-  - action
-  - procedural_generation
   - indie
-game_status:
-rating:
+  - replay
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - controller
+  - twitch
 cover: /static/games/covers/1016920.jpg
 steamId: 1016920
 ---

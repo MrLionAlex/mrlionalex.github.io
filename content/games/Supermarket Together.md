@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2024-10-07 08:00
 updated: 2026-12-14T05:19
 type: Game
-draft: true
+draft: false
 title: Supermarket Together
 aliases:
 category:
@@ -13,24 +13,22 @@ positive: 97028
 negative: 5854
 release_date: 2024-08-09
 genre:
-  - Casual
   - Indie
   - Simulation
-  - Free To Play
 tags:
   - simulation
-  - online_co-op
   - multiplayer
-  - free_to_play
   - management
-  - economy
-  - singleplayer
-  - life_sim
   - trading
-  - first-person
-game_status:
-rating:
+  - co-op
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
+  - twitch
 cover: /static/games/covers/2709570.jpg
 steamId: 2709570
 ---

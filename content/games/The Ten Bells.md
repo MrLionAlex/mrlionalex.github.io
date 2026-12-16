@@ -2,7 +2,7 @@
 created: 2025-07-15 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: The Ten Bells
 aliases:
 category:
@@ -14,22 +14,20 @@ negative: 12
 release_date: 2024-08-30
 genre:
   - Action
-  - Adventure
-  - Indie
   - Simulation
 tags:
   - walking_simulator
   - psychological_horror
   - horror
   - dark
-  - first-person
-  - nonlinear
-  - narrative
-  - casual
-  - adventure
-game_status:
-rating:
+  - anomaly_search
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/3044030.jpg
 steamId: 3044030
 ---

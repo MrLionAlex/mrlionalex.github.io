@@ -1,8 +1,8 @@
 ---
 created: 2025-12-19 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Kiosk
 aliases:
 category:
@@ -20,18 +20,20 @@ tags:
   - horror
   - cooking
   - psychological_horror
-  - immersive_sim
-  - firstperson
-  - pixel_graphics
-  - actionadventure
   - walking_simulator
-  - conversation
-game_status:
-rating:
+  - pixel
+  - simulation
+  - indie
+  - lo-fi
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/3126330.jpg
 steamId: 3126330
 ---
-
 ## Описание
-Kiosk — это хоррор-игра о кулинарии, в которой вам предстоит готовить заказы для ночных клиентов, посещающих ваш уютный киоск, залитый дождем. Зловещая атмосфера переплетается с нарастающим напряжением, пока вы обслуживаете загадочных посетителей.
+**Kiosk** — это хоррор-игра о кулинарии, в которой вам предстоит готовить заказы для ночных клиентов, посещающих ваш уютный киоск, залитый дождем. Зловещая атмосфера переплетается с нарастающим напряжением, пока вы обслуживаете загадочных посетителей.

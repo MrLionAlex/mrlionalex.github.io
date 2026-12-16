@@ -15,12 +15,11 @@ release_date: 2015-09-01
 genre:
   - Strategy
 tags:
-  - board_game
   - card_game
-  - turn-based
   - strategy
   - dark_fantasy
   - atmospheric
+  - turn-based_strategy
 game_status: Пройдено
 rating: 6
 platform:

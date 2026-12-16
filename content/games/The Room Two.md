@@ -2,7 +2,7 @@
 created: 2020-11-13 08:00
 updated: 2026-12-14T04:36
 type: Game
-draft: true
+draft: false
 title: The Room Two
 aliases:
 category:
@@ -23,9 +23,11 @@ tags:
   - indie
   - lovecraft
   - point_and_click
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/425580.jpg
 steamId: 425580
 ---

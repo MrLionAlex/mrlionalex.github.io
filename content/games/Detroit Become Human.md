@@ -7,7 +7,7 @@ title: "Detroit: Become Human"
 aliases:
 category:
   - games
-playtime: 3.0
+playtime: 3
 last_played: 2024-05-24
 positive: 229429
 negative: 8491
@@ -19,9 +19,7 @@ tags:
   - choices_matter
   - multiple_endings
   - cinematic
-  - emotional
   - robots
-  - futuristic
   - sci-fi
 game_status: Ожидает
 rating:

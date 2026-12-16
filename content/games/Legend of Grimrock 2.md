@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-11-04 08:00
-updated:
+updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Legend of Grimrock 2
 aliases:
 category:
@@ -20,16 +20,17 @@ tags:
   - dungeon_crawler
   - rpg
   - grid-based_movement
-  - first-person
   - fantasy
   - adventure
   - puzzle
-  - party-based_rpg
-  - singleplayer
   - indie
-game_status:
-rating:
+  - old_school
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 ---
 ## Описание
 Legend of Grimrock 2 is a dungeon crawling role playing game with a modern execution but an oldschool heart. A group of four prisoners have shipwrecked on the secluded Isle of Nex. The island is filled with ancient crumbled ruins, mysterious shrines and a vast underground network of dungeons.

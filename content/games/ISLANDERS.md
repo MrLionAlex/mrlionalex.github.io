@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2025-04-06 08:00
 updated: 2026-12-12T08:08
 type: Game
-draft: true
+draft: false
 title: ISLANDERS
 aliases:
 category:
@@ -19,19 +19,19 @@ genre:
 tags:
   - relaxing
   - city_builder
-  - strategy
-  - building
-  - puzzle
   - indie
   - minimalist
-  - singleplayer
-  - beautiful
-  - colony_sim
-game_status:
-rating:
+  - replay
+  - strategy
+  - casual
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1046030.jpg
 steamId: 1046030
 ---
 ## Описание
-ISLANDERS – это минималистичная стратегия про строительство городов на красочных островах.
+**ISLANDERS** – это минималистичная стратегия про строительство городов на красочных островах.

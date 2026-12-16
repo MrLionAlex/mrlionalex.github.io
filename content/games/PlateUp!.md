@@ -14,7 +14,6 @@ negative: 1086
 release_date: 2022-08-04
 genre:
   - Casual
-  - Indie
 tags:
   - co-op
   - management
@@ -22,6 +21,7 @@ tags:
   - local_co-op
   - cute
   - funny
+  - casual
 game_status: Играю
 rating: 6
 platform:

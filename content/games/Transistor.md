@@ -35,4 +35,4 @@ cover: /static/games/covers/237930.jpg
 steamId: 237930
 ---
 ## Описание
-Откройте для себя мир **Transistor** — научно-фантастической игры в жанре #action #rpg от создателей Bastion.
+Откройте для себя мир **Transistor** — научно-фантастической игры в жанре #action и #rpg от создателей Bastion.

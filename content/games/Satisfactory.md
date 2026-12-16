@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-07-02 08:00
 updated: 2026-12-13T21:58
 type: Game
-draft: true
+draft: false
 title: Satisfactory
 aliases:
 category:
@@ -22,17 +22,19 @@ tags:
   - automation
   - open_world
   - crafting
-  - multiplayer
   - co-op
-  - building
   - resource_management
   - sandbox
   - exploration
-game_status:
-rating:
+game_status: Брошено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/526870.jpg
 steamId: 526870
 ---
 ## Описание
-Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!
+**Satisfactory** — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!

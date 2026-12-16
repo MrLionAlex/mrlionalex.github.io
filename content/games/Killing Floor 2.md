@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-10-01 08:00
 updated: 2026-12-13T21:31
 type: Game
-draft: true
+draft: false
 title: Killing Floor 2
 aliases:
 category:
@@ -17,17 +17,19 @@ genre:
 tags:
   - gore
   - zombies
-  - multiplayer
-  - online_co-op
   - fps
   - post-apocalyptic
   - hack_and_slash
   - shooter
-  - horror
   - action
-game_status:
-rating:
+  - co-op
+game_status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - co-op
 cover: /static/games/covers/232090.jpg
 steamId: 232090
 ---

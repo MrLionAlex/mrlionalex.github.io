@@ -2,7 +2,7 @@
 created: 2020-03-07 08:00
 updated: 2026-12-13T21:25
 type: Game
-draft: true
+draft: false
 title: "Wolfenstein: The New Order"
 aliases:
 category:
@@ -18,23 +18,23 @@ tags:
   - fps
   - action
   - shooter
-  - alternate_history
-  - singleplayer
   - gore
-  - firstperson
-  - world_war_ii
   - atmospheric
-  - story_rich
-game_status:
-rating:
+  - story
+  - ww2
+  - violent
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/201810.jpg
 steamId: 201810
 ---
-
 ## Описание
-Wolfenstein®: The New OrderTM - это возрождение серии, которая когда-то положила начало жанру FPS. Разрабатываемая студией MachineGames, в которой собрались опытные мастера, создавшие не одну знаменитую игру, Wolfenstein представляет собой сочетание психологической драмы с захватывающим сюжетом, приключениями и боевой системой от первого...
+**Wolfenstein: The New Order** - это возрождение серии, которая когда-то положила начало жанру FPS. Разрабатываемая студией MachineGames, в которой собрались опытные мастера, создавшие не одну знаменитую игру, Wolfenstein представляет собой сочетание психологической драмы с захватывающим сюжетом, приключениями и боевой системой от первого...
 
-## Отзыв
-
+---
 ## Ссылки
+- [[Wolfenstein II The New Colossus]]

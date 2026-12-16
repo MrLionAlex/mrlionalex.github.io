@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2015-04-26 08:00
 updated: 2026-12-13T21:25
 type: Game
-draft: true
+draft: false
 title: Tomb Raider
 aliases:
 category:
@@ -11,7 +11,7 @@ playtime: 42.5
 last_played: 2015-04-26
 positive: 169602
 negative: 7174
-release_date: 
+release_date:
 genre:
   - Action
   - Adventure
@@ -19,16 +19,13 @@ tags:
   - adventure
   - action
   - female_protagonist
-  - third_person
-  - singleplayer
-  - story_rich
-  - multiplayer
-  - third-person_shooter
-  - exploration
-  - action-adventure
-game_status:
-rating:
+  - story
+game_status: Пройдено
+rating: 5
 platform:
+  - tv
+  - pc
+  - controller
 cover: /static/games/covers/203160.jpg
 steamId: 203160
 ---

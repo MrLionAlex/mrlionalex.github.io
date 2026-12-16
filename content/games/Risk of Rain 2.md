@@ -37,4 +37,4 @@ steamId: 632360
 
 ---
 ## Ссылки
-- [[Risk of Rain (2013)]]
+- [[Risk of Rain]]
