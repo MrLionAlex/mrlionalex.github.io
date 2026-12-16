@@ -1,6 +1,6 @@
 ---
 created: 2024-05-24 08:00
-updated: 2026-12-14T05:04
+updated: 2026-12-16T04:22
 type: Game
 draft: false
 title: "Detroit: Become Human"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.0
 last_played: 2024-05-24
-positive: 229193
-negative: 8490
+positive: 229429
+negative: 8491
 release_date: 2020-06-18
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2024-05-27 08:00
-updated: 2026-12-14T05:04
+updated: 2026-12-16T04:43
 type: Game
 draft: false
 title: Mirror's Edge Catalyst
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 7.3
 last_played: 2024-05-27
-positive: 11791
-negative: 3398
+positive: 11798
+negative: 3403
 release_date: 2016-06-07
 genre:
   - Action
