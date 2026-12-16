@@ -22,6 +22,7 @@ tags:
   - story
   - atmospheric
   - soundtrack
+  - remake
 game_status: Пройдено
 rating: 8
 platform:

@@ -31,6 +31,8 @@ platform:
   - fullpc
   - kb
   - mouse
+cover: /static/games/covers/251730.jpg
+steamId: 251730
 ---
 ## Описание
 Legend of Grimrock 2 is a dungeon crawling role playing game with a modern execution but an oldschool heart. A group of four prisoners have shipwrecked on the secluded Isle of Nex. The island is filled with ancient crumbled ruins, mysterious shrines and a vast underground network of dungeons.

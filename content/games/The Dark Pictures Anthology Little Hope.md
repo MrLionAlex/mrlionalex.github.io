@@ -21,7 +21,7 @@ tags:
   - cinematic
   - psychological_horror
 game_status: Пройдено
-rating: 6
+rating: 5
 platform:
   - fullpc
   - kb
@@ -32,3 +32,9 @@ steamId: 1194630
 ---
 ## Описание
 4 студента и профессор застряли в заброшенном городе Литтл Хоуп и пытаются скрыться от демонов, которые неустанно преследуют их в непроходимом тумане.
+
+---
+## Ссылки
+- [[The Dark Pictures Anthology Man of Medan]]
+- [[The Quarry]]
+- [[Until Dawn]]

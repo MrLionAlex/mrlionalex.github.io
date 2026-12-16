@@ -1,0 +1,29 @@
+---
+created: 2026-12-16 12:01
+updated:
+type: Game
+draft: false
+title: Crococo
+aliases:
+category:
+  - games
+playtime: 0
+last_played:
+release_date: 2026-06-15
+genre:
+  - Indie
+  - Simulation
+game_status: Ожидает
+rating:
+platform:
+cover: /static/games/covers/4699110.jpg
+steamId: 4699110
+tags:
+  - dark_humor
+  - horror
+  - funny
+  - walking_simulator
+  - dark
+---
+## Описание
+Городская легенда гласит - в канализации Нью - Йорка живут аллигаторы. Спуститесь вниз и проверьте сами... Комедийный хоррор из 90 - х с закадровым одноголосым переводом.

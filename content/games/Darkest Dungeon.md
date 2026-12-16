@@ -27,6 +27,8 @@ game_status: Играю
 rating: 6
 platform:
   - switch
+  - fullpc
+  - mouse
 cover: /static/games/covers/262060.jpg
 steamId: 262060
 ---
