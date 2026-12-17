@@ -1,0 +1,36 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// UI-иконки в шапке сайдбара (HomeButton, Darkmode, ReaderMode)
+// Используют CSS mask-image для единообразного рендеринга через currentColor.
+// SVG лежат в /static/icons/ — те же файлы что и badge-иконки.
+// ─────────────────────────────────────────────────────────────────────────────
+
+@use "variables.scss" as *;
+
+// ════════════════════════════════════════════════════════════════════════════
+// Конкретные маски для каждого типа иконки
+// ════════════════════════════════════════════════════════════════════════════
+
+// Домик (HomeButton)
+.home-button::before {
+  -webkit-mask-image: url("/static/icons/house.svg");
+  mask-image: url("/static/icons/house.svg");
+}
+
+// Солнце — тёмная тема (переключение на светлую)
+:root[saved-theme="dark"] .darkmode::before {
+  -webkit-mask-image: url("/static/icons/sun.svg");
+  mask-image: url("/static/icons/sun.svg");
+}
+
+// Луна — светлая тема (переключение на тёмную)
+:root:not([saved-theme="dark"]) .darkmode::before,
+:root[saved-theme="light"] .darkmode::before {
+  -webkit-mask-image: url("/static/icons/moon.svg");
+  mask-image: url("/static/icons/moon.svg");
+}
+
+// Книга (ReaderMode)
+.readermode::before {
+  -webkit-mask-image: url("/static/icons/book.svg");
+  mask-image: url("/static/icons/book.svg");
+}

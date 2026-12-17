@@ -14,6 +14,8 @@ import CarouselSections from "./CarouselSections"
 import Spacer from "./Spacer"
 import TableOfContents from "./TableOfContents"
 import Explorer from "./Explorer"
+import SidebarToggle from "./SidebarToggle"
+import HomeButton from "./HomeButton"
 import TagList from "./TagList"
 import Graph from "./Graph"
 import Backlinks from "./Backlinks"
@@ -43,6 +45,8 @@ export {
   Spacer,
   TableOfContents,
   Explorer,
+  SidebarToggle,
+  HomeButton,
   TagList,
   Graph,
   Backlinks,
