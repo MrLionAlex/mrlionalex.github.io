@@ -16,9 +16,26 @@ export const sharedPageComponents: SharedLayout = {
   }),
 }
 
+// ─── Левый сайдбар (общий для всех layout) ────────────────────────────────
+const sidebarLeft = [
+  Component.Flex({
+    components: [
+      {
+        Component: Component.Search(),
+        grow: true,
+      },
+      { Component: Component.HomeButton() },
+      { Component: Component.Darkmode() },
+      { Component: Component.DesktopOnly(Component.ReaderMode()) },
+    ],
+  }),
+  Component.Explorer(),
+]
+
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
+    Component.SidebarToggle(),
 
     Component.ConditionalRender({
       component: Component.Breadcrumbs(),
@@ -29,21 +46,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.GameHeader(),
     Component.TagList(),
   ],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-        { Component: Component.ReaderMode() },
-      ],
-    }),
-    Component.Explorer(),
-  ],
+  left: sidebarLeft,
   right: [
     Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
@@ -60,23 +63,11 @@ export const defaultContentPageLayout: PageLayout = {
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [
+    Component.SidebarToggle(),
     Component.Breadcrumbs(),
     Component.ArticleTitle(),
     Component.ContentMeta(),
     Component.GameGrid()],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-      ],
-    }),
-    Component.Explorer(),
-  ],
+  left: sidebarLeft,
   right: [],
 }

@@ -1,7 +1,14 @@
+@use "../../styles/variables.scss" as *;
+
 .readermode {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   padding: 0;
-  position: relative;
   background: none;
   border: none;
   width: 20px;
@@ -10,25 +17,45 @@
   text-align: inherit;
   flex-shrink: 0;
 
-  & svg {
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    top: calc(50% - 10px);
-    fill: var(--darkgray);
-    stroke: var(--darkgray);
-    transition: opacity 0.1s ease;
+  // Скрываем inline SVG — вид через CSS mask-image (icons.scss)
+  & svg { display: none; }
+
+  // Псевдоэлемент с маской книги
+  &::before {
+    content: "";
+    display: block;
+    margin: auto;
+    width: 16px;
+    height: 16px;
+    background-color: var(--darkgray);
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    transition: background-color 0.15s ease;
   }
+
+  &:hover::before { background-color: var(--tertiary); }
 }
 
+// Когда reader-mode включён — подсветка иконки
+:root[reader-mode="on"] .readermode {
+  &::before { background-color: var(--tertiary); }
+}
+
+// Скрываем sidebar в reader-mode
 :root[reader-mode="on"] {
   & .sidebar.left,
   & .sidebar.right {
     opacity: 0;
     transition: opacity 0.2s ease;
 
-    &:hover {
-      opacity: 1;
-    }
+    &:hover { opacity: 1; }
+  }
+
+  @media all and ($mobile) {
+    & .sidebar.left.open { opacity: 1; }
   }
 }

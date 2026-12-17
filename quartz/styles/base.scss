@@ -126,28 +126,20 @@ a {
 }
 
 .desktop-only {
-  display: initial;
-  &.flex-component {
-    display: flex;
-  }
+  // На мобильных скрываем всё что не .flex-component
   @media all and ($mobile) {
-    &.flex-component {
+    &:not(.flex-component) {
       display: none;
     }
-    display: none;
   }
 }
 
 .mobile-only {
-  display: none;
-  &.flex-component {
-    display: none;
-  }
+  // На десктопе скрыт, на мобильном показываем (кроме flex-component — он и так виден)
   @media all and ($mobile) {
-    &.flex-component {
-      display: flex;
+    &:not(.flex-component) {
+      display: revert;
     }
-    display: initial;
   }
 }
 
@@ -225,14 +217,31 @@ a {
       grid-area: grid-sidebar-left;
       flex-direction: column;
       @media all and ($mobile) {
-        gap: 0;
-        align-items: center;
-        position: initial;
-        display: flex;
-        height: unset;
-        flex-direction: row;
-        padding: 0;
-        padding-top: 2rem;
+        // На мобильном sidebar становится fixed overlay
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        width: 100vw;
+        max-width: 100vw;
+        height: 100dvh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+        background-color: var(--light);
+        padding: 3.8rem 1rem 2rem 1rem;
+        box-sizing: border-box;
+        gap: 0.6rem;
+
+        // Закрыт по умолчанию — уехал за левый край
+        transform: translateX(-100%);
+        visibility: hidden;
+        transition: transform 0.25s ease, visibility 0s linear 0.25s;
+
+        &.open {
+          transform: translateX(0);
+          visibility: visible;
+          transition: transform 0.25s ease, visibility 0s linear 0s;
+        }
       }
     }
 
