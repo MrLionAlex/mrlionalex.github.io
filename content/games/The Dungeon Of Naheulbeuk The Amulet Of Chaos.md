@@ -1,13 +1,13 @@
 ---
 created: 2024-11-04 08:00
-updated: 2026-12-12T08:08
+updated: 2026-12-17T05:38
 type: Game
 draft: false
 title: "The Dungeon Of Naheulbeuk: The Amulet Of Chaos"
 aliases:
 category:
   - games
-playtime: 41
+playtime: 41.0
 last_played: 2024-11-04
 positive: 6104
 negative: 852

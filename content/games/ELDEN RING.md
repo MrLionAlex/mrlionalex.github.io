@@ -1,6 +1,6 @@
 ---
 created: 2026-04-11 08:00
-updated: 2026-12-16T04:25
+updated: 2026-12-17T04:36
 type: Game
 draft: false
 title: ELDEN RING
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 187.9
 last_played: 2026-04-11
-positive: 786394
-negative: 57078
+positive: 786519
+negative: 57083
 release_date: 2022-02-24
 genre:
   - Action

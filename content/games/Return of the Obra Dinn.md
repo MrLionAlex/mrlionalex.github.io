@@ -1,6 +1,6 @@
 ---
 created: 2026-03-28 08:00
-updated: 2026-12-13T05:13
+updated: 2026-12-17T05:20
 type: Game
 draft: false
 title: Return of the Obra Dinn
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 7.3
 last_played: 2026-03-28
-positive: 32043
-negative: 1134
+positive: 32063
+negative: 1136
 release_date: 2018-10-18
 genre:
   - Indie

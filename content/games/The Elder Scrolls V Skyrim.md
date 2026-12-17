@@ -1,16 +1,16 @@
 ---
 created: 2016-10-28 08:00
-updated: 2026-12-13T04:11
+updated: 2026-12-17T05:38
 type: Game
 draft: false
 title: "The Elder Scrolls V: Skyrim"
 aliases:
 category:
   - games
-playtime: 369.2
+playtime: 169.2
 last_played: 2016-10-28
-positive: 170925
-negative: 10034
+positive: 170928
+negative: 10036
 release_date: 2011-11-10
 genre:
   - Rpg

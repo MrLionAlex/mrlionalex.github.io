@@ -1,6 +1,6 @@
 ---
 created: 2023-10-07 08:00
-updated: 2026-12-13T05:11
+updated: 2026-12-17T04:43
 type: Game
 draft: false
 title: House Flipper
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.5
 last_played: 2023-10-07
-positive: 87531
-negative: 5586
+positive: 87564
+negative: 5587
 release_date: 2018-05-17
 genre:
   - Casual

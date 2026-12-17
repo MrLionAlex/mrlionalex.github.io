@@ -1,14 +1,14 @@
 ---
 created: 2026-12-16 11:13
-updated:
+updated: 2026-12-17T05:37
 type: Game
 draft: false
 title: "The Dark Pictures Anthology: Man of Medan"
 aliases:
 category:
   - games
-playtime: 5.8
-last_played: 2026-02-11
+playtime: 0.0
+last_played: 1970-01-01
 positive: 7130
 negative: 2242
 release_date: 2019-08-29

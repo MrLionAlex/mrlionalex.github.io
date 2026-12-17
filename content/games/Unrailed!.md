@@ -1,6 +1,6 @@
 ---
 created: 2026-03-03 08:00
-updated: 2026-12-14T04:58
+updated: 2026-12-17T05:46
 type: Game
 draft: false
 title: Unrailed!
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 9.5
 last_played: 2026-03-03
-positive: 12985
+positive: 12987
 negative: 899
 release_date: 2020-09-23
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2017-09-30 08:00
-updated: 2026-12-16T04:11
+updated: 2026-12-17T04:12
 type: Game
 draft: false
 title: Craft The World
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 63.3
 last_played: 2017-09-30
-positive: 13476
-negative: 1727
+positive: 13479
+negative: 1728
 release_date: 2014-11-24
 genre:
   - Indie

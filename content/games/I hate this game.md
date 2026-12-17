@@ -1,13 +1,13 @@
 ---
 created: 2020-01-08 08:00
-updated: 2026-12-12T08:08
+updated: 2026-12-17T04:45
 type: Game
 draft: false
 title: I hate this game
 aliases:
 category:
   - games
-playtime: 4
+playtime: 4.0
 last_played: 2020-01-08
 positive: 2326
 negative: 173

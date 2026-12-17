@@ -1,6 +1,6 @@
 ---
 created: 2019-03-08 08:00
-updated: 2026-12-15T04:19
+updated: 2026-12-17T05:03
 type: Game
 draft: false
 title: OneShot
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.9
 last_played: 2019-03-08
-positive: 59412
-negative: 1078
+positive: 59444
+negative: 1077
 release_date: 2016-12-08
 genre:
   - Adventure

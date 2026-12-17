@@ -1,13 +1,13 @@
 ---
 created: 2025-08-07 08:00
-updated: 2026-12-12T03:50:19
+updated: 2026-12-17T05:03
 type: Game
 draft: false
 title: Old Market Simulator
 aliases:
 category:
   - games
-playtime: 13
+playtime: 13.0
 last_played: 2025-08-07
 positive: 3178
 negative: 383

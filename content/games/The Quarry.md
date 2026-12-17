@@ -1,6 +1,6 @@
 ---
 created: 2026-12-16 10:53
-updated:
+updated: 2026-12-17T05:41
 type: Game
 draft: false
 title: The Quarry
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 9.7
 last_played: 2026-01-28
-positive: 14224
+positive: 14230
 negative: 2887
 release_date: 2022-06-09
 genre:
