@@ -105,7 +105,7 @@ document.addEventListener("nav", () => {
       const limit = Math.max(1, Math.min(25, Number(args.limit) || 10))
       const docs = await loadContentIndex()
 
-      const terms = query.split(/\s+/).filter(Boolean)
+      const terms = query.split(/\s+/).filter(Boolean).map(t => t.toLowerCase())
       const hits: { slug: string; title: string; snippet: string }[] = []
 
       for (const doc of docs) {
@@ -114,14 +114,17 @@ document.addEventListener("nav", () => {
         const content = (doc.content ?? "").toLowerCase()
         for (const t of terms) {
           if (title.includes(t)) score += title === t ? 12 : 6
-          const occ = content.split(new RegExp(t, "g")).length - 1
+          // Считаем вхождения через split по escaped term
+          let occ = 0, pos = 0
+          while ((pos = content.indexOf(t, pos)) !== -1) { occ++; pos += t.length }
           score += Math.min(occ, 8)
         }
         if (score > 0) {
-          // Snippet — первые 200 символов контента вокруг первого совпадения
+          // Snippet — первые 200 символов вокруг первого совпадения в оригинальном тексте
+          const origContent = doc.content ?? ""
           const idx = content.indexOf(terms[0])
           const start = Math.max(0, idx - 60)
-          hits.push({ slug: doc.slug, title: doc.title ?? "", snippet: (doc.content ?? "").slice(start, start + 200) })
+          hits.push({ slug: doc.slug, title: doc.title ?? "", snippet: origContent.slice(start, start + 200) })
         }
       }
 
