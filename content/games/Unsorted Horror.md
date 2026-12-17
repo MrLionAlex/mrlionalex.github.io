@@ -8,7 +8,7 @@ aliases:
 category:
   - games
 playtime: 1.5
-last_played:
+last_played: 2026-02-05
 release_date: 2023-08-01
 genre:
   - Simulation

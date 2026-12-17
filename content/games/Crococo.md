@@ -7,7 +7,7 @@ title: Crococo
 aliases:
 category:
   - games
-playtime: 0.0
+playtime: 0
 last_played: 1970-01-01
 genre:
   - Indie
@@ -15,6 +15,10 @@ genre:
 game_status: Ожидает
 rating:
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/4699110.jpg
 steamId: 4699110
 tags:
@@ -23,6 +27,7 @@ tags:
   - funny
   - walking_simulator
   - dark
+  - 90s
 ---
 ## Описание
 Городская легенда гласит - в канализации Нью - Йорка живут аллигаторы. Спуститесь вниз и проверьте сами... Комедийный хоррор из 90 - х с закадровым одноголосым переводом.
