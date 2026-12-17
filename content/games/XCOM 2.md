@@ -1,6 +1,6 @@
 ---
 created: 2025-02-21 08:00
-updated: 2026-12-12T06:23
+updated: 2026-12-17T05:51
 type: Game
 draft: false
 title: XCOM 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 83.6
 last_played: 2025-02-21
-positive: 68632
-negative: 12123
+positive: 68660
+negative: 12129
 release_date: 2016-02-04
 genre:
   - Strategy

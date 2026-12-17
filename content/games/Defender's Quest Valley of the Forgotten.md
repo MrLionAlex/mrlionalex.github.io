@@ -1,13 +1,13 @@
 ---
 created: 2025-04-25 08:00
-updated: 2026-12-12T06:01
+updated: 2026-12-17T04:31
 type: Game
 draft: false
 title: "Defender's Quest: Valley of the Forgotten"
 aliases:
 category:
   - games
-playtime: 20
+playtime: 20.0
 last_played: 2025-04-25
 positive: 2583
 negative: 144

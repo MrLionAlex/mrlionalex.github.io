@@ -1,6 +1,6 @@
 ---
 created: 2015-04-26 08:00
-updated: 2026-12-13T21:25
+updated: 2026-12-17T05:44
 type: Game
 draft: false
 title: Tomb Raider
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 42.5
 last_played: 2015-04-26
-positive: 169602
-negative: 7174
+positive: 169646
+negative: 7181
 release_date:
 genre:
   - Action

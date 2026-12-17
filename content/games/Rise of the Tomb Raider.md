@@ -1,6 +1,6 @@
 ---
 created: 2025-05-06 08:00
-updated: 2026-12-13T21:50
+updated: 2026-12-17T05:21
 type: Game
 draft: false
 title: Rise of the Tomb Raider
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.2
 last_played: 2025-05-06
-positive: 122755
-negative: 7500
+positive: 122824
+negative: 7505
 release_date: 2016-02-09
 genre:
   - Action

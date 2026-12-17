@@ -1,6 +1,6 @@
 ---
 created: 2023-07-03 08:00
-updated: 2026-12-14T04:46
+updated: 2026-12-17T05:16
 type: Game
 draft: false
 title: "Remnant: From the Ashes"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 10.6
 last_played: 2023-07-03
-positive: 40386
+positive: 40398
 negative: 7352
 release_date: 2019-08-19
 genre:

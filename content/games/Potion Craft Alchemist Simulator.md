@@ -1,16 +1,16 @@
 ---
 created: 2024-12-13 08:00
-updated: 2026-12-14T05:03
+updated: 2026-12-17T05:12
 type: Game
 draft: false
 title: "Potion Craft: Alchemist Simulator"
 aliases:
 category:
   - games
-playtime: 50
+playtime: 50.0
 last_played: 2024-12-13
-positive: 35853
-negative: 2743
+positive: 35871
+negative: 2746
 release_date: 2022-12-13
 genre:
   - Simulation

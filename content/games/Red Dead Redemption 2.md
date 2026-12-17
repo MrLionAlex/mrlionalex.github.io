@@ -1,6 +1,6 @@
 ---
 created: 2022-07-06 08:00
-updated: 2026-12-16T04:49
+updated: 2026-12-17T05:16
 type: Game
 draft: false
 title: Red Dead Redemption 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 23.9
 last_played: 2022-07-06
-positive: 829034
-negative: 64581
+positive: 829861
+negative: 64617
 release_date: 2019-12-05
 genre:
   - Action
