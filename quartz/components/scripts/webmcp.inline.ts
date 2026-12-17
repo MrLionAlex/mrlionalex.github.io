@@ -80,6 +80,9 @@ async function loadContentIndex(): Promise<ContentDetails[]> {
   return cachedIndex!
 }
 
+// Сбрасываем кэш при SPA-навигации — новый контент может быть заденплоен
+document.addEventListener("nav", () => { cachedIndex = null })
+
 document.addEventListener("nav", () => {
   const mc = ensureModelContext()
   if (!mc) return // не браузер — нечего экспортировать
