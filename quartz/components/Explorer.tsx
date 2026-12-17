@@ -6,6 +6,8 @@ import style from "./styles/explorer.scss"
 import script from "./scripts/explorer.inline"
 // @ts-ignore
 import scrollToTopScript from "./scripts/scroll-to-top.inline"
+// @ts-ignore
+import webmcpScript from "./scripts/webmcp.inline"
 import { classNames } from "../util/lang"
 import { FileTrieNode } from "../util/fileTrie"
 import { concatenateResources } from "../util/resources"
@@ -92,6 +94,6 @@ export default ((userOpts?: Partial<Options>) => {
   }
 
   Explorer.css = style
-  Explorer.afterDOMLoaded = concatenateResources(script, scrollToTopScript)
+  Explorer.afterDOMLoaded = concatenateResources(script, scrollToTopScript, webmcpScript)
   return Explorer
 }) satisfies QuartzComponentConstructor
