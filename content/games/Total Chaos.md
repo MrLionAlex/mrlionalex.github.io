@@ -7,13 +7,13 @@ title: Total Chaos
 aliases:
 category:
   - games
-playtime: 2.0
+playtime: 2
 last_played: 2026-12-17
 genre:
   - Action
   - Adventure
-game_status: Ожидает
-rating:
+game_status: Играю
+rating: 6
 platform:
   - fullpc
   - kb
