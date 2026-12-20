@@ -1,6 +1,6 @@
 ---
 created: 2020-10-04 08:00
-updated: 2026-12-17T05:29
+updated: 2026-12-20T18:57
 type: Game
 draft: false
 title: "Serious Sam 3: BFE"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 16.3
 last_played: 2020-10-04
-positive: 19332
+positive: 19335
 negative: 2665
 release_date: 2011-11-22
 genre:

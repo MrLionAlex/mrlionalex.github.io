@@ -1,6 +1,6 @@
 ---
 created: 2023-02-10 08:00
-updated: 2026-12-17T05:30
+updated: 2026-12-20T19:00
 type: Game
 draft: false
 title: "Solasta: Crown of the Magister"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 50.1
 last_played: 2023-02-10
-positive: 17502
-negative: 2630
+positive: 17507
+negative: 2632
 release_date: 2021-05-27
 genre:
   - Adventure

@@ -1,14 +1,14 @@
 ---
 created: 2026-12-15 07:33
-updated: 2026-12-17T04:35
+updated: 2026-12-20T18:29
 type: Game
 draft: false
 title: Drunken Goddess Reflux
 aliases:
 category:
   - games
-playtime: 1.4
-last_played: 2026-12-17
+playtime: 3.2
+last_played: 2026-12-18
 genre:
   - Casual
   - Indie

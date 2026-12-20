@@ -1,6 +1,6 @@
 ---
 created: 2026-04-08 08:00
-updated: 2026-12-17T05:17
+updated: 2026-12-20T18:53
 type: Game
 draft: false
 title: Resident Evil 3
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.3
 last_played: 2026-04-08
-positive: 78751
-negative: 14519
+positive: 78807
+negative: 14539
 release_date: 2020-04-02
 genre:
   - Action

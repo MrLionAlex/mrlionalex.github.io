@@ -1,6 +1,6 @@
 ---
 created: 2025-06-05 08:00
-updated: 2026-12-17T05:50
+updated: 2026-12-20T19:16
 type: Game
 draft: false
 title: Wartales
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 44.6
 last_played: 2025-06-05
-positive: 28149
-negative: 4794
+positive: 28165
+negative: 4808
 release_date: 2023-04-12
 genre:
   - Adventure

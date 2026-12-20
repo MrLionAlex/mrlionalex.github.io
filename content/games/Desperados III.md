@@ -1,6 +1,6 @@
 ---
 created: 2020-12-28 08:00
-updated: 2026-12-14T04:45
+updated: 2026-12-20T18:26
 type: Game
 draft: false
 title: Desperados III
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 15.8
 last_played: 2020-12-28
-positive: 11606
-negative: 416
+positive: 11611
+negative: 417
 release_date: 2020-06-16
 genre:
   - Strategy

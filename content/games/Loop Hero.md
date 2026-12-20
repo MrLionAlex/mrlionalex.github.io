@@ -1,6 +1,6 @@
 ---
 created: 2023-01-15 08:00
-updated: 2026-12-17T04:53
+updated: 2026-12-20T18:40
 type: Game
 draft: false
 title: Loop Hero
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 29.9
 last_played: 2023-01-15
-positive: 31500
+positive: 31503
 negative: 2485
 release_date: 2021-03-04
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2023-01-04 08:00
-updated: 2026-12-17T04:21
+updated: 2026-12-20T18:24
 type: Game
 draft: false
 title: DUSK
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.5
 last_played: 2023-01-04
-positive: 21622
-negative: 659
+positive: 21637
+negative: 660
 release_date: 2018-12-10
 genre:
   - Action

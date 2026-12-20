@@ -1,6 +1,6 @@
 ---
 created: 2019-11-04 08:00
-updated: 2026-12-16T04:52
+updated: 2026-12-20T18:55
 type: Game
 draft: false
 title: Risk of Rain
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 25.8
 last_played: 2019-11-04
-positive: 19337
+positive: 19340
 negative: 1455
 release_date: 2013-11-08
 genre:

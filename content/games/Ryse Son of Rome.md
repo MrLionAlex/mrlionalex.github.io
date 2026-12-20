@@ -1,6 +1,6 @@
 ---
 created: 2020-08-21 08:00
-updated: 2026-12-16T04:52
+updated: 2026-12-20T18:55
 type: Game
 draft: false
 title: "Ryse: Son of Rome"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 6.2
 last_played: 2020-08-21
-positive: 33972
+positive: 33985
 negative: 4859
 release_date: 2014-10-10
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2025-07-02 08:00
-updated: 2026-12-17T05:42
+updated: 2026-12-20T19:08
 type: Game
 draft: false
 title: The Riftbreaker
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.9
 last_played: 2025-07-02
-positive: 20416
-negative: 2092
+positive: 20428
+negative: 2093
 release_date: 2021-10-14
 genre:
   - Action

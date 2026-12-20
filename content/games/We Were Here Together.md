@@ -1,6 +1,6 @@
 ---
 created: 2023-12-14 08:00
-updated: 2026-12-17T05:50
+updated: 2026-12-20T19:16
 type: Game
 draft: false
 title: We Were Here Together
@@ -10,7 +10,7 @@ category:
 playtime: 7.6
 last_played: 2023-12-14
 positive: 12013
-negative: 2646
+negative: 2647
 release_date: 2019-10-10
 genre:
   - Adventure
