@@ -1,6 +1,6 @@
 ---
 created: 2024-09-23 08:00
-updated: 2026-12-12T03:50:18
+updated: 2026-12-20T18:30
 type: Game
 draft: false
 title: Forgive Me Father
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.7
 last_played: 2024-09-23
-positive: 4083
-negative: 742
+positive: 3249
+negative: 617
 release_date: 2022-04-07
 genre:
   - Action

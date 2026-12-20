@@ -1,6 +1,6 @@
 ---
 created: 2023-07-30 08:00
-updated: 2026-12-16T04:46
+updated: 2026-12-20T18:48
 type: Game
 draft: false
 title: "Pathfinder: Wrath of the Righteous"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 128.9
 last_played: 2023-07-30
-positive: 29050
-negative: 5978
+positive: 29070
+negative: 5980
 release_date: 2021-09-02
 genre:
   - Adventure

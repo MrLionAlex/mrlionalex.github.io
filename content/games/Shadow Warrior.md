@@ -1,6 +1,6 @@
 ---
 created: 2023-04-27 08:00
-updated: 2026-12-16T04:55
+updated: 2026-12-20T18:59
 type: Game
 draft: false
 title: Shadow Warrior
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 32.0
 last_played: 2023-04-27
-positive: 14797
+positive: 14799
 negative: 1240
 release_date: 2013-09-26
 genre:

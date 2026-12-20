@@ -1,6 +1,6 @@
 ---
 created: 2026-07-17 08:00
-updated: 2026-12-16T04:04
+updated: 2026-12-20T18:16
 type: Game
 draft: false
 title: Baldur's Gate 3
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 567.5
 last_played: 2026-07-17
-positive: 747206
-negative: 24407
+positive: 747523
+negative: 24421
 release_date: 2023-08-03
 genre:
   - Adventure

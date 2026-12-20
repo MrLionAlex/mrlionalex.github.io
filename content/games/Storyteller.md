@@ -1,6 +1,6 @@
 ---
 created: 2026-11-22 08:00
-updated:
+updated: 2026-12-20T19:02
 type: Game
 draft: false
 title: Storyteller
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.1
 last_played: 2026-11-22
-positive: 6518
-negative: 893
+positive: 7769
+negative: 924
 release_date: 2023-03-23
 genre:
   - Indie

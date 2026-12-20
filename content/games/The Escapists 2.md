@@ -1,6 +1,6 @@
 ---
 created: 2020-01-01 08:00
-updated: 2026-12-17T05:39
+updated: 2026-12-20T19:06
 type: Game
 draft: false
 title: The Escapists 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.0
 last_played: 2020-01-01
-positive: 24419
-negative: 2489
+positive: 24437
+negative: 2501
 release_date: 2017-08-21
 genre:
   - Indie

@@ -1,6 +1,6 @@
 ---
 created: 2025-12-27 08:00
-updated: 2026-12-17T05:19
+updated: 2026-12-20T18:54
 type: Game
 draft: false
 title: Resident Evil 7 Biohazard
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 13.1
 last_played: 2025-12-27
-positive: 86651
-negative: 4154
+positive: 86760
+negative: 4162
 release_date: 2017-01-24
 genre:
   - Action

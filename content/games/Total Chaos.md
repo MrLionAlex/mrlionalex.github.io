@@ -1,14 +1,14 @@
 ---
 created: 2026-12-15 07:33
-updated: 2026-12-17T05:45
+updated: 2026-12-20T19:11
 type: Game
 draft: false
 title: Total Chaos
 aliases:
 category:
   - games
-playtime: 2
-last_played: 2026-12-17
+playtime: 15.4
+last_played: 2026-12-20
 genre:
   - Action
   - Adventure

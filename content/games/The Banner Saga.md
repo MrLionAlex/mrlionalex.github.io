@@ -1,6 +1,6 @@
 ---
 created: 2023-02-02 08:00
-updated: 2026-12-17T05:36
+updated: 2026-12-20T19:04
 type: Game
 draft: false
 title: The Banner Saga
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 15.5
 last_played: 2023-02-02
-positive: 12000
-negative: 1516
+positive: 12001
+negative: 1517
 release_date: 2014-01-14
 genre:
   - Rpg

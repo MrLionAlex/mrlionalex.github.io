@@ -1,6 +1,6 @@
 ---
 created: 2020-09-12 08:00
-updated: 2026-12-17T05:45
+updated: 2026-12-20T19:11
 type: Game
 draft: false
 title: ULTRAKILL
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.6
 last_played: 2020-09-12
-positive: 217134
-negative: 5615
+positive: 217403
+negative: 5628
 release_date: 2020-09-03
 genre:
   - Action

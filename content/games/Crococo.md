@@ -1,13 +1,13 @@
 ---
 created: 2026-12-16 12:01
-updated: 2026-12-17T04:12
+updated: 2026-12-20T18:21
 type: Game
 draft: false
 title: Crococo
 aliases:
 category:
   - games
-playtime: 0
+playtime: 0.0
 last_played: 1970-01-01
 genre:
   - Indie
