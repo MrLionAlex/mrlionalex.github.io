@@ -14,15 +14,11 @@ negative: 593
 release_date: 2023-06-06
 genre:
   - Action
-  - Adventure
-  - Simulation
 tags:
   - horror
   - survival_horror
   - atmospheric
-  - immersive_sim
   - stealth
-  - survival
   - action
 game_status: Ожидает
 rating:
@@ -36,3 +32,8 @@ steamId: 1944430
 ---
 ## Описание
 **Amnesia: The Bunker** — хоррор от 1-го лица, действие которого происходит в заброшенном бункере времён 1-й мировой войны. Столкнитесь с угнетающими страхами, преследующими вас во тьме. Ищите и используйте доступные инструменты и оружие. Не дайте свету погаснуть и выберитесь живым.
+
+---
+## Ссылки
+- [[Amnesia The Dark Descent]]
+- [[SOMA]]
