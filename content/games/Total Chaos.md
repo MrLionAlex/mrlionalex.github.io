@@ -13,7 +13,7 @@ genre:
   - Action
   - Adventure
 game_status: Играю
-rating: 6
+rating: 7
 platform:
   - fullpc
   - kb
