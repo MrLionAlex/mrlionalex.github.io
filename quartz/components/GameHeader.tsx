@@ -92,7 +92,7 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                             <>
                             <dt>Оценка</dt>
                                 <dd>
-                                    <span class="rating">{"★".repeat(rating)}</span>
+                                    <span>{"★".repeat(rating)}</span>
                                     <span class="game-summary-rating-num"> ({rating}/10)</span>
                                 </dd>
                             </>
