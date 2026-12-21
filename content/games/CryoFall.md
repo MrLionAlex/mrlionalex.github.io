@@ -28,7 +28,7 @@ platform:
   - fullpc
   - kb
   - mouse
-  - co-op
+  - coop
 cover: /static/games/covers/829590.jpg
 steamId: 829590
 ---

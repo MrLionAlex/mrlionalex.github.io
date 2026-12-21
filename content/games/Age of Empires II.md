@@ -7,7 +7,7 @@ title: Age of Empires II
 aliases:
 category:
   - games
-playtime: 11.0
+playtime: 11
 last_played: 2026-05-01
 positive: 154004
 negative: 8086
@@ -29,7 +29,7 @@ platform:
   - fullpc
   - kb
   - mouse
-  - co-op
+  - coop
 cover: /static/games/covers/813780.jpg
 steamId: 813780
 ---

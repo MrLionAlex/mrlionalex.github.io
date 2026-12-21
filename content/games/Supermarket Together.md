@@ -27,7 +27,7 @@ platform:
   - fullpc
   - kb
   - mouse
-  - co-op
+  - coop
   - twitch
 cover: /static/games/covers/2709570.jpg
 steamId: 2709570

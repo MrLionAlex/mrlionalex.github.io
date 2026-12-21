@@ -30,7 +30,7 @@ rating: 6
 platform:
   - fullpc
   - controller
-  - co-op
+  - coop
   - twitch
 cover: /static/games/covers/914710.jpg
 steamId: 914710

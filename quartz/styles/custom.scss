@@ -1,5 +1,4 @@
 @use "./base.scss";
-@use "./icons.scss";
 @use "./custom/nord.scss";
 @use "./custom/badge.scss";
 @use "./custom/gameStatus.scss";
@@ -8,34 +7,57 @@
 @use "./custom/carouselSections.scss";
 
 /* ---------- Заголовки ---------- */
-h1, h2 {color: var(--tertiary)}
+h1,
+h2 {
+  color: var(--tertiary);
+}
 
 body[data-slug="games/index"] .page-listing {
-    display: none;
+  display: none;
 }
 
 /* ---------- Платформы (общий блок для витрины и саммари) ---------- */
 
 .game-platform {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .25rem;
-    align-items: center;
-    margin: 0;
-    font-size: .85rem;
-    line-height: 1.2;
-    color: var(--darkgray);
-    justify-content: flex-end;   /* по умолчанию справа, на витрине */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  align-items: center;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  color: var(--darkgray);
+  justify-content: flex-end; /* по умолчанию справа, на витрине */
 }
 
 /* ---------- Адаптив ---------- */
 
 @media (max-width: 600px) {
-    .game-summary {
-        flex-direction: column;
-    }
-    .game-summary-cover {
-        width: 100%;
-        max-width: 200px;
-    }
+  .game-summary {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem;
+  }
+
+  // Обложка по центру, одинаковая пропорция 2:3, не растягивается на всю ширину
+  .game-summary-cover {
+    align-self: center;
+    width: min(180px, 58%);
+    aspect-ratio: 2 / 3;
+    border-radius: 6px;
+  }
+
+  .game-summary-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  // Текст и факты — на всю ширину под обложкой
+  .game-summary-info {
+    align-self: stretch;
+    width: 100%;
+  }
 }

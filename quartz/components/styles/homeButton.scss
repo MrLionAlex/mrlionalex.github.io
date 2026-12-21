@@ -1,0 +1,28 @@
+@use "../../styles/icons.scss" as icons;
+
+.home-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: none;
+  border: none;
+  color: var(--darkgray);
+  text-decoration: none;
+  flex-shrink: 0;
+  cursor: pointer;
+
+  & > svg {
+    display: none;
+  }
+
+  &::before {
+    @include icons.icon-before("house", 16px, var(--darkgray));
+    margin: auto;
+  }
+
+  &:hover::before {
+    background-color: var(--tertiary);
+  }
+}

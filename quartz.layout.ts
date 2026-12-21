@@ -1,5 +1,5 @@
-import { PageLayout, SharedLayout } from "./quartz/cfg"
-import * as Component from "./quartz/components"
+import { PageLayout, SharedLayout } from "./quartz/cfg";
+import * as Component from "./quartz/components";
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
@@ -8,13 +8,13 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      twitch:    "https://www.twitch.tv/mrlionalex",
-      telegram:  "https://t.me/MrLionAlex",
-      boosty:    "https://boosty.to/mrlionalex",
-      github:    "https://github.com/starscreator",
+      twitch: "https://www.twitch.tv/mrlionalex",
+      telegram: "https://t.me/MrLionAlex",
+      boosty: "https://boosty.to/mrlionalex",
+      github: "https://github.com/starscreator",
     },
   }),
-}
+};
 
 // ─── Левый сайдбар (общий для всех layout) ────────────────────────────────
 const sidebarLeft = [
@@ -29,8 +29,8 @@ const sidebarLeft = [
       { Component: Component.DesktopOnly(Component.ReaderMode()) },
     ],
   }),
-  Component.Explorer(),
-]
+  Component.Explorer({ folderClickBehavior: "collapse" }),
+];
 
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
@@ -58,7 +58,7 @@ export const defaultContentPageLayout: PageLayout = {
       condition: (page) => page.fileData.slug === "index",
     }),
   ],
-}
+};
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
@@ -67,7 +67,8 @@ export const defaultListPageLayout: PageLayout = {
     Component.Breadcrumbs(),
     Component.ArticleTitle(),
     Component.ContentMeta(),
-    Component.GameGrid()],
+    Component.GameGrid(),
+  ],
   left: sidebarLeft,
   right: [],
-}
+};

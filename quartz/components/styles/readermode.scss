@@ -1,4 +1,5 @@
 @use "../../styles/variables.scss" as *;
+@use "../../styles/icons.scss" as icons;
 
 .readermode {
   display: flex;
@@ -18,31 +19,26 @@
   flex-shrink: 0;
 
   // Скрываем inline SVG — вид через CSS mask-image (icons.scss)
-  & svg { display: none; }
-
-  // Псевдоэлемент с маской книги
-  &::before {
-    content: "";
-    display: block;
-    margin: auto;
-    width: 16px;
-    height: 16px;
-    background-color: var(--darkgray);
-    -webkit-mask-size: contain;
-    mask-size: contain;
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-    -webkit-mask-position: center;
-    mask-position: center;
-    transition: background-color 0.15s ease;
+  & svg {
+    display: none;
   }
 
-  &:hover::before { background-color: var(--tertiary); }
+  // Книга — маска из icons.scss
+  &::before {
+    @include icons.icon-before("book", 16px, var(--darkgray));
+    margin: auto;
+  }
+
+  &:hover::before {
+    background-color: var(--tertiary);
+  }
 }
 
 // Когда reader-mode включён — подсветка иконки
 :root[reader-mode="on"] .readermode {
-  &::before { background-color: var(--tertiary); }
+  &::before {
+    background-color: var(--tertiary);
+  }
 }
 
 // Скрываем sidebar в reader-mode
@@ -52,10 +48,14 @@
     opacity: 0;
     transition: opacity 0.2s ease;
 
-    &:hover { opacity: 1; }
+    &:hover {
+      opacity: 1;
+    }
   }
 
   @media all and ($mobile) {
-    & .sidebar.left.open { opacity: 1; }
+    & .sidebar.left.open {
+      opacity: 1;
+    }
   }
 }
