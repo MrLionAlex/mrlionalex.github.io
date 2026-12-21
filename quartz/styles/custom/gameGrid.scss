@@ -43,12 +43,12 @@
     background: var(--lightgray);
 }
 
-/* Звёзды на обложке — правый верхний угол */
-.game-cover .rating {
+/* Звёзды на обложке — правый нижний угол */
+.rating {
     position: absolute;
-    top: .35rem;
-    right: .35rem;
-    background: rgba(0, 0, 0, 0.65);
+    bottom: .5rem;
+    right: .5rem;
+    background: rgba(0, 0, 0, 0.75);
     color: #fff;
     padding: .1em .4em;
     border-radius: 4px;
@@ -61,11 +61,11 @@
 /* Бейдж статуса на обложке — левый верхний угол */
 .game-status {
     position: absolute;
-    top: .35rem;
-    left: .35rem;
+    top: .5rem;
+    left: .5rem;
     padding: .1em .45em;
     border-radius: 4px;
-    font-size: .7rem;
+    font-size: .8rem;
     line-height: 1.3;
     font-weight: 600;
     letter-spacing: .02em;

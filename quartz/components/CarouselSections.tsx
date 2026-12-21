@@ -19,6 +19,14 @@ const ICON_KEYS: Record<string, string> = {
     "co-op": "кооператив",
 }
 
+// Цветовые классы для бейджа
+const STATUS_CLASS: Record<string, string> = {
+  "Пройдено": "game-status-completed",
+  "Играю": "game-status-playing",
+  "Брошено": "game-status-dropped",
+  "Ожидает": "game-status-await",
+}
+
 type Section = {
     type: string
     folder?: string
@@ -116,11 +124,15 @@ function renderPlatform(raw: unknown) {
 function renderGameCard(g: any, currentSlug: string): JSX.Element {
     const fm = g.frontmatter ?? {}
     const rating = Number(fm.rating ?? 0)
+    const status = String(fm.game_status)
     return (
         <a class="game-card" href={resolveRelative(currentSlug as any, g.slug)}>
             <div class="game-cover">
                 <img src={String(fm.cover ?? "")} alt={String(fm.title ?? "")} loading="lazy" />
-                {rating > 0 && <span class="rating">{"★".repeat(rating)}</span>}
+                {<span class={`game-status ${STATUS_CLASS[status]}`}>{status}</span>}
+                {rating > 0 && (
+                  <span class="rating">{"★".repeat(rating)}</span>
+                )}
             </div>
             <div class="game-card-body">
                 <h3>{String(fm.title ?? "")}</h3>
