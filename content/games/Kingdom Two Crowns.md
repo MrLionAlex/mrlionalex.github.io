@@ -32,7 +32,7 @@ platform:
   - fullpc
   - kb
   - mouse
-  - co-op
+  - coop
   - twitch
 cover: /static/games/covers/701160.jpg
 steamId: 701160

@@ -1,36 +1,50 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// UI-иконки в шапке сайдбара (HomeButton, Darkmode, ReaderMode)
-// Используют CSS mask-image для единообразного рендеринга через currentColor.
-// SVG лежат в /static/icons/ — те же файлы что и badge-иконки.
+// Единый модуль UI-иконок (CSS mask-image).
+// Только миксины — CSS сам по себе не генерирует, поэтому его можно
+// @use в любом .scss без дублирования правил в index.css.
+//
+// SVG лежат в quartz/static/icons/<name>.svg → /static/icons/<name>.svg
+// Цвет иконки = background-color элемента-маски (наследуется от темы).
 // ─────────────────────────────────────────────────────────────────────────────
 
-@use "variables.scss" as *;
+$icon-dir: "/static/icons" !default;
 
-// ════════════════════════════════════════════════════════════════════════════
-// Конкретные маски для каждого типа иконки
-// ════════════════════════════════════════════════════════════════════════════
-
-// Домик (HomeButton)
-.home-button::before {
-  -webkit-mask-image: url("/static/icons/house.svg");
-  mask-image: url("/static/icons/house.svg");
+// Базовые свойства маски
+@mixin mask-props($size: contain, $position: center) {
+  -webkit-mask-size: $size;
+  mask-size: $size;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: $position;
+  mask-position: $position;
 }
 
-// Солнце — тёмная тема (переключение на светлую)
-:root[saved-theme="dark"] .darkmode::before {
-  -webkit-mask-image: url("/static/icons/sun.svg");
-  mask-image: url("/static/icons/sun.svg");
+// Маска по имени файла (без .svg)
+@mixin mask-image($name) {
+  -webkit-mask-image: url("#{$icon-dir}/#{$name}.svg");
+  mask-image: url("#{$icon-dir}/#{$name}.svg");
 }
 
-// Луна — светлая тема (переключение на тёмную)
-:root:not([saved-theme="dark"]) .darkmode::before,
-:root[saved-theme="light"] .darkmode::before {
-  -webkit-mask-image: url("/static/icons/moon.svg");
-  mask-image: url("/static/icons/moon.svg");
+// Маска + её свойства
+@mixin mask-icon($name, $size: contain, $position: center) {
+  @include mask-props($size, $position);
+  @include mask-image($name);
 }
 
-// Книга (ReaderMode)
-.readermode::before {
-  -webkit-mask-image: url("/static/icons/book.svg");
-  mask-image: url("/static/icons/book.svg");
+// Псевдоэлемент ::before с иконкой заданного размера и цвета
+@mixin icon-before(
+  $name,
+  $size: 16px,
+  $color: var(--darkgray),
+  $transition: background-color 0.15s ease
+) {
+  content: "";
+  display: block;
+  width: $size;
+  height: $size;
+  background-color: $color;
+  @include mask-icon($name);
+  @if $transition {
+    transition: $transition;
+  }
 }

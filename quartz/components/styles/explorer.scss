@@ -1,4 +1,5 @@
 @use "../../styles/variables.scss" as *;
+@use "../../styles/icons.scss" as icons;
 
 // ═══════════════════════════════════════════════════════════════════════════
 // Sidebar.left — на десктопе обычный flex-столбец, на мобильном fixed overlay
@@ -42,7 +43,8 @@
       opacity: 0.75;
       pointer-events: all;
 
-      &:hover, &:focus-visible {
+      &:hover,
+      &:focus-visible {
         font-weight: 600;
         opacity: 1;
       }
@@ -86,6 +88,29 @@
   .folder-title {
     cursor: pointer;
   }
+
+  // Кнопка папки при folderClickBehavior: "collapse"
+  .folder-button {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    color: var(--dark);
+    opacity: 0.75;
+    text-align: left;
+    cursor: pointer;
+    pointer-events: all;
+
+    &:hover,
+    &:focus-visible {
+      font-weight: 600;
+      opacity: 1;
+    }
+  }
 }
 
 // Иконки папки — через CSS mask-image (Bootstrap Icons folder2/folder2-open)
@@ -97,35 +122,19 @@
   cursor: pointer;
   flex-shrink: 0;
 
-  // Маска закрытой папки (по умолчанию)
+  // Закрытая папка (по умолчанию)
   &::before {
-    content: "";
-    display: block;
-    width: 16px;
-    height: 16px;
-    background-color: var(--secondary);
-    -webkit-mask-size: contain;
-    mask-size: contain;
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-    -webkit-mask-position: center;
-    mask-position: center;
-    transition: background-color 0.15s ease;
+    @include icons.icon-before("folder-closed", 16px, var(--secondary));
   }
 
-  &:hover::before { background-color: var(--tertiary); }
-}
-
-// Закрытая → folder-closed (по умолчанию)
-li.is-collapsed > .folder-container > .folder-icon::before {
-  -webkit-mask-image: url("/static/icons/folder-closed.svg");
-  mask-image: url("/static/icons/folder-closed.svg");
+  &:hover::before {
+    background-color: var(--tertiary);
+  }
 }
 
 // Открытая → folder-open
 li:not(.is-collapsed) > .folder-container > .folder-icon::before {
-  -webkit-mask-image: url("/static/icons/folder-open.svg");
-  mask-image: url("/static/icons/folder-open.svg");
+  @include icons.mask-image("folder-open");
 }
 
 // ═══════════════════════════════════════════════════════════════════════════
@@ -150,7 +159,6 @@ li:not(.is-collapsed) > .folder-container > .folder-icon::before {
   }
 }
 
-
 // ═══════════════════════════════════════════════════════════════════════════
 // Mobile-only переопределения для explorer внутри sidebar.left overlay
 // ═══════════════════════════════════════════════════════════════════════════
@@ -161,7 +169,8 @@ li:not(.is-collapsed) > .folder-container > .folder-icon::before {
     overflow-y: visible; // sidebar.left сам скроллится
   }
 
-  a, li {
+  a,
+  li {
     overflow-wrap: break-word;
     word-break: break-word;
   }
@@ -183,7 +192,6 @@ li:not(.is-collapsed) > .folder-container > .folder-icon::before {
   }
 }
 
-
 // ─── Кнопка "Наверх" (фиксированная, справа внизу — диагонально SidebarToggle) ──
 .scroll-to-top {
   position: fixed;
@@ -201,7 +209,9 @@ li:not(.is-collapsed) > .folder-container > .folder-icon::before {
   background-color: var(--light);
   color: var(--dark);
   cursor: pointer;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 
   &.visible {
     display: flex;
@@ -212,10 +222,13 @@ li:not(.is-collapsed) > .folder-container > .folder-icon::before {
     color: var(--light);
   }
 
-  svg { pointer-events: none; }
+  svg {
+    pointer-events: none;
+  }
 }
 
-
 @media screen and (max-width: 800px) {
-  .scroll-to-top.visible { display: flex; }
+  .scroll-to-top.visible {
+    display: flex;
+  }
 }

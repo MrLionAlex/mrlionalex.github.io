@@ -228,19 +228,26 @@ a {
         overscroll-behavior: contain;
         -webkit-overflow-scrolling: touch;
         background-color: var(--light);
-        padding: 3.8rem 1rem 2rem 1rem;
+        // Сверху: бургер (top 16px + высота 38px) + тот же промежуток, что и
+        // между поиском и первым элементом проводника (gap сайдбара 0.6rem
+        // + margin-top .explorer-content 0.5rem = 1.1rem)
+        padding: calc(16px + 38px + 1.1rem) 1rem 2rem 1rem;
         box-sizing: border-box;
         gap: 0.6rem;
 
         // Закрыт по умолчанию — уехал за левый край
         transform: translateX(-100%);
         visibility: hidden;
-        transition: transform 0.25s ease, visibility 0s linear 0.25s;
+        transition:
+          transform 0.25s ease,
+          visibility 0s linear 0.25s;
 
         &.open {
           transform: translateX(0);
           visibility: visible;
-          transition: transform 0.25s ease, visibility 0s linear 0s;
+          transition:
+            transform 0.25s ease,
+            visibility 0s linear 0s;
         }
       }
     }
@@ -606,7 +613,11 @@ ol.overflow {
   }
 
   &.gradient-active {
-    mask-image: linear-gradient(to bottom, black calc(100% - 50px), transparent 100%);
+    mask-image: linear-gradient(
+      to bottom,
+      black calc(100% - 50px),
+      transparent 100%
+    );
   }
 }
 

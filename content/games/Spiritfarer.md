@@ -29,7 +29,7 @@ platform:
   - fullpc
   - kb
   - mouse
-  - co-op
+  - coop
 cover: /static/games/covers/972660.jpg
 steamId: 972660
 ---

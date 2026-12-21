@@ -27,7 +27,7 @@ rating: 6
 platform:
   - fullpc
   - mouse
-  - co-op
+  - coop
 cover: /static/games/covers/1515210.jpg
 steamId: 1515210
 ---

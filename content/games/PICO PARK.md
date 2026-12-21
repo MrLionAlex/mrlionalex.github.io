@@ -27,7 +27,7 @@ rating: 7
 platform:
   - fullpc
   - kb
-  - co-op
+  - coop
 cover: /static/games/covers/1509960.jpg
 steamId: 1509960
 ---

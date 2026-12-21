@@ -1,7 +1,6 @@
+@use "../../styles/icons.scss" as icons;
+
 .darkmode {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15,25 +14,23 @@
   text-align: inherit;
   flex-shrink: 0;
 
-  // Скрываем inline SVG — вид через CSS mask-image (icons.scss)
-  & svg { display: none; }
-
-  // Псевдоэлемент с маской солнца/луны (конкретная маска задаётся в icons.scss)
-  &::before {
-    content: "";
-    display: block;
-    margin: auto;
-    width: 16px;
-    height: 16px;
-    background-color: var(--darkgray);
-    -webkit-mask-size: contain;
-    mask-size: contain;
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-    -webkit-mask-position: center;
-    mask-position: center;
-    transition: background-color 0.15s ease;
+  // Скрываем inline SVG — вид через CSS mask-image
+  & svg {
+    display: none;
   }
 
-  &:hover::before { background-color: var(--tertiary); }
+  // Луна (светлая тема по умолчанию) — см. icons.scss
+  &::before {
+    @include icons.icon-before("moon", 16px, var(--darkgray));
+    margin: auto;
+  }
+
+  &:hover::before {
+    background-color: var(--tertiary);
+  }
+}
+
+// Солнце — тёмная тема (переключение на светлую)
+:root[saved-theme="dark"] .darkmode::before {
+  @include icons.mask-image("sun");
 }

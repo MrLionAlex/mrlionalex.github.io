@@ -26,7 +26,7 @@ platform:
   - fullpc
   - kb
   - mouse
-  - co-op
+  - coop
   - twitch
 cover: /static/games/covers/3241660.jpg
 steamId: 3241660

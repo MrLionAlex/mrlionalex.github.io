@@ -29,7 +29,7 @@ platform:
   - tv
   - pc
   - controller
-  - co-op
+  - coop
 cover: /static/games/covers/330020.jpg
 steamId: 330020
 ---
