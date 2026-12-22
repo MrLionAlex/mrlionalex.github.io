@@ -1,15 +1,14 @@
 ---
 created: 2026-12-21 09:41
-updated:
+updated: 2026-12-22T07:11
 type: Game
 draft: false
 title: PAO PAO
 aliases:
 category:
   - games
-playtime: 0
-last_played:
-positive: 851
+playtime: 0.0
+last_played: 1970-01-01
 negative: 86
 release_date: 2026-10-26
 genre:

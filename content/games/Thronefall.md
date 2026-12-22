@@ -1,6 +1,6 @@
 ---
 created: 2025-03-05 08:00
-updated: 2026-12-20T19:10
+updated: 2026-12-22T07:35
 type: Game
 draft: false
 title: Thronefall
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.7
 last_played: 2025-03-05
-positive: 22620
-negative: 954
+positive: 22635
+negative: 956
 release_date: 2024-10-11
 genre:
   - Indie

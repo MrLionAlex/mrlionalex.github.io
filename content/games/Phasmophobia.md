@@ -1,6 +1,6 @@
 ---
 created: 2024-04-28 08:00
-updated: 2026-12-20T18:48
+updated: 2026-12-22T07:12
 type: Game
 draft: false
 title: Phasmophobia
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.1
 last_played: 2024-04-28
-positive: 652451
-negative: 37548
+positive: 652548
+negative: 37553
 release_date: 2020-09-18
 genre:
   - Indie

@@ -1,6 +1,6 @@
 ---
 created: 2024-06-11 08:00
-updated: 2026-12-20T18:23
+updated: 2026-12-22T06:47
 type: Game
 draft: false
 title: DOOM Eternal
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 93.6
 last_played: 2024-06-11
-positive: 172438
-negative: 16037
+positive: 172481
+negative: 16039
 release_date: 2020-03-20
 genre:
   - Action

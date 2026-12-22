@@ -1,6 +1,6 @@
 ---
 created: 2024-07-30 08:00
-updated: 2026-12-20T19:00
+updated: 2026-12-22T07:25
 type: Game
 draft: false
 title: Songs of Conquest
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 25.9
 last_played: 2024-07-30
-positive: 10527
+positive: 10529
 negative: 1782
 release_date: 2024-05-20
 genre:

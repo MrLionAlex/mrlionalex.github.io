@@ -1,6 +1,6 @@
 ---
 created: 2025-01-22 08:00
-updated: 2026-12-20T18:57
+updated: 2026-12-22T07:22
 type: Game
 draft: false
 title: "Sekiro: Shadows Die Twice"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 32.5
 last_played: 2025-01-22
-positive: 251903
-negative: 13082
+positive: 252016
+negative: 13091
 release_date: 2019-03-21
 genre:
   - Action

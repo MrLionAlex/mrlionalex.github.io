@@ -1,6 +1,6 @@
 ---
 created: 2026-06-27 08:00
-updated: 2026-12-16T12:12:00
+updated: 2026-12-22T07:05
 type: Game
 draft: false
 title: Lucky Tower Ultimate
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 13.5
 last_played: 2026-06-27
-positive: 1198
-negative: 83
+positive: 2638
+negative: 125
 release_date: 2026-04-16
 genre:
   - Adventure

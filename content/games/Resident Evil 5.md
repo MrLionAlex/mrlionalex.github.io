@@ -1,6 +1,6 @@
 ---
 created: 2026-08-16 08:00
-updated: 2026-12-20T18:54
+updated: 2026-12-22T07:18
 type: Game
 draft: false
 title: Resident Evil 5
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 20.2
 last_played: 2026-08-16
-positive: 44193
-negative: 6337
+positive: 44242
+negative: 6342
 release_date: 2009-09-15
 genre:
   - Action

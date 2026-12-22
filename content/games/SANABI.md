@@ -1,6 +1,6 @@
 ---
 created: 2026-04-26 08:00
-updated: 2026-12-20T18:56
+updated: 2026-12-22T07:21
 type: Game
 draft: false
 title: SANABI
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 13.2
 last_played: 2026-04-26
-positive: 41443
+positive: 41472
 negative: 1168
 release_date: 2023-11-08
 genre:

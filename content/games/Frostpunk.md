@@ -1,6 +1,6 @@
 ---
 created: 2021-10-13 08:00
-updated: 2026-12-20T18:31
+updated: 2026-12-22T06:55
 type: Game
 draft: false
 title: Frostpunk
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 16.1
 last_played: 2021-10-13
-positive: 107723
-negative: 8430
+positive: 107772
+negative: 8433
 release_date: 2018-04-24
 genre:
   - Simulation

@@ -1,6 +1,6 @@
 ---
 created: 2026-05-16 08:00
-updated: 2026-12-20T18:51
+updated: 2026-12-22T07:16
 type: Game
 draft: false
 title: R.E.P.O.
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.5
 last_played: 2026-05-16
-positive: 346772
-negative: 14119
+positive: 347095
+negative: 14148
 release_date: 2025-02-26
 genre:
   - Action
