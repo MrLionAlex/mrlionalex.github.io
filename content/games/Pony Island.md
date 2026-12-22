@@ -1,6 +1,6 @@
 ---
 created: 2017-07-09 08:00
-updated: 2026-12-20T18:50
+updated: 2026-12-22T07:15
 type: Game
 draft: false
 title: Pony Island
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.8
 last_played: 2017-07-09
-positive: 14199
-negative: 750
+positive: 14203
+negative: 751
 release_date: 2016-01-04
 genre:
   - Indie

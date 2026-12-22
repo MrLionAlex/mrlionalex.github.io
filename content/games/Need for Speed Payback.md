@@ -1,6 +1,6 @@
 ---
 created: 2021-08-05 08:00
-updated: 2026-12-20T18:44
+updated: 2026-12-22T07:07
 type: Game
 draft: false
 title: Need for Speed Payback
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 22.0
 last_played: 2021-08-05
-positive: 23957
-negative: 4041
+positive: 23970
+negative: 4042
 release_date: 2020-06-18
 genre:
   - Action

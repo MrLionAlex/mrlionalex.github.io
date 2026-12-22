@@ -1,6 +1,6 @@
 ---
 created: 2017-08-20 08:00
-updated: 2026-12-20T18:50
+updated: 2026-12-22T07:14
 type: Game
 draft: false
 title: Plants vs. Zombies
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.7
 last_played: 2017-08-20
-positive: 142318
-negative: 3379
+positive: 142369
+negative: 3382
 release_date: 2009-05-05
 genre:
   - Strategy
