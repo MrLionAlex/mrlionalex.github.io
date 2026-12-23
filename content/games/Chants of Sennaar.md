@@ -7,8 +7,8 @@ title: Chants of Sennaar
 aliases:
 category:
   - games
-playtime: 0
-last_played:
+playtime: 11.5
+last_played: 2026-12-21
 positive: 32007
 negative: 563
 release_date: 2023-09-05
