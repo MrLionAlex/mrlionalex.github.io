@@ -1,6 +1,6 @@
 ---
 created: 2026-12-16 11:18
-updated: 2026-12-22T07:06
+updated: 2026-12-23T11:01
 type: Game
 draft: false
 title: MiSide
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.8
 last_played: 2024-12-21
-positive: 121740
-negative: 2881
+positive: 121780
+negative: 2883
 release_date: 2024-12-10
 genre:
   - Indie

@@ -1,6 +1,6 @@
 ---
 created: 2024-12-27 08:00
-updated: 2026-12-22T06:54
+updated: 2026-12-23T10:57
 type: Game
 draft: false
 title: ENDLESS Space 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 60.3
 last_played: 2024-12-27
-positive: 14591
-negative: 2802
+positive: 14594
+negative: 2805
 release_date: 2017-05-18
 genre:
   - Strategy

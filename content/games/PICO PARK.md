@@ -1,6 +1,6 @@
 ---
 created: 2026-03-10 08:00
-updated: 2026-12-22T07:11
+updated: 2026-12-23T11:02
 type: Game
 draft: false
 title: PICO PARK
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 4.3
 last_played: 2026-03-10
-positive: 21816
+positive: 21817
 negative: 2047
 release_date: 2021-05-07
 genre:

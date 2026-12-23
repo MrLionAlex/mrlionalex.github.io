@@ -1,6 +1,6 @@
 ---
 created: 2023-06-14 08:00
-updated: 2026-12-22T07:40
+updated: 2026-12-23T11:09
 type: Game
 draft: false
 title: "Warhammer 40,000: Boltgun"
@@ -10,7 +10,7 @@ category:
 playtime: 3.7
 last_played: 2023-06-14
 positive: 14651
-negative: 1615
+negative: 1617
 release_date: 2023-05-23
 genre:
   - Action

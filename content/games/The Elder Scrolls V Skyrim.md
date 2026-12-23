@@ -1,6 +1,6 @@
 ---
 created: 2016-10-28 08:00
-updated: 2026-12-22T07:31
+updated: 2026-12-23T11:07
 type: Game
 draft: false
 title: "The Elder Scrolls V: Skyrim"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 169.2
 last_played: 2016-10-28
-positive: 170935
+positive: 170940
 negative: 10036
 release_date: 2011-11-10
 genre:

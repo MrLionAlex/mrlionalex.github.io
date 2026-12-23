@@ -1,6 +1,6 @@
 ---
 created: 2024-10-07 08:00
-updated: 2026-12-22T07:28
+updated: 2026-12-23T11:06
 type: Game
 draft: false
 title: Supermarket Together
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.4
 last_played: 2024-10-07
-positive: 97248
-negative: 5870
+positive: 97294
+negative: 5871
 release_date: 2024-08-09
 genre:
   - Indie

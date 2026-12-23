@@ -1,6 +1,6 @@
 ---
 created: 2023-05-02 08:00
-updated: 2026-12-22T07:32
+updated: 2026-12-23T11:07
 type: Game
 draft: false
 title: The Past Within
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.6
 last_played: 2023-05-02
-positive: 14070
-negative: 808
+positive: 14078
+negative: 810
 release_date: 2022-11-02
 genre:
   - Adventure
