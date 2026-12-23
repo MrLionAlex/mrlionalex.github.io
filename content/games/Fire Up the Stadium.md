@@ -2,12 +2,12 @@
 created: 2026-12-21 11:12
 updated: 2026-12-22T06:55
 type: Game
-draft: false
+draft: true
 title: Fire Up the Stadium
 aliases:
 category:
   - games
-playtime: 0.0
+playtime: 0
 last_played: 1970-01-01
 genre:
   - Casual
