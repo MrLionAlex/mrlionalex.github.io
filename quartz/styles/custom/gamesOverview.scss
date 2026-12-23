@@ -1,0 +1,328 @@
+/* ---------- Обзор каталога (/games/) ---------- */
+
+.games-overview {
+  margin: 1.5rem 0 2rem;
+
+  .carousel-section {
+    margin-bottom: 1rem;
+  }
+
+  .game-grid {
+    margin: 0.75rem 0 0;
+  }
+}
+
+/* Статистика */
+
+.ov-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.ov-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--lightgray);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.35);
+}
+
+.ov-stat-v {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--ov-accent, var(--dark));
+  white-space: nowrap;
+}
+
+.ov-stat-l {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--darkgray);
+}
+
+/* Заголовки секций обзора */
+
+.ov-sec {
+  margin: 2rem 0 0.35rem;
+}
+
+.ov-sub {
+  font-size: 0.85rem;
+  color: var(--darkgray);
+  margin-bottom: 0.9rem;
+}
+
+.ov-note {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  font-size: 0.8rem;
+  color: var(--darkgray);
+  margin-top: 0.5rem;
+}
+
+.ov-tgrad {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.ov-tgrad-bar {
+  width: 150px;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--frost-10), var(--aurora-red));
+}
+
+/* Гистограмма оценок */
+
+.ov-hist {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 0.35rem 2rem;
+  background: var(--lightgray);
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.35);
+}
+
+.ov-hist-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+}
+
+.ov-hist-label {
+  width: 1rem;
+  text-align: right;
+  font-weight: 700;
+  color: var(--darkgray);
+}
+
+.ov-hist-track {
+  flex: 1;
+  height: 0.55rem;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--darkgray) 15%, transparent);
+  overflow: hidden;
+}
+
+.ov-hist-fill {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--ov-accent, var(--frost-8));
+}
+
+.ov-hist-num {
+  width: 2.4rem;
+  text-align: right;
+  font-weight: 700;
+  color: var(--darkgray);
+}
+
+/* Treemap тегов */
+
+.ov-treemap-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px;
+  margin: -8px;
+}
+
+.ov-treemap {
+  position: relative;
+  width: 100%;
+  min-width: 680px;
+  aspect-ratio: 1504 / 560;
+  container-type: inline-size;
+}
+
+.ov-tile {
+  position: absolute;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.65cqw 0.8cqw;
+  border-radius: 6px;
+  overflow: hidden;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+
+  &:hover,
+  &:focus-visible {
+    transform: scale(1.02);
+    box-shadow: 6px 6px 16px rgba(0, 0, 0, 0.35);
+    z-index: 3;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--frost-8);
+    outline-offset: 2px;
+  }
+}
+
+.ov-tile-name {
+  font-weight: 700;
+  line-height: 1.15;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.ov-tile-name-1 {
+  -webkit-line-clamp: 1;
+}
+
+.ov-tile-bottom {
+  margin-top: auto;
+  line-height: 1.1;
+  display: flex;
+  align-items: baseline;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.ov-tile-count {
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* Группы по оценкам */
+
+.ov-group {
+  margin-bottom: 1.75rem;
+}
+
+.ov-group-head {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.ov-gnum {
+  flex-shrink: 0;
+  width: 3.2rem;
+  height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--ov-accent);
+  border-radius: 12px;
+  background: var(--lightgray);
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.35);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--ov-accent);
+}
+
+.ov-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--dark);
+}
+
+.ov-gsub {
+  margin-top: 0.1rem;
+  font-size: 0.8rem;
+  color: var(--darkgray);
+}
+
+.ov-pass {
+  --ov-accent: var(--aurora-green);
+  color: var(--ov-accent);
+}
+
+.ov-drop {
+  --ov-accent: var(--aurora-red);
+  color: var(--ov-accent);
+}
+
+/* Светлая тема: акцентные цвета текста/графики приглушаем к обычному
+   тексту заметок (var(--dark)), чтобы не было светлого на светлом */
+
+:root:not([saved-theme="dark"]) {
+  .games-overview {
+    .ov-stat-v,
+    .ov-gnum,
+    .ov-pass,
+    .ov-drop {
+      color: color-mix(in srgb, var(--ov-accent, var(--dark)) 30%, var(--dark));
+    }
+
+    .ov-gnum {
+      border-color: color-mix(
+        in srgb,
+        var(--ov-accent, var(--dark)) 45%,
+        var(--dark)
+      );
+    }
+
+    .ov-hist-fill {
+      background: color-mix(
+        in srgb,
+        var(--ov-accent, var(--frost-8)) 40%,
+        var(--dark)
+      );
+    }
+  }
+}
+
+/* Адаптив */
+
+@media all and (max-width: 800px) {
+  .ov-hist {
+    grid-auto-flow: row !important;
+    grid-template-columns: 1fr !important;
+    grid-template-rows: none !important;
+  }
+
+  .ov-sec {
+    margin-top: 1.5rem;
+  }
+}
+
+/* Навигация по обзору: дизайн — штатный .toc (TableOfContents.css),
+   скрипт подключается в OverviewNav. Здесь только детали */
+
+.overview-nav {
+  .ovn-count {
+    margin-left: 0.35rem;
+    font-size: 0.75em;
+    color: var(--darkgray);
+  }
+
+  .toc-content.collapsed {
+    display: none;
+  }
+}
+
+/* Навигация — только на десктопе (как .toc), иначе right-сайдбар
+   на планшете/мобильном уезжает под контент */
+@media all and (max-width: 1199px) {
+  .overview-nav {
+    display: none;
+  }
+}

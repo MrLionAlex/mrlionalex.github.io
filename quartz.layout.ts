@@ -67,8 +67,8 @@ export const defaultListPageLayout: PageLayout = {
     Component.Breadcrumbs(),
     Component.ArticleTitle(),
     Component.ContentMeta(),
-    Component.GameGrid(),
+    Component.GamesOverview(),
   ],
   left: sidebarLeft,
-  right: [],
+  right: [Component.OverviewNav()],
 };

@@ -6,7 +6,7 @@ import {
 import { FullSlug, resolveRelative } from "../util/path";
 import { QuartzPluginData } from "../plugins/vfile";
 import { Root, Element, ElementContent } from "hast";
-import { renderGameCard } from "./gameUtils";
+import { GameCarousel } from "./ui/GameCarousel";
 
 type Section = {
   type: string;
@@ -170,15 +170,12 @@ const CarouselSections: QuartzComponent = ({
             : resolveRelative(currentSlug, linkTarget as FullSlug);
 
         return (
-          <section class="carousel-section" data-type={s.type}>
-            <h2>
-              <a href={href}>{s.title}</a>
-            </h2>
-            <div class="carousel-track">
-              {items.map((g) => renderGameCard(g, currentSlug))}
-            </div>
-            <hr class="carousel-divider" />
-          </section>
+          <GameCarousel
+            title={<a href={href}>{s.title}</a>}
+            items={items}
+            currentSlug={currentSlug}
+            type={s.type}
+          />
         );
       })}
     </div>
