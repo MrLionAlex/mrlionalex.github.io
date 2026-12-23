@@ -1,6 +1,6 @@
 ---
 created: 2024-06-25 08:00
-updated: 2026-12-22T07:39
+updated: 2026-12-23T11:09
 type: Game
 draft: false
 title: Valheim
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 111.1
 last_played: 2024-06-25
-positive: 473270
-negative: 31273
+positive: 473325
+negative: 31284
 release_date: 2026-09-09
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2024-09-04 08:00
-updated: 2026-12-22T06:51
+updated: 2026-12-23T10:52
 type: Game
 draft: false
 title: Disco Elysium
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 35.5
 last_played: 2024-09-04
-positive: 111403
-negative: 8909
+positive: 111442
+negative: 8914
 release_date: 2019-10-15
 genre:
   - RPG

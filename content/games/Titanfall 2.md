@@ -1,6 +1,6 @@
 ---
 created: 2023-12-10 08:00
-updated: 2026-12-22T07:35
+updated: 2026-12-23T11:08
 type: Game
 draft: false
 title: Titanfall 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 15.6
 last_played: 2023-12-10
-positive: 248882
-negative: 11198
+positive: 248963
+negative: 11196
 release_date: 2016-10-28
 genre:
   - Action

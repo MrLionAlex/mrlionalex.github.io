@@ -1,6 +1,6 @@
 ---
 created: 2026-08-05 08:00
-updated: 2026-12-22T06:38
+updated: 2026-12-23T10:38
 type: Game
 draft: false
 title: "A Plague Tale: Innocence"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 13.0
 last_played: 2026-08-05
-positive: 60814
-negative: 4528
+positive: 60834
+negative: 4529
 release_date: 2019-05-14
 genre:
   - Action

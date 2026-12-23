@@ -1,6 +1,6 @@
 ---
 created: 2024-08-27 08:00
-updated: 2026-12-22T07:31
+updated: 2026-12-23T11:07
 type: Game
 draft: false
 title: The Forest
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 27.4
 last_played: 2024-08-27
-positive: 561477
-negative: 26034
+positive: 561575
+negative: 26045
 release_date: 2018-04-30
 genre:
   - Action

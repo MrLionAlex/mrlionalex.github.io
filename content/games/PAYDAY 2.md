@@ -1,6 +1,6 @@
 ---
 created: 2023-11-06 08:00
-updated: 2026-12-22T07:11
+updated: 2026-12-23T11:02
 type: Game
 draft: false
 title: PAYDAY 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.5
 last_played: 2023-11-06
-positive: 402524
-negative: 45152
+positive: 402580
+negative: 45166
 release_date: 2013-08-13
 genre:
   - Action

@@ -1,14 +1,14 @@
 ---
 created: 2026-12-22 20:04
-updated:
+updated: 2026-12-23T10:42
 type: Game
 draft: false
 title: Battle Chef Brigade
 aliases:
 category:
   - games
-playtime: 9
-last_played: 2026-09-10
+playtime: 0.0
+last_played: 1970-01-01
 positive: 1553
 negative: 85
 release_date: 2017-11-20

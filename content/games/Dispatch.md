@@ -1,6 +1,6 @@
 ---
 created: 2026-12-22 19:59
-updated: 2026-12-22T20:25
+updated: 2026-12-23T10:52
 type: Game
 draft: false
 title: Dispatch
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9
 last_played: 2026-08-15
-positive: 107565
-negative: 3327
+positive: 0
+negative: 0
 release_date: 2025-10-22
 genre:
   - Adventure

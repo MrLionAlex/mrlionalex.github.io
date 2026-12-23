@@ -1,6 +1,6 @@
 ---
 created: 2023-02-04 08:00
-updated: 2026-12-22T07:16
+updated: 2026-12-23T11:03
 type: Game
 draft: false
 title: Raft
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 12.9
 last_played: 2023-02-04
-positive: 304146
-negative: 22695
+positive: 304214
+negative: 22705
 release_date: 2022-06-20
 genre:
   - Adventure

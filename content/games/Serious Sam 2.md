@@ -1,6 +1,6 @@
 ---
 created: 2015-06-12 08:00
-updated: 2026-12-22T07:22
+updated: 2026-12-23T11:05
 type: Game
 draft: false
 title: Serious Sam 2
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 4.8
 last_played: 2015-06-12
-positive: 10956
+positive: 10960
 negative: 1230
 release_date: 2012-01-31
 genre:
