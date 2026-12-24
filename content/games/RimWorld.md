@@ -1,6 +1,6 @@
 ---
 created: 2019-03-31 08:00
-updated: 2026-12-22T07:20
+updated: 2026-12-24T08:30
 type: Game
 draft: false
 title: RimWorld
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 58.6
 last_played: 2019-03-31
-positive: 209267
-negative: 4590
+positive: 209315
+negative: 4595
 release_date: 2018-10-17
 genre:
   - Indie

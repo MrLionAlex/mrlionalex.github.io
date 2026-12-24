@@ -1,6 +1,6 @@
 ---
 created: 2022-01-02 08:00
-updated: 2026-12-23T10:48
+updated: 2026-12-24T08:23
 type: Game
 draft: false
 title: Cyberpunk 2077
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 33.7
 last_played: 2022-01-02
-positive: 810451
-negative: 111969
+positive: 810870
+negative: 111993
 release_date: 2022-12-10
 genre:
   - RPG

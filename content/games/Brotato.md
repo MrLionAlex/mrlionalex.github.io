@@ -1,6 +1,6 @@
 ---
 created: 2023-06-29 08:00
-updated: 2026-12-23T10:43
+updated: 2026-12-24T08:22
 type: Game
 draft: false
 title: Brotato
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.2
 last_played: 2023-06-29
-positive: 112063
-negative: 4960
+positive: 112097
+negative: 4969
 release_date: 2023-06-23
 genre:
   - Casual

@@ -1,6 +1,6 @@
 ---
 created: 2024-06-27 08:00
-updated: 2026-12-23T11:06
+updated: 2026-12-24T08:32
 type: Game
 draft: false
 title: Spore
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.5
 last_played: 2024-06-27
-positive: 62869
-negative: 5016
+positive: 62878
+negative: 5018
 release_date: 2008-12-19
 genre:
   - Simulation

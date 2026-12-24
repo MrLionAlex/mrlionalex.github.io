@@ -1,6 +1,6 @@
 ---
 created: 2026-10-10 08:00
-updated: 2026-12-23T10:45
+updated: 2026-12-24T08:22
 type: Game
 draft: false
 title: "Clive Barker's Hellraiser: Revival"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 14.6
 last_played: 2026-10-10
-positive: 10344
+positive: 10373
 negative: 814
 release_date: 2026-10-08
 genre:

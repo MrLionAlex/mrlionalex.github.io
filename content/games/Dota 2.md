@@ -1,6 +1,6 @@
 ---
 created: 2026-09-26 08:00
-updated: 2026-12-23T10:53
+updated: 2026-12-24T08:24
 type: Game
 draft: false
 title: Dota 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 80.3
 last_played: 2026-09-26
-positive: 2291206
-negative: 562815
+positive: 2291849
+negative: 562981
 release_date: 2013-07-09
 genre:
   - Strategy
