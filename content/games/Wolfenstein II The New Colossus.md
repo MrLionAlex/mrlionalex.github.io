@@ -1,6 +1,6 @@
 ---
 created: 2020-07-09 08:00
-updated: 2026-12-23T11:09
+updated: 2026-12-24T08:36
 type: Game
 draft: false
 title: "Wolfenstein II: The New Colossus"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 12.2
 last_played: 2020-07-09
-positive: 29279
-negative: 6758
+positive: 29298
+negative: 6762
 release_date: 2017-10-26
 genre:
   - Action

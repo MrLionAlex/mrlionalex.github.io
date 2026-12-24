@@ -1,6 +1,6 @@
 ---
 created: 2026-01-06 08:00
-updated: 2026-12-23T11:07
+updated: 2026-12-24T08:33
 type: Game
 draft: false
 title: The Last Spell
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 108.3
 last_played: 2026-01-06
-positive: 12318
+positive: 12320
 negative: 1156
 release_date: 2023-03-09
 genre:

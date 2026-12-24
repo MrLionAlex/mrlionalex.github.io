@@ -1,6 +1,6 @@
 ---
 created: 2025-03-10 08:00
-updated: 2026-12-23T11:09
+updated: 2026-12-24T08:35
 type: Game
 draft: false
 title: "Warhammer 40,000: Space Marine 2"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 20.4
 last_played: 2025-03-10
-positive: 152296
-negative: 27209
+positive: 152365
+negative: 27218
 release_date: 2024-09-09
 genre:
   - Action

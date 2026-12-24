@@ -1,6 +1,6 @@
 ---
 created: 2026-01-10 08:00
-updated: 2026-12-23T11:05
+updated: 2026-12-24T08:32
 type: Game
 draft: false
 title: Silent Hill 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 17
 last_played: 2026-01-10
-positive: 44161
-negative: 2628
+positive: 44215
+negative: 2632
 release_date: 2024-10-08
 genre:
   - Action

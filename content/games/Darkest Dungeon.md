@@ -1,6 +1,6 @@
 ---
 created: 2026-10-20 08:00
-updated: 2026-12-22T06:49
+updated: 2026-12-24T08:23
 type: Game
 draft: false
 title: Darkest Dungeon
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 90.7
 last_played: 2026-10-20
-positive: 131178
+positive: 131195
 negative: 12113
 release_date: 2016-01-19
 genre:
