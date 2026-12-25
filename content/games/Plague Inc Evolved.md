@@ -1,6 +1,6 @@
 ---
 created: 2020-03-08 08:00
-updated: 2026-12-24T08:29
+updated: 2026-12-25T09:23
 type: Game
 draft: false
 title: "Plague Inc: Evolved"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 33.5
 last_played: 2020-03-08
-positive: 57331
-negative: 3514
+positive: 57346
+negative: 3515
 release_date: 2016-02-18
 genre:
   - Casual

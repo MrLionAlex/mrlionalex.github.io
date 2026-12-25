@@ -1,6 +1,6 @@
 ---
 created: 2019-06-30 08:00
-updated: 2026-12-24T08:26
+updated: 2026-12-25T09:20
 type: Game
 draft: false
 title: Katana ZERO
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 6.5
 last_played: 2019-06-30
-positive: 65559
+positive: 65565
 negative: 1367
 release_date: 2019-04-18
 genre:

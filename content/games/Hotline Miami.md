@@ -1,6 +1,6 @@
 ---
 created: 2018-10-07 08:00
-updated: 2026-12-23T10:58
+updated: 2026-12-25T09:19
 type: Game
 draft: false
 title: Hotline Miami
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 7.1
 last_played: 2018-10-07
-positive: 108544
-negative: 3572
+positive: 108572
+negative: 3574
 release_date: 2012-10-23
 genre:
   - Action

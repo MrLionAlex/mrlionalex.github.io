@@ -1,14 +1,14 @@
 ---
 created: 2019-03-08 08:00
-updated: 2026-12-13T12:12:00
+updated: 2026-12-25T09:30
 type: Game
 draft: false
 title: Zombie Shooter 2
 aliases:
 category:
   - games
-playtime: 23.1
-last_played: 2019-03-08
+playtime: 23.6
+last_played: 2026-12-24
 positive: 448
 negative: 108
 release_date: 2009-11-18

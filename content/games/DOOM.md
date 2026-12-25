@@ -1,6 +1,6 @@
 ---
 created: 2024-02-04 08:00
-updated: 2026-12-24T08:23
+updated: 2026-12-25T09:17
 type: Game
 draft: false
 title: DOOM
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 45.8
 last_played: 2024-02-04
-positive: 150088
+positive: 150112
 negative: 6811
 release_date: 2016-05-12
 genre:
