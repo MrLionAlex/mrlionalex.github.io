@@ -1,6 +1,6 @@
 ---
 created: 2024-12-29 08:00
-updated: 2026-12-24T08:34
+updated: 2026-12-25T09:28
 type: Game
 draft: false
 title: Timberborn
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 2.8
 last_played: 2024-12-29
-positive: 39105
+positive: 39118
 negative: 1579
 release_date: 2026-03-12
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2026-12-21 09:34
-updated: 2026-12-24T08:21
+updated: 2026-12-25T09:15
 type: Game
 draft: false
 title: "A Plague Tale: Requiem"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.0
 last_played: 1970-01-01
-negative: 2054
+negative: 2058
 release_date: 2022-10-17
 genre:
   - Action

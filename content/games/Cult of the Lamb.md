@@ -1,6 +1,6 @@
 ---
 created: 2024-12-29 08:00
-updated: 2026-12-24T08:23
+updated: 2026-12-25T09:17
 type: Game
 draft: false
 title: Cult of the Lamb
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 40.8
 last_played: 2024-12-29
-positive: 110852
-negative: 4792
+positive: 110903
+negative: 4797
 release_date: 2022-08-11
 genre:
   - Action

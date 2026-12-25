@@ -1,6 +1,6 @@
 ---
 created: 2024-06-20 08:00
-updated: 2026-12-24T08:34
+updated: 2026-12-25T09:28
 type: Game
 draft: false
 title: Undertale
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.0
 last_played: 2024-06-20
-positive: 306198
-negative: 10757
+positive: 306317
+negative: 10758
 release_date: 2015-09-15
 genre:
   - Indie

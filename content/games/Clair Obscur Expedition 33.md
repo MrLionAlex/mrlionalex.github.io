@@ -1,6 +1,6 @@
 ---
 created: 2025-07-14 08:00
-updated: 2026-12-24T08:22
+updated: 2026-12-25T09:16
 type: Game
 draft: false
 title: "Clair Obscur: Expedition 33"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 40.4
 last_played: 2025-07-14
-positive: 177516
-negative: 9345
+positive: 177589
+negative: 9350
 release_date: 2025-04-24
 genre:
   - Action
