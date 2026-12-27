@@ -1,6 +1,6 @@
 ---
 created: 2018-06-29 08:00
-updated: 2026-12-25T09:22
+updated: 2026-12-27T10:09
 type: Game
 draft: false
 title: Oxygen Not Included
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.2
 last_played: 2018-06-29
-positive: 134034
-negative: 4434
+positive: 134089
+negative: 4435
 release_date: 2019-07-30
 genre:
   - Indie

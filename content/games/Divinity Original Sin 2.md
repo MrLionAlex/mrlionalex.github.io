@@ -1,6 +1,6 @@
 ---
 created: 2023-10-06 08:00
-updated: 2026-12-25T09:18
+updated: 2026-12-27T10:05
 type: Game
 draft: false
 title: "Divinity: Original Sin 2"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 260.2
 last_played: 2023-10-06
-positive: 174749
-negative: 8196
+positive: 174825
+negative: 8200
 release_date: 2017-09-14
 genre:
   - Adventure

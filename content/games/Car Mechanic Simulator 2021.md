@@ -1,6 +1,6 @@
 ---
 created: 2023-10-13 08:00
-updated: 2026-12-25T09:16
+updated: 2026-12-27T10:03
 type: Game
 draft: false
 title: Car Mechanic Simulator 2021
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.7
 last_played: 2023-10-13
-positive: 36609
-negative: 1613
+positive: 36670
+negative: 1616
 release_date: 2021-08-11
 genre:
   - Simulation

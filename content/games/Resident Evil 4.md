@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08 08:00
-updated: 2026-12-25T09:24
+updated: 2026-12-27T10:11
 type: Game
 draft: false
 title: Resident Evil 4
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 28.3
 last_played: 2026-09-08
-positive: 194786
-negative: 5181
+positive: 194934
+negative: 5185
 release_date: 2023-03-23
 genre:
   - Action

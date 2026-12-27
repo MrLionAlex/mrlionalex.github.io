@@ -1,6 +1,6 @@
 ---
 created: 2026-12-22 20:21
-updated: 2026-12-25T09:25
+updated: 2026-12-27T10:12
 type: Game
 draft: false
 title: "Shovel Knight: Treasure Trove"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 8
 last_played: 2026-09-23
-positive: 13640
+positive: 13645
 negative: 686
 release_date: 2014-06-26
 genre:

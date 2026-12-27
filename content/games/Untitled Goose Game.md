@@ -1,6 +1,6 @@
 ---
 created: 2025-03-02 08:00
-updated: 2026-12-25T09:29
+updated: 2026-12-27T10:16
 type: Game
 draft: false
 title: Untitled Goose Game
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.7
 last_played: 2025-03-02
-positive: 22365
-negative: 1077
+positive: 22386
+negative: 1078
 release_date: 2020-09-23
 genre:
   - Indie

@@ -1,6 +1,6 @@
 ---
 created: 2024-12-13 08:00
-updated: 2026-12-25T09:20
+updated: 2026-12-27T10:07
 type: Game
 draft: false
 title: Journey
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4.0
 last_played: 2024-12-13
-positive: 33322
-negative: 2088
+positive: 33352
+negative: 2091
 release_date: 2020-06-11
 genre:
   - Adventure

@@ -1,6 +1,6 @@
 ---
 created: 2025-06-28 08:00
-updated: 2026-12-25T09:30
+updated: 2026-12-27T10:17
 type: Game
 draft: false
 title: shapez
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.4
 last_played: 2025-06-28
-positive: 13964
-negative: 563
+positive: 13968
+negative: 565
 release_date: 2020-06-07
 genre:
   - Casual

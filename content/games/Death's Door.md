@@ -1,6 +1,6 @@
 ---
 created: 2026-08-24 08:00
-updated: 2026-12-25T09:17
+updated: 2026-12-27T10:05
 type: Game
 draft: false
 title: Death's Door
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 28.0
 last_played: 2026-08-24
-positive: 19651
+positive: 19671
 negative: 1526
 release_date: 2021-07-20
 genre:

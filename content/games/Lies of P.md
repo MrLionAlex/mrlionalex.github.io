@@ -1,6 +1,6 @@
 ---
 created: 2026-09-22 08:00
-updated: 2026-12-25T09:21
+updated: 2026-12-27T10:08
 type: Game
 draft: false
 title: Lies of P
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 19.6
 last_played: 2026-09-22
-positive: 55392
-negative: 5166
+positive: 55411
+negative: 5169
 release_date: 2023-09-18
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08 08:00
-updated: 2026-12-25T09:22
+updated: 2026-12-27T10:10
 type: Game
 draft: false
 title: Palworld
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.4
 last_played: 2026-09-08
-positive: 411338
-negative: 22706
+positive: 411446
+negative: 22712
 release_date: 2026-07-09
 genre:
   - Action

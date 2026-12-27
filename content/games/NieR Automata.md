@@ -1,6 +1,6 @@
 ---
 created: 2020-03-02 08:00
-updated: 2026-12-25T09:22
+updated: 2026-12-27T10:09
 type: Game
 draft: false
 title: "NieR: Automata"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.8
 last_played: 2020-03-02
-positive: 103724
-negative: 13651
+positive: 103763
+negative: 13657
 release_date: 2017-03-17
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2026-12-21 11:21
-updated: 2026-12-22T06:39
+updated: 2026-12-26T10:27
 type: Game
 draft: false
 title: "Amnesia: The Dark Descent"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.0
 last_played: 1970-01-01
-negative: 949
+negative: 950
 release_date: 2010-09-08
 genre:
   - Action

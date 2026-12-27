@@ -1,6 +1,6 @@
 ---
 created: 2020-11-13 08:00
-updated: 2026-12-25T09:27
+updated: 2026-12-27T10:15
 type: Game
 draft: false
 title: The Room Two
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.4
 last_played: 2020-11-13
-positive: 20704
-negative: 529
+positive: 20708
+negative: 530
 release_date: 2016-07-05
 genre:
   - Adventure

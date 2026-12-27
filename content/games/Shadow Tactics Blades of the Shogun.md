@@ -1,6 +1,6 @@
 ---
 created: 2023-12-22 08:00
-updated: 2026-12-24T08:31
+updated: 2026-12-27T10:12
 type: Game
 draft: false
 title: "Shadow Tactics: Blades of the Shogun"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 32.1
 last_played: 2023-12-22
-positive: 29790
-negative: 1239
+positive: 29795
+negative: 1240
 release_date: 2016-12-06
 genre:
   - Strategy

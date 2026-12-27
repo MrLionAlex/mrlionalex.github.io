@@ -1,6 +1,6 @@
 ---
 created: 2022-12-13 08:00
-updated: 2026-12-25T09:29
+updated: 2026-12-27T10:16
 type: Game
 draft: false
 title: Vampire Survivors
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 37.8
 last_played: 2022-12-13
-positive: 250806
-negative: 4203
+positive: 250846
+negative: 4204
 release_date: 2022-10-20
 genre:
   - Indie

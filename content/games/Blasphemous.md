@@ -1,6 +1,6 @@
 ---
 created: 2025-03-02 08:00
-updated: 2026-12-25T09:15
+updated: 2026-12-27T10:03
 type: Game
 draft: false
 title: Blasphemous
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 3.0
 last_played: 2025-03-02
-positive: 51120
-negative: 5527
+positive: 51184
+negative: 5536
 release_date: 2019-09-10
 genre:
   - Action
