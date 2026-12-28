@@ -1,6 +1,6 @@
 ---
 created: 2026-03-05 08:00
-updated: 2026-12-27T10:14
+updated: 2026-12-28T12:31
 type: Game
 draft: false
 title: The Evil Within
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 5.0
 last_played: 2026-03-05
-positive: 18633
-negative: 3353
+positive: 18639
+negative: 3354
 release_date: 2014-10-13
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2025-03-23 08:00
-updated: 2026-12-27T10:02
+updated: 2026-12-28T12:19
 type: Game
 draft: false
 title: A Game About Digging A Hole
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.5
 last_played: 2025-03-23
-positive: 17125
-negative: 2167
+positive: 17129
+negative: 2170
 release_date: 2025-02-07
 genre:
   - Adventure

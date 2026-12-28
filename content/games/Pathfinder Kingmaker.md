@@ -1,6 +1,6 @@
 ---
 created: 2021-07-04 08:00
-updated: 2026-12-27T10:10
+updated: 2026-12-28T12:27
 type: Game
 draft: false
 title: "Pathfinder: Kingmaker"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 111.1
 last_played: 2021-07-04
-positive: 22031
+positive: 22035
 negative: 6388
 release_date: 2018-09-25
 genre:

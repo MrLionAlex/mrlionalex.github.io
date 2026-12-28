@@ -1,6 +1,6 @@
 ---
 created: 2025-07-02 08:00
-updated: 2026-12-16T12:12:00
+updated: 2026-12-28T12:26
 type: Game
 draft: false
 title: Monument Valley
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.7
 last_played: 2025-07-02
-positive: 6189
-negative: 120
+positive: 7778
+negative: 133
 release_date: 2022-07-12
 genre:
   - Adventure

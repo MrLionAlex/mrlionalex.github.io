@@ -1,6 +1,6 @@
 ---
 created: 2024-08-05 08:00
-updated: 2026-12-27T10:12
+updated: 2026-12-28T12:29
 type: Game
 draft: false
 title: Shadow Warrior 2
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 4.0
 last_played: 2024-08-05
-positive: 21108
+positive: 21107
 negative: 3111
 release_date: 2016-10-13
 genre:

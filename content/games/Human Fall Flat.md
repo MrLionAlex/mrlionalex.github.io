@@ -1,6 +1,6 @@
 ---
 created: 2026-09-25 08:00
-updated: 2026-12-27T10:07
+updated: 2026-12-28T12:24
 type: Game
 draft: false
 title: Human Fall Flat
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 12.9
 last_played: 2026-09-25
-positive: 167320
-negative: 9567
+positive: 167344
+negative: 9571
 release_date: 2016-07-22
 genre:
   - Adventure

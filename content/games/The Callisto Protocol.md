@@ -1,6 +1,6 @@
 ---
 created: 2026-12-21 11:11
-updated: 2026-12-27T10:14
+updated: 2026-12-28T12:31
 type: Game
 draft: false
 title: The Callisto Protocol
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.0
 last_played: 1970-01-01
-negative: 11981
+negative: 11986
 release_date: 2022-12-01
 genre:
   - Action

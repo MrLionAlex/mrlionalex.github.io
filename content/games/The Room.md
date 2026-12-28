@@ -1,6 +1,6 @@
 ---
 created: 2020-10-31 08:00
-updated: 2026-12-27T10:15
+updated: 2026-12-28T12:32
 type: Game
 draft: false
 title: The Room
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 3.3
 last_played: 2020-10-31
-positive: 29986
+positive: 29995
 negative: 701
 release_date: 2014-07-28
 genre:

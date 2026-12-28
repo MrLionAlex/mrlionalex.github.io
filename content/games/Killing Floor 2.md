@@ -1,6 +1,6 @@
 ---
 created: 2023-10-01 08:00
-updated: 2026-12-27T10:07
+updated: 2026-12-28T12:24
 type: Game
 draft: false
 title: Killing Floor 2
@@ -10,7 +10,7 @@ category:
 playtime: 12.8
 last_played: 2023-10-01
 positive: 77805
-negative: 9706
+negative: 9708
 release_date: 2016-11-18
 genre:
   - Action

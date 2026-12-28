@@ -1,6 +1,6 @@
 ---
 created: 2020-12-30 08:00
-updated: 2026-12-27T10:04
+updated: 2026-12-28T12:22
 type: Game
 draft: false
 title: Dark Souls III
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 49.8
 last_played: 2020-12-30
-positive: 266043
-negative: 15805
+positive: 266072
+negative: 15804
 release_date: 2016-04-11
 genre:
   - Action

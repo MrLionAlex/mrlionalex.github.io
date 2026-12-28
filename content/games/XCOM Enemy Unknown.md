@@ -1,6 +1,6 @@
 ---
 created: 2014-07-30 08:00
-updated: 2026-12-27T10:17
+updated: 2026-12-28T12:34
 type: Game
 draft: false
 title: "XCOM: Enemy Unknown"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 39.8
 last_played: 2014-07-30
-positive: 37823
-negative: 2805
+positive: 37824
+negative: 2804
 release_date: 2012-10-11
 genre:
   - Strategy

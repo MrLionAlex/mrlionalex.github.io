@@ -1,6 +1,6 @@
 ---
 created: 2023-02-01 08:00
-updated: 2026-12-27T10:09
+updated: 2026-12-28T12:26
 type: Game
 draft: false
 title: Ori and the Blind Forest
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 13.4
 last_played: 2023-02-01
-positive: 60830
-negative: 3292
+positive: 60839
+negative: 3294
 release_date: 2016-04-27
 genre:
   - Action

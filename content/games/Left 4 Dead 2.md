@@ -1,6 +1,6 @@
 ---
 created: 2026-11-22 08:00
-updated: 2026-12-27T10:08
+updated: 2026-12-28T12:25
 type: Game
 draft: false
 title: Left 4 Dead 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 223.9
 last_played: 2026-11-22
-positive: 811818
-negative: 20161
+positive: 812195
+negative: 20174
 release_date: 2009-11-16
 genre:
   - Action
