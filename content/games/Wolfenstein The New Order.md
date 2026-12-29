@@ -1,6 +1,6 @@
 ---
 created: 2020-03-07 08:00
-updated: 2026-12-28T12:34
+updated: 2026-12-29T14:29
 type: Game
 draft: false
 title: "Wolfenstein: The New Order"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 13.5
 last_played: 2020-03-07
-positive: 43340
-negative: 4062
+positive: 43364
+negative: 4064
 release_date: 2014-05-19
 genre:
   - Action

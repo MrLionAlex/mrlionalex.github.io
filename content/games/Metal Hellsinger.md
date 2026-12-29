@@ -1,6 +1,6 @@
 ---
 created: 2024-05-18 08:00
-updated: 2026-12-27T10:08
+updated: 2026-12-29T14:21
 type: Game
 draft: false
 title: "Metal: Hellsinger"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.4
 last_played: 2024-05-18
-positive: 13568
-negative: 541
+positive: 13570
+negative: 540
 release_date: 2022-09-15
 genre:
   - Action

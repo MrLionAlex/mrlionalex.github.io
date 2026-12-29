@@ -1,6 +1,6 @@
 ---
 created: 2026-11-09 08:00
-updated: 2026-12-28T12:28
+updated: 2026-12-29T14:23
 type: Game
 draft: false
 title: Probably Stolen
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.9
 last_played: 2026-11-09
-positive: 39798
-negative: 1930
+positive: 39962
+negative: 1935
 release_date: 2026-10-28
 genre:
   - Simulation

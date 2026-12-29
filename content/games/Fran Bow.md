@@ -1,6 +1,6 @@
 ---
 created: 2017-06-26 08:00
-updated: 2026-12-28T12:23
+updated: 2026-12-29T14:18
 type: Game
 draft: false
 title: Fran Bow
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 6.0
 last_played: 2017-06-26
-positive: 20744
+positive: 20761
 negative: 536
 release_date: 2015-08-27
 genre:

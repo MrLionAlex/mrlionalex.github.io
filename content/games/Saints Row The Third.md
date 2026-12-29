@@ -1,6 +1,6 @@
 ---
 created: 2025-09-06 08:00
-updated: 2026-12-28T12:29
+updated: 2026-12-29T14:24
 type: Game
 draft: false
 title: "Saints Row: The Third"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 50.2
 last_played: 2025-09-06
-positive: 46922
-negative: 2198
+positive: 46924
+negative: 2199
 release_date: 2011-11-18
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2026-03-24 08:00
-updated: 2026-12-28T12:19
+updated: 2026-12-29T14:15
 type: Game
 draft: false
 title: "Amnesia: The Bunker"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.7
 last_played: 2026-03-24
-positive: 10298
+positive: 10299
 negative: 699
 release_date: 2023-06-06
 genre:

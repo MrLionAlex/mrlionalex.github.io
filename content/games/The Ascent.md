@@ -1,6 +1,6 @@
 ---
 created: 2026-08-16 08:00
-updated: 2026-12-27T10:14
+updated: 2026-12-29T14:26
 type: Game
 draft: false
 title: The Ascent
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 20.2
 last_played: 2026-08-16
-positive: 14808
-negative: 5096
+positive: 14810
+negative: 5097
 release_date: 2021-07-29
 genre:
   - Action

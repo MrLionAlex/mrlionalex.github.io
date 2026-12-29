@@ -1,6 +1,6 @@
 ---
 created: 2023-07-08 08:00
-updated: 2026-12-28T12:32
+updated: 2026-12-29T14:28
 type: Game
 draft: false
 title: Titan Quest
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 55.5
 last_played: 2023-07-08
-positive: 23733
-negative: 2346
+positive: 23740
+negative: 2347
 release_date: 2016-08-31
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2022-11-29 08:00
-updated: 2026-12-28T12:30
+updated: 2026-12-29T14:25
 type: Game
 draft: false
 title: Sid Meier's Civilization VI
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 14.1
 last_played: 2022-11-29
-positive: 240825
-negative: 38156
+positive: 240867
+negative: 38159
 release_date: 2016-10-20
 genre:
   - Strategy

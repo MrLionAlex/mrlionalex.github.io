@@ -1,6 +1,6 @@
 ---
 created: 2018-01-03 08:00
-updated: 2026-12-27T10:15
+updated: 2026-12-29T14:28
 type: Game
 draft: false
 title: Transistor
@@ -10,7 +10,7 @@ category:
 playtime: 7.3
 last_played: 2018-01-03
 positive: 26323
-negative: 1768
+negative: 1769
 release_date: 2014-05-20
 genre:
   - Action
