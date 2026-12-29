@@ -1,15 +1,14 @@
 ---
 created: 2026-12-29 21:53
-updated:
+updated: 2026-12-29T22:03
 type: Game
 draft: false
 title: Final Fantasy VII Remake INTERGRADE
 aliases:
 category:
   - games
-playtime: 0
-last_played:
-positive: 41640
+playtime: 0.0
+last_played: 1970-01-01
 negative: 6584
 genre:
   - Action

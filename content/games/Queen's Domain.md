@@ -1,15 +1,14 @@
 ---
 created: 2026-12-29 21:50
-updated:
+updated: 2026-12-29T22:08
 type: Game
 draft: false
 title: Queen's Domain
 aliases:
 category:
   - games
-playtime: 0
-last_played:
-positive: 20148
+playtime: 38.8
+last_played: 2026-12-29
 negative: 809
 release_date: 2026-10-30
 genre:
