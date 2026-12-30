@@ -22,7 +22,6 @@ tags:
   - fps
   - survival
   - action
-  - survival_horror
   - shooter
 game_status: Пройдено
 rating: 6

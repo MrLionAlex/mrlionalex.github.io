@@ -24,6 +24,9 @@ tags:
 game_status: Ожидает
 rating:
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/1462040.jpg
 steamId: 1462040
 ---

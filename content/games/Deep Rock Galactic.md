@@ -7,7 +7,7 @@ title: Deep Rock Galactic
 aliases:
 category:
   - games
-playtime: 68.0
+playtime: 68
 last_played: 2026-02-21
 positive: 300155
 negative: 8330
@@ -28,6 +28,7 @@ platform:
   - fullpc
   - kb
   - mouse
+  - coop
   - twitch
 cover: /static/games/covers/548430.jpg
 steamId: 548430
