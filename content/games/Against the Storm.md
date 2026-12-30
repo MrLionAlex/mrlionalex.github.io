@@ -1,6 +1,6 @@
 ---
 created: 2025-04-05 08:00
-updated: 2026-12-29T14:14
+updated: 2026-12-30T19:11
 type: Game
 draft: false
 title: Against the Storm
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 207.4
 last_played: 2026-12-13
-positive: 32509
-negative: 1860
+positive: 32541
+negative: 1862
 release_date: 2023-12-08
 genre:
   - Simulation

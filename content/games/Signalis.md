@@ -1,6 +1,6 @@
 ---
 created: 2026-12-22 20:08
-updated: 2026-12-29T14:25
+updated: 2026-12-30T19:22
 type: Game
 draft: false
 title: Signalis
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 4
 last_played: 2026-07-05
-positive: 31036
-negative: 1118
+positive: 31058
+negative: 1117
 release_date: 2022-10-27
 genre:
   - Action

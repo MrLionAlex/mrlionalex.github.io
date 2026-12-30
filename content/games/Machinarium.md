@@ -1,6 +1,6 @@
 ---
 created: 2023-03-19 08:00
-updated: 2026-12-29T14:21
+updated: 2026-12-30T19:18
 type: Game
 draft: false
 title: Machinarium
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.7
 last_played: 2023-03-19
-positive: 18061
-negative: 884
+positive: 18073
+negative: 885
 release_date: 2009-10-16
 genre:
   - Adventure

@@ -1,6 +1,6 @@
 ---
 created: 2024-05-25 08:00
-updated: 2026-12-29T14:26
+updated: 2026-12-30T19:23
 type: Game
 draft: false
 title: Starbound
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 97.2
 last_played: 2024-05-25
-positive: 79040
-negative: 8476
+positive: 79044
+negative: 8477
 release_date: 2016-07-22
 genre:
   - Action

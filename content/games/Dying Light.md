@@ -1,6 +1,6 @@
 ---
 created: 2023-01-31 08:00
-updated: 2026-12-29T14:18
+updated: 2026-12-30T19:15
 type: Game
 draft: false
 title: Dying Light
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 51.9
 last_played: 2023-01-31
-positive: 362414
-negative: 18171
+positive: 362528
+negative: 18177
 release_date: 2015-01-26
 genre:
   - Action

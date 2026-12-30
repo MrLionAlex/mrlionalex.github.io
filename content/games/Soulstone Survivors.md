@@ -1,6 +1,6 @@
 ---
 created: 2024-05-13 08:00
-updated: 2026-12-29T14:25
+updated: 2026-12-30T19:23
 type: Game
 draft: false
 title: Soulstone Survivors
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 15.3
 last_played: 2024-05-13
-positive: 23714
-negative: 2300
+positive: 23717
+negative: 2301
 release_date: 2025-06-17
 genre:
   - Action

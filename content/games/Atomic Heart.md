@@ -1,6 +1,6 @@
 ---
 created: 2026-12-16 11:09
-updated: 2026-12-28T12:20
+updated: 2026-12-30T19:11
 type: Game
 draft: false
 title: Atomic Heart
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 40.2
 last_played: 2026-04-16
-positive: 40260
-negative: 8707
+positive: 40330
+negative: 8719
 release_date: 2023-02-20
 genre:
   - Action

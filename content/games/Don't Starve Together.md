@@ -1,6 +1,6 @@
 ---
 created: 2019-05-06 08:00
-updated: 2026-12-29T14:18
+updated: 2026-12-30T19:14
 type: Game
 draft: false
 title: Don't Starve Together
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 31.7
 last_played: 2019-05-06
-positive: 364645
-negative: 19555
+positive: 364675
+negative: 19559
 release_date: 2016-04-21
 genre:
   - Action

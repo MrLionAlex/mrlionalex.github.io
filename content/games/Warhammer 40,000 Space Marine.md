@@ -1,6 +1,6 @@
 ---
 created: 2013-12-21 08:00
-updated: 2026-12-29T14:29
+updated: 2026-12-30T19:27
 type: Game
 draft: false
 title: "Warhammer 40,000: Space Marine"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 8.1
 last_played: 2013-12-21
-positive: 17438
+positive: 17443
 negative: 1428
 release_date: 2011-09-05
 genre:

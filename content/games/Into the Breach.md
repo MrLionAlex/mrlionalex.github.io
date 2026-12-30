@@ -1,6 +1,6 @@
 ---
 created: 2020-02-27 08:00
-updated: 2026-12-14T04:44
+updated: 2026-12-30T19:16
 type: Game
 draft: false
 title: Into the Breach
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.1
 last_played: 2020-02-27
-positive: 18103
-negative: 1161
+positive: 18146
+negative: 1164
 release_date: 2018-02-27
 genre:
   - Indie

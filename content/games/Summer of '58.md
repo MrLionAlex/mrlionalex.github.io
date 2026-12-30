@@ -1,6 +1,6 @@
 ---
 created: 2026-02-26 08:00
-updated: 2026-12-16T12:12:00
+updated: 2026-12-30T19:23
 type: Game
 draft: false
 title: Summer of '58
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.7
 last_played: 2026-02-26
-positive: 4078
-negative: 468
+positive: 4114
+negative: 474
 release_date: 2021-07-21
 genre:
   - Adventure

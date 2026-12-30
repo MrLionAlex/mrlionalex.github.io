@@ -1,13 +1,13 @@
 ---
 created: 2026-02-22 08:00
-updated:
+updated: 2026-12-30T19:13
 type: Game
 draft: false
 title: "Crisol: Theater of Idols"
 aliases:
 category:
   - games
-playtime: 6
+playtime: 6.0
 last_played: 2026-02-22
 release_date: 2026-02-10
 genre:

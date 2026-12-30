@@ -1,6 +1,6 @@
 ---
 created: 2023-10-10 08:00
-updated: 2026-12-29T14:26
+updated: 2026-12-30T19:23
 type: Game
 draft: false
 title: Spiritfarer
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 3.5
 last_played: 2023-10-10
-positive: 45701
+positive: 45714
 negative: 2465
 release_date: 2020-08-18
 genre:
