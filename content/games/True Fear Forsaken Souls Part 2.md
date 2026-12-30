@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2023-11-23 08:00
 updated: 2026-12-12T08:08
 type: Game
-draft: true
+draft: false
 title: "True Fear: Forsaken Souls Part 2"
 aliases:
 category:
@@ -22,13 +22,13 @@ tags:
   - horror
   - hidden_object
   - atmospheric
-  - point_&_click
   - puzzle
   - female_protagonist
-  - singleplayer
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/935580.jpg
 steamId: 935580
 ---

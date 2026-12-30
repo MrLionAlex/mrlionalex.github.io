@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2019-10-04 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Underrail
 aliases:
 category:
@@ -26,9 +26,12 @@ tags:
   - singleplayer
   - sci-fi
   - open_world
-game_status:
-rating:
+game_status: Брошено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/250520.jpg
 steamId: 250520
 ---

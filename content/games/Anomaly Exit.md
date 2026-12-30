@@ -2,7 +2,7 @@
 created: 2024-09-21 08:00
 updated: 2026-12-12T03:50:19
 type: Game
-draft: true
+draft: false
 title: Anomaly Exit
 aliases:
 category:
@@ -23,9 +23,13 @@ tags:
   - walking_simulator
   - multiplayer
   - co-op
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/2232600.jpg
 steamId: 2232600
 ---

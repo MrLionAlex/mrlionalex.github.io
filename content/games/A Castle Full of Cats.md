@@ -2,7 +2,7 @@
 created: 2023-11-30 08:00
 updated: 2025-12-15T06:09:00
 type: Game
-draft: true
+draft: false
 title: A Castle Full of Cats
 aliases:
 category:

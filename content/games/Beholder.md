@@ -2,7 +2,7 @@
 created: 2025-02-07 08:00
 updated: 2026-12-14T04:40
 type: Game
-draft: true
+draft: false
 title: Beholder
 aliases:
 category:

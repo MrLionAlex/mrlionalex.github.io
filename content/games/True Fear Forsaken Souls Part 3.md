@@ -2,7 +2,7 @@
 created: 2025-04-29 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: "True Fear: Forsaken Souls Part 3"
 aliases:
 category:
@@ -23,9 +23,11 @@ tags:
   - adventure
   - puzzle
   - point_and_click
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/3168310.jpg
 steamId: 3168310
 ---

@@ -2,7 +2,7 @@
 created: 2026-02-17 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: YAPYAP
 aliases:
 category:
@@ -12,9 +12,14 @@ last_played: 2026-02-17
 release_date: 2026-02-03
 genre:
   - Action
-game_status:
-rating:
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - coop
+  - twitch
 cover: /static/games/covers/3834090.jpg
 steamId: 3834090
 ---

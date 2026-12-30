@@ -2,7 +2,7 @@
 created: 2020-11-12 08:00
 updated: 2026-12-14T04:42
 type: Game
-draft: true
+draft: false
 title: Two Point Hospital
 aliases:
 category:
@@ -21,9 +21,12 @@ tags:
   - funny
   - sandbox
   - indie
-game_status:
-rating:
+game_status: Брошено
+rating: 4
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/535930.jpg
 steamId: 535930
 ---

@@ -2,7 +2,7 @@
 created: 2023-12-06 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Deponia
 aliases:
 category:

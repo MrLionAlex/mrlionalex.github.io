@@ -2,7 +2,7 @@
 created: 2023-08-24 08:00
 updated: 2026-12-13T04:41
 type: Game
-draft: true
+draft: false
 title: "The Witcher 3: Wild Hunt — Remastered"
 aliases:
 category:
@@ -17,17 +17,16 @@ genre:
 tags:
   - open_world
   - rpg
-  - story_rich
   - atmospheric
   - fantasy
   - adventure
-  - singleplayer
-  - nudity
   - choices_matter
-  - third_person
-game_status:
-rating:
+  - story
+game_status: Брошено
+rating: 7
 platform:
+  - fullpc
+  - controller
 cover: /static/games/covers/292030.jpg
 steamId: 292030
 ---

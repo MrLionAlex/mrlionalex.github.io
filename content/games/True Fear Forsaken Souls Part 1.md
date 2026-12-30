@@ -2,7 +2,7 @@
 created: 2023-11-22 08:00
 updated: 2026-12-12T06:27
 type: Game
-draft: true
+draft: false
 title: "True Fear: Forsaken Souls Part 1"
 aliases:
 category:
@@ -22,9 +22,11 @@ tags:
   - female_protagonist
   - adventure
   - point_and_click
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - mouse
 cover: /static/games/covers/440420.jpg
 steamId: 440420
 ---

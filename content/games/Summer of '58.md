@@ -2,7 +2,7 @@
 created: 2026-02-26 08:00
 updated: 2026-12-16T12:12:00
 type: Game
-draft: true
+draft: false
 title: Summer of '58
 aliases:
 category:

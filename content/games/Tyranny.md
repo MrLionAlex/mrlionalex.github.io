@@ -1,8 +1,8 @@
-﻿---
+---
 created: 2019-01-06 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Tyranny
 aliases:
 category:
@@ -18,17 +18,19 @@ genre:
 tags:
   - rpg
   - choices_matter
-  - story_rich
   - crpg
   - isometric
   - dark_fantasy
   - adventure
   - villain_protagonist
-  - singleplayer
   - fantasy
-game_status:
-rating:
+  - story
+game_status: Пройдено
+rating: 6
 platform:
+  - fullpc
+  - kb
+  - mouse
 cover: /static/games/covers/362960.jpg
 steamId: 362960
 ---
