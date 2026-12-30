@@ -1,6 +1,6 @@
 ---
 created: 2025-08-03 08:00
-updated: 2026-12-28T12:20
+updated: 2026-12-30T04:01
 type: Game
 draft: false
 title: Breathedge
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 15.0
 last_played: 2025-08-03
-positive: 12397
-negative: 2637
+positive: 12400
+negative: 2638
 release_date: 2021-02-25
 genre:
   - Adventure

@@ -1,6 +1,6 @@
 ---
 created: 2023-05-18 08:00
-updated: 2026-12-29T14:27
+updated: 2026-12-30T04:13
 type: Game
 draft: false
 title: The Talos Principle
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 2.3
 last_played: 2023-05-18
-positive: 28065
+positive: 28067
 negative: 1439
 release_date: 2014-12-11
 genre:

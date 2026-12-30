@@ -1,6 +1,6 @@
 ---
 created: 2025-04-05 08:00
-updated: 2026-12-29T14:22
+updated: 2026-12-30T04:08
 type: Game
 draft: false
 title: Papers, Please
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.6
 last_played: 2025-04-05
-positive: 72173
-negative: 1954
+positive: 72183
+negative: 1955
 release_date: 2013-08-08
 genre:
   - Indie

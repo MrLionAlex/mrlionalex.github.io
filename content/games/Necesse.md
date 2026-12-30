@@ -1,6 +1,6 @@
 ---
 created: 2023-06-19 08:00
-updated: 2026-12-29T14:21
+updated: 2026-12-30T04:07
 type: Game
 draft: false
 title: Necesse
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.9
 last_played: 2023-06-19
-positive: 23400
-negative: 1775
+positive: 23403
+negative: 1774
 release_date: 2025-10-16
 genre:
   - Action

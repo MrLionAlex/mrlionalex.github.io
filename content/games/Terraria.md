@@ -1,6 +1,6 @@
 ---
 created: 2024-09-28 08:00
-updated: 2026-12-29T14:26
+updated: 2026-12-30T04:12
 type: Game
 draft: false
 title: Terraria
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 309.8
 last_played: 2024-09-28
-positive: 1226807
-negative: 30990
+positive: 1227052
+negative: 30999
 release_date: 2011-05-16
 genre:
   - Action
