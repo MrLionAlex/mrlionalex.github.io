@@ -1,6 +1,6 @@
 ---
 created: 2025-04-06 08:00
-updated: 2026-12-30T19:16
+updated: 2026-12-31T04:06
 type: Game
 draft: false
 title: ISLANDERS
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 25.6
 last_played: 2025-04-06
-positive: 15246
-negative: 905
+positive: 15245
+negative: 906
 release_date: 2019-04-04
 genre:
   - Casual

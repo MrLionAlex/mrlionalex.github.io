@@ -1,6 +1,6 @@
 ---
 created: 2025-05-04 08:00
-updated: 2026-12-30T04:00
+updated: 2026-12-31T04:01
 type: Game
 draft: false
 title: Alan Wake
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 15.4
 last_played: 2025-05-04
-positive: 42727
-negative: 4988
+positive: 42785
+negative: 4996
 release_date: 2012-02-16
 genre:
   - Action

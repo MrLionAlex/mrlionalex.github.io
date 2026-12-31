@@ -1,6 +1,6 @@
 ---
 created: 2023-11-30 08:00
-updated: 2025-12-15T06:09:00
+updated: 2026-12-31T04:01
 type: Game
 draft: false
 title: A Castle Full of Cats
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 1.4
 last_played: 2023-11-30
-positive: 3986
-negative: 23
+positive: 4112
+negative: 36
 release_date: 2022-11-09
 genre:
   - Casual

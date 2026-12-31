@@ -1,6 +1,6 @@
 ---
 created: 2024-05-11 08:00
-updated: 2026-12-30T04:01
+updated: 2026-12-31T04:02
 type: Game
 draft: false
 title: Control
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.5
 last_played: 2024-05-11
-positive: 46951
-negative: 7280
+positive: 46984
+negative: 7286
 release_date: 2020-08-27
 genre:
   - Action
