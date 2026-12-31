@@ -1,0 +1,93 @@
+/* ---------- Саммари на странице заметки (игра / фильм / сериал / аниме) ---------- */
+
+.media-summary {
+  display: flex;
+  gap: 1.2rem;
+  align-items: stretch;
+  padding: 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 5px;
+  margin: 1rem 0 1.5rem;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.35);
+  background-color: var(--lightgray);
+}
+
+.media-summary-cover {
+  flex-shrink: 0;
+  width: 140px;
+  align-self: stretch;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.media-summary-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+  background: var(--lightgray);
+}
+
+.media-summary-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+.media-summary-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1rem;
+  row-gap: 0.4rem;
+  margin: 0;
+}
+
+.media-summary-facts dt {
+  color: var(--dark);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.media-summary-facts dd {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--darkgray);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.media-summary-rating-num {
+  color: var(--darkgray);
+  font-size: 0.85rem;
+}
+
+/* В саммари платформы прижаты влево, а не вправо */
+.media-summary .game-platform {
+  justify-content: flex-start;
+}
+
+/* Inline-бейдж статуса в саммари */
+.status-badge-inline {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.25em 0.55em;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* ---------- Оценки ---------- */
+.review-positive {
+  color: var(--aurora-green);
+}
+.review-negative {
+  color: var(--aurora-red);
+}

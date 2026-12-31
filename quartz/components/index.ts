@@ -9,6 +9,9 @@ import Head from "./Head";
 import PageTitle from "./PageTitle";
 import ContentMeta from "./ContentMeta";
 import GameHeader from "./GameHeader";
+import MovieHeader from "./MovieHeader";
+import SeriesHeader from "./SeriesHeader";
+import AnimeHeader from "./AnimeHeader";
 import GamesOverview from "./GamesOverview";
 import OverviewNav from "./OverviewNav";
 import CarouselSections from "./CarouselSections";
@@ -41,6 +44,9 @@ export {
   PageTitle,
   ContentMeta,
   GameHeader,
+  MovieHeader,
+  SeriesHeader,
+  AnimeHeader,
   GamesOverview,
   OverviewNav,
   CarouselSections,

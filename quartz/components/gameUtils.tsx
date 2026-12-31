@@ -21,6 +21,10 @@ export const GAME_STATUS_CLASS: Record<string, string> = {
   Играю: "game-status-playing",
   Брошено: "game-status-dropped",
   Ожидает: "game-status-await",
+  // Кино / сериалы / аниме
+  Просмотрено: "game-status-completed",
+  Смотрю: "game-status-playing",
+  "В планах": "game-status-await",
 };
 
 export function statusClass(status: unknown): string {

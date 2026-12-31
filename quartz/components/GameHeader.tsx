@@ -64,20 +64,20 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
   if (!cover && !hasFacts && !status) return null;
 
   return (
-    <div class="game-summary">
+    <div class="media-summary">
       {cover && (
-        <div class="game-summary-cover">
+        <div class="media-summary-cover">
           <img src={cover} alt="" loading="lazy" />
         </div>
       )}
-      <div class="game-summary-info">
+      <div class="media-summary-info">
         {status && (
           <span class={`status-badge-inline ${statusClass(status)}`}>
             {status}
           </span>
         )}
         {hasFacts && (
-          <dl class="game-summary-facts">
+          <dl class="media-summary-facts">
             {releaseDate && (
               <>
                 <dt>Дата выхода</dt>
@@ -121,7 +121,7 @@ const GameHeader: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
                 <dt>Оценка</dt>
                 <dd>
                   <span>{stars}</span>
-                  <span class="game-summary-rating-num"> ({rating}/10)</span>
+                  <span class="media-summary-rating-num"> ({rating}/10)</span>
                 </dd>
               </>
             )}

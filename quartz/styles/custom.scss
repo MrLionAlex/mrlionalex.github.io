@@ -3,7 +3,7 @@
 @use "./custom/badge.scss";
 @use "./custom/gameStatus.scss";
 @use "./custom/gameGrid.scss";
-@use "./custom/gameSummary.scss";
+@use "./custom/mediaSummary.scss";
 @use "./custom/carouselSections.scss";
 @use "./custom/gamesOverview.scss";
 
@@ -34,7 +34,7 @@ body[data-slug="games/index"] .page-listing {
 /* ---------- Адаптив ---------- */
 
 @media (max-width: 600px) {
-  .game-summary {
+  .media-summary {
     flex-direction: column;
     align-items: center;
     gap: 1rem;
@@ -42,14 +42,14 @@ body[data-slug="games/index"] .page-listing {
   }
 
   // Обложка по центру, одинаковая пропорция 2:3, не растягивается на всю ширину
-  .game-summary-cover {
+  .media-summary-cover {
     align-self: center;
     width: min(180px, 58%);
     aspect-ratio: 2 / 3;
     border-radius: 6px;
   }
 
-  .game-summary-cover img {
+  .media-summary-cover img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -57,7 +57,7 @@ body[data-slug="games/index"] .page-listing {
   }
 
   // Текст и факты — на всю ширину под обложкой
-  .game-summary-info {
+  .media-summary-info {
     align-self: stretch;
     width: 100%;
   }
