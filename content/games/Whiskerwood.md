@@ -2,23 +2,26 @@
 created: 2026-09-12 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: Whiskerwood
 aliases:
 category:
   - games
-playtime: 14.0
+playtime: 14
 last_played: 2026-09-12
 release_date: 2025-11-06
 genre:
   - Simulation
   - Strategy
-  - Early access
 game_status:
 rating:
 platform:
 cover: /static/games/covers/2489330.jpg
 steamId: 2489330
+tags:
+  - colony_sim
+  - strategy
+  - building
 ---
 
 ## Описание

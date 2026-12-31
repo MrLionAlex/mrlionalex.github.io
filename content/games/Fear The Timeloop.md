@@ -22,6 +22,11 @@ platform:
   - twitch
 cover: /static/games/covers/2918090.jpg
 steamId: 2918090
+tags:
+  - action
+  - survival_horror
+  - horror
+  - adventure
 ---
 
 ## Описание
