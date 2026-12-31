@@ -2,7 +2,7 @@
 created: 2026-08-17 08:00
 updated:
 type: Game
-draft: true
+draft: false
 title: "Static Dread: The Submarine"
 aliases:
 category:
@@ -14,12 +14,25 @@ genre:
   - Adventure
   - Indie
   - Simulation
-game_status:
-rating:
+game_status: Пройдено
+rating: 5
 platform:
+  - fullpc
+  - kb
+  - mouse
+  - twitch
 cover: /static/games/covers/4042160.jpg
 steamId: 4042160
+tags:
+  - lovecraft
+  - indie
+  - horror
+  - psychological
+  - choices_matter
 ---
-
 ## Описание
-Лавкрафтовский хоррор в замкнутом пространстве военной субмарины. Ты – помощник капитана. Распределяй задачи, анализируй сигналы эхолокатора, принимай трудные решения и cпасай экипаж от безумия. Ужасы ждут как внутри, так и снаружи судна...
+#lovecraft хоррор в замкнутом пространстве военной субмарины. Ты – помощник капитана. Распределяй задачи, анализируй сигналы эхолокатора, принимай трудные решения и cпасай экипаж от безумия. Ужасы ждут как внутри, так и снаружи судна...
+
+---
+## Ссылки
+- [[Static Dread The Lighthouse]]
