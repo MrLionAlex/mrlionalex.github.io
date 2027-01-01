@@ -1,13 +1,13 @@
 ---
 created: 2025-03-02 08:00
-updated: 2027-01-01T10:31
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Blasphemous
 aliases:
 category:
   - games
-playtime: 3.0
+playtime: 3
 last_played: 2025-03-02
 positive: 51334
 negative: 5543

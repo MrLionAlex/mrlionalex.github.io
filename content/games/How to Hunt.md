@@ -1,6 +1,6 @@
 ---
 created: 2026-12-15 07:16
-updated: 2026-12-15T07:19:00
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: How to Hunt
@@ -21,6 +21,8 @@ platform:
   - coop
 cover: /static/games/covers/5208540.jpg
 steamId: 5208540
+positive: 170
+negative: 595
 ---
 
 ## Описание

@@ -1,13 +1,13 @@
 ---
 created: 2015-06-23 08:00
-updated: 2027-01-01T10:35
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Half-Life 2
 aliases:
 category:
   - games
-playtime: 8.0
+playtime: 8
 last_played: 2015-06-23
 positive: 202717
 negative: 4759

@@ -1,13 +1,13 @@
 ---
 created: 2023-12-20 08:00
-updated: 2027-01-01T10:34
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Far Cry 3
 aliases:
 category:
   - games
-playtime: 42.0
+playtime: 42
 last_played: 2023-12-20
 positive: 110119
 negative: 16068

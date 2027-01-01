@@ -1,6 +1,6 @@
 ---
 created: 2026-12-16 11:27
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: MATRESHKA
@@ -30,6 +30,8 @@ tags:
   - post-soviet
   - adventure
   - indie
+positive: 0
+negative: 0
 ---
 ## Описание
 Вы Курьер, последний заказ в старую панельку, где пропадают люди. Что может пойти не так?!

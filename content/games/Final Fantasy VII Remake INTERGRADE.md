@@ -1,13 +1,13 @@
 ---
 created: 2026-12-29 21:53
-updated: 2027-01-01T10:35
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Final Fantasy VII Remake INTERGRADE
 aliases:
 category:
   - games
-playtime: 0.0
+playtime: 0
 last_played: 1970-01-01
 negative: 6635
 genre:
@@ -29,6 +29,7 @@ platform:
   - mouse
 cover: /static/games/covers/1462040.jpg
 steamId: 1462040
+positive: 41801
 ---
 
 ## Описание

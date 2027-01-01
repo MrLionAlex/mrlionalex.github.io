@@ -1,13 +1,13 @@
 ---
 created: 2026-05-01 08:00
-updated: 2027-01-01T10:31
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Age of Empires II
 aliases:
 category:
   - games
-playtime: 11.0
+playtime: 11
 last_played: 2026-05-01
 positive: 154372
 negative: 8091

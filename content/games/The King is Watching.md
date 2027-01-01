@@ -1,6 +1,6 @@
 ---
 created: 2025-07-28 08:00
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: The King is Watching
@@ -20,6 +20,8 @@ platform:
   - mouse
 cover: /static/games/covers/2753900.jpg
 steamId: 2753900
+positive: 0
+negative: 0
 ---
 
 ## Описание

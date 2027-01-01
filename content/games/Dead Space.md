@@ -1,13 +1,13 @@
 ---
 created: 2024-12-19 08:00
-updated: 2027-01-01T10:33
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Dead Space
 aliases:
 category:
   - games
-playtime: 23.0
+playtime: 23
 last_played: 2024-12-19
 positive: 60447
 negative: 6186

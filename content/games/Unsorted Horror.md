@@ -1,6 +1,6 @@
 ---
 created: 2026-12-16 12:11
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Unsorted Horror
@@ -28,6 +28,8 @@ tags:
   - lo-fi
   - atmospheric
   - simulation
+positive: 0
+negative: 0
 ---
 ## Описание
 A collection of 5 short first-person horror games, that revolve around detailed machinery and dread.

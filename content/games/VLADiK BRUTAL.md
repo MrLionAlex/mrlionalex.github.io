@@ -1,13 +1,13 @@
 ---
 created: 2024-12-31 08:00
-updated: 2026-12-17T05:47
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: VLADiK BRUTAL
 aliases:
 category:
   - games
-playtime: 3.0
+playtime: 3
 last_played: 2024-12-31
 positive: 8664
 negative: 989

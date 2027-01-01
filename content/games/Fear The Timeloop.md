@@ -1,6 +1,6 @@
 ---
 created: 2026-02-05 08:00
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Fear The Timeloop
@@ -27,6 +27,8 @@ tags:
   - survival_horror
   - horror
   - adventure
+positive: 0
+negative: 0
 ---
 
 ## Описание

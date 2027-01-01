@@ -1,6 +1,6 @@
 ---
 created: 2026-03-01 08:00
-updated: 2026-12-13T10:32:00
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Resident Evil Requiem
@@ -30,6 +30,8 @@ platform:
   - twitch
 cover: /static/games/covers/3764200.jpg
 steamId: 3764200
+positive: 0
+negative: 0
 ---
 
 ## Описание

@@ -1,6 +1,6 @@
 ---
 created: 2026-12-15 07:33
-updated: 2026-12-20T19:11
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Total Chaos
@@ -28,6 +28,8 @@ tags:
   - action
   - psychological_horror
   - atmospheric
+positive: 0
+negative: 0
 ---
 ## Описание
 Fort Oasis is no paradise—it's a decaying nightmare where reality crumbles. The creator of Turbo Overkill unleashes survival-horror stacked with mysteries and monstrosities. Scavenge to craft weapons, while a voice on your walkie-talkie guides you into the island's depths.

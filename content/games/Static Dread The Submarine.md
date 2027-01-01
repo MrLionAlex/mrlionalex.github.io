@@ -1,6 +1,6 @@
 ---
 created: 2026-08-17 08:00
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: "Static Dread: The Submarine"
@@ -29,6 +29,8 @@ tags:
   - horror
   - psychological
   - choices_matter
+positive: 0
+negative: 0
 ---
 ## Описание
 #lovecraft хоррор в замкнутом пространстве военной субмарины. Ты – помощник капитана. Распределяй задачи, анализируй сигналы эхолокатора, принимай трудные решения и cпасай экипаж от безумия. Ужасы ждут как внутри, так и снаружи судна...

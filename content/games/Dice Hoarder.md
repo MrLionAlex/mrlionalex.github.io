@@ -1,13 +1,13 @@
 ---
 created: 2026-12-16 10:43
-updated: 2026-12-17T04:31
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Dice Hoarder
 aliases:
 category:
   - games
-playtime: 0.0
+playtime: 0
 last_played: 1970-01-01
 negative: 91
 release_date: 2026-11-13
@@ -29,6 +29,7 @@ platform:
   - twitch
 cover: /static/games/covers/3687090.jpg
 steamId: 3687090
+positive: 3038
 ---
 
 ## Описание

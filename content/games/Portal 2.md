@@ -1,13 +1,13 @@
 ---
 created: 2026-07-07 08:00
-updated: 2027-01-01T10:40
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Portal 2
 aliases:
 category:
   - games
-playtime: 17.0
+playtime: 17
 last_played: 2026-07-07
 positive: 390460
 negative: 5043

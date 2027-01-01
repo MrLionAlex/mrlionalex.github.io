@@ -1,6 +1,6 @@
 ---
 created: 2026-02-17 08:00
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: YAPYAP
@@ -22,6 +22,8 @@ platform:
   - twitch
 cover: /static/games/covers/3834090.jpg
 steamId: 3834090
+positive: 0
+negative: 0
 ---
 
 ## Описание

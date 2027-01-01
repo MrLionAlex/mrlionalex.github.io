@@ -1,13 +1,13 @@
 ---
 created: 2019-12-22 08:00
-updated: 2027-01-01T10:35
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: GRIS
 aliases:
 category:
   - games
-playtime: 2.0
+playtime: 2
 last_played: 2019-12-22
 positive: 81646
 negative: 3355

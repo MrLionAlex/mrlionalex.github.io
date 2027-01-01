@@ -1,6 +1,6 @@
 ---
 created: 2026-05-21 08:00
-updated:
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: "Librarian: Tidy Up the Arcane Library!"
@@ -23,6 +23,8 @@ platform:
   - twitch
 cover: /static/games/covers/4197610.jpg
 steamId: 4197610
+positive: 0
+negative: 0
 ---
 
 ## Описание

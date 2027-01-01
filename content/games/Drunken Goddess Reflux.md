@@ -1,6 +1,6 @@
 ---
 created: 2026-12-15 07:33
-updated: 2026-12-20T18:29
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Drunken Goddess Reflux
@@ -27,6 +27,8 @@ tags:
   - demons
   - gambling
   - arcade
+positive: 0
+negative: 0
 ---
 
 ## Описание

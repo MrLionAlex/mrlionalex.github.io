@@ -1,6 +1,6 @@
 ---
 created: 2026-12-29 21:50
-updated: 2027-01-01T10:40
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Queen's Domain
@@ -31,6 +31,7 @@ platform:
   - mouse
 cover: /static/games/covers/1799840.jpg
 steamId: 1799840
+positive: 21114
 ---
 
 ## Описание

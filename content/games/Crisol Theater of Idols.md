@@ -1,13 +1,13 @@
 ---
 created: 2026-02-22 08:00
-updated: 2026-12-30T19:13
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: "Crisol: Theater of Idols"
 aliases:
 category:
   - games
-playtime: 6.0
+playtime: 6
 last_played: 2026-02-22
 release_date: 2026-02-10
 genre:
@@ -22,6 +22,8 @@ platform:
   - twitch
 cover: /static/games/covers/1790930.jpg
 steamId: 1790930
+positive: 3906
+negative: 647
 ---
 
 ## Описание

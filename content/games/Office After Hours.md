@@ -1,6 +1,6 @@
 ---
 created: 2026-02-18 08:00
-updated: 2026-12-16T12:12:00
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Office After Hours
@@ -28,6 +28,8 @@ tags:
   - anomaly_search
   - indie
   - mystery
+positive: 0
+negative: 0
 ---
 ## Описание
 Найди аномалии и найди скрытые подсказки, чтобы сбежать из офиса, где переработка становится странной, а эксперименты случаются чаще, чем перерывы на кофе.

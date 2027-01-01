@@ -1,13 +1,13 @@
 ---
 created: 2026-09-12 08:00
-updated: 2027-01-01T10:47
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Whiskerwood
 aliases:
 category:
   - games
-playtime: 14.0
+playtime: 14
 last_played: 2026-09-12
 release_date: 2025-11-06
 genre:
@@ -22,6 +22,8 @@ tags:
   - colony_sim
   - strategy
   - building
+positive: 0
+negative: 0
 ---
 
 ## Описание

@@ -1,13 +1,13 @@
 ---
 created: 2026-12-21 11:21
-updated: 2026-12-31T04:01
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: "Amnesia: The Dark Descent"
 aliases:
 category:
   - games
-playtime: 0.0
+playtime: 0
 last_played: 1970-01-01
 negative: 952
 release_date: 2010-09-08
@@ -31,6 +31,7 @@ platform:
   - mouse
 cover: /static/games/covers/57300.jpg
 steamId: 57300
+positive: 19802
 ---
 
 ## Описание

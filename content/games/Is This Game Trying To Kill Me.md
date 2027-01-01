@@ -1,13 +1,13 @@
 ---
 created: 2025-04-15 08:00
-updated: 2026-12-12T08:12
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Is This Game Trying To Kill Me?
 aliases:
 category:
   - games
-playtime: 4.0
+playtime: 4
 last_played: 2025-04-15
 positive: 1018
 negative: 50

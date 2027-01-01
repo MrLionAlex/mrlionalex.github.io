@@ -1,6 +1,6 @@
 ---
 created: 2026-11-29 08:00
-updated: 2026-12-16T12:12:00
+updated: 2027-01-01T16:16
 type: Game
 draft: false
 title: Message From Aliens
@@ -27,6 +27,8 @@ tags:
   - puzzle
   - minimalist
   - logic
+positive: 1173
+negative: 66
 ---
 
 ## Описание
