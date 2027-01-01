@@ -1,6 +1,6 @@
 ---
 created: 2024-10-23 08:00
-updated: 2026-12-31T04:08
+updated: 2027-01-01T10:38
 type: Game
 draft: false
 title: Noita
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 14.8
 last_played: 2024-10-23
-positive: 78627
-negative: 4024
+positive: 78658
+negative: 4026
 release_date: 2020-10-15
 genre:
   - Indie

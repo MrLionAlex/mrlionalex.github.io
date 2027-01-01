@@ -1,6 +1,6 @@
 ---
 created: 2025-07-05 08:00
-updated: 2026-12-30T19:18
+updated: 2027-01-01T10:38
 type: Game
 draft: false
 title: Mini Motorways
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 10.9
 last_played: 2025-07-05
-positive: 23132
+positive: 23138
 negative: 899
 release_date: 2021-07-20
 genre:

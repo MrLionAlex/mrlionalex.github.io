@@ -1,6 +1,6 @@
 ---
 created: 2019-12-21 08:00
-updated: 2026-12-30T19:24
+updated: 2027-01-01T10:44
 type: Game
 draft: false
 title: The Messenger
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 17.5
 last_played: 2019-12-21
-positive: 10093
-negative: 813
+positive: 10099
+negative: 815
 release_date: 2018-08-30
 genre:
   - Action

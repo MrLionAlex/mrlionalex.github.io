@@ -1,6 +1,6 @@
 ---
 created: 2018-01-07 08:00
-updated: 2026-12-31T04:11
+updated: 2027-01-01T10:41
 type: Game
 draft: false
 title: "S.T.A.L.K.E.R.: Shadow of Chernobyl"
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 22.3
 last_played: 2018-01-07
-positive: 36138
+positive: 36142
 negative: 2008
 release_date: 2007-03-20
 genre:

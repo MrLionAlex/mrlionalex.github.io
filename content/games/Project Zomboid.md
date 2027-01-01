@@ -1,6 +1,6 @@
 ---
 created: 2023-06-07 08:00
-updated: 2026-12-30T19:20
+updated: 2027-01-01T10:40
 type: Game
 draft: false
 title: Project Zomboid
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 19.8
 last_played: 2023-06-07
-positive: 363368
-negative: 22303
+positive: 363558
+negative: 22316
 release_date: 2013-11-08
 genre:
   - Indie

@@ -1,6 +1,6 @@
 ---
 created: 2023-01-06 08:00
-updated: 2026-12-23T10:59
+updated: 2027-01-01T10:36
 type: Game
 draft: false
 title: How to Survive
@@ -10,7 +10,7 @@ category:
 playtime: 21.0
 last_played: 2023-01-06
 positive: 11573
-negative: 2440
+negative: 2441
 release_date: 2014-08-29
 genre:
   - Action

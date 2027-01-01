@@ -1,6 +1,6 @@
 ---
 created: 2024-08-10 08:00
-updated: 2026-12-13T12:12:00
+updated: 2027-01-01T10:32
 type: Game
 draft: false
 title: Crysis 2 Remastered
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.6
 last_played: 2024-08-10
-positive: 6022
-negative: 731
+positive: 8369
+negative: 1020
 release_date: 2022-11-17
 genre:
   - Action

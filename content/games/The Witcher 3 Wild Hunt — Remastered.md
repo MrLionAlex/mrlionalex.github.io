@@ -1,6 +1,6 @@
 ---
 created: 2023-08-24 08:00
-updated: 2026-12-30T19:25
+updated: 2027-01-01T10:45
 type: Game
 draft: false
 title: "The Witcher 3: Wild Hunt — Remastered"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 129.1
 last_played: 2023-08-24
-positive: 830628
-negative: 30615
+positive: 830746
+negative: 30632
 release_date: 2015-05-18
 genre:
   - Rpg

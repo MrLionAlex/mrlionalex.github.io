@@ -1,6 +1,6 @@
 ---
 created: 2026-12-21 09:28
-updated: 2026-12-30T19:12
+updated: 2027-01-01T10:32
 type: Game
 draft: false
 title: Chants of Sennaar
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.5
 last_played: 2026-12-21
-positive: 32299
-negative: 569
+positive: 32372
+negative: 571
 release_date: 2023-09-05
 genre:
   - Adventure

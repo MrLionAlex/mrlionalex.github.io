@@ -1,6 +1,6 @@
 ---
 created: 2020-01-04 08:00
-updated: 2026-12-30T19:16
+updated: 2027-01-01T10:35
 type: Game
 draft: false
 title: Hollow Knight
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 0.7
 last_played: 2020-01-04
-positive: 502044
-negative: 15690
+positive: 502424
+negative: 15704
 release_date: 2017-02-24
 genre:
   - Action

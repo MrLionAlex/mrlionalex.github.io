@@ -1,6 +1,6 @@
 ---
 created: 2026-12-21 09:42
-updated: 2026-12-30T19:22
+updated: 2027-01-01T10:41
 type: Game
 draft: false
 title: SOMA
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 0.0
 last_played: 1970-01-01
-negative: 2017
+negative: 2019
 release_date: 2015-09-21
 genre:
   - Adventure

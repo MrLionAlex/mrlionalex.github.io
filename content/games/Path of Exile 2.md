@@ -1,6 +1,6 @@
 ---
 created: 2025-01-27 08:00
-updated: 2026-12-30T19:19
+updated: 2027-01-01T10:39
 type: Game
 draft: false
 title: Path of Exile 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 33.0
 last_played: 2025-01-27
-positive: 201815
-negative: 60897
+positive: 203653
+negative: 61237
 release_date: 2024-12-06
 genre:
   - Action

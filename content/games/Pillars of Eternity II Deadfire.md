@@ -1,6 +1,6 @@
 ---
 created: 2020-03-03 08:00
-updated: 2026-12-29T14:23
+updated: 2027-01-01T10:39
 type: Game
 draft: false
 title: "Pillars of Eternity II: Deadfire"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 12.2
 last_played: 2020-03-03
-positive: 12971
-negative: 1863
+positive: 12976
+negative: 1865
 release_date: 2018-05-08
 genre:
   - Rpg

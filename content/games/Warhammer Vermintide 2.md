@@ -1,6 +1,6 @@
 ---
 created: 2024-01-25 08:00
-updated: 2026-12-29T14:29
+updated: 2027-01-01T10:47
 type: Game
 draft: false
 title: "Warhammer: Vermintide 2"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 43.0
 last_played: 2024-01-25
-positive: 77477
-negative: 13967
+positive: 77488
+negative: 13968
 release_date: 2018-03-08
 genre:
   - Action

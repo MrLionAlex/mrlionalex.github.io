@@ -1,6 +1,6 @@
 ---
 created: 2025-02-07 08:00
-updated: 2026-12-30T19:12
+updated: 2027-01-01T10:31
 type: Game
 draft: false
 title: Beholder
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 3.1
 last_played: 2025-02-07
-positive: 21649
+positive: 21650
 negative: 1910
 release_date: 2016-11-09
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2020-11-12 08:00
-updated: 2026-12-30T19:26
+updated: 2027-01-01T10:46
 type: Game
 draft: false
 title: Two Point Hospital
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 11.5
 last_played: 2020-11-12
-positive: 25014
-negative: 1974
+positive: 25035
+negative: 1978
 release_date: 2018-08-29
 genre:
   - Indie

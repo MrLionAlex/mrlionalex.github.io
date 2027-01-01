@@ -1,6 +1,6 @@
 ---
 created: 2014-12-13 08:00
-updated: 2026-12-30T19:23
+updated: 2027-01-01T10:42
 type: Game
 draft: false
 title: "South Park: The Stick of Truth"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.2
 last_played: 2014-12-13
-positive: 60653
-negative: 1546
+positive: 60672
+negative: 1547
 release_date: 2014-03-05
 genre:
   - Adventure

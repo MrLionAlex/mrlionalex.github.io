@@ -1,6 +1,6 @@
 ---
 created: 2026-01-20 08:00
-updated: 2026-12-30T19:11
+updated: 2027-01-01T10:30
 type: Game
 draft: false
 title: 9 Kings
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 1.4
 last_played: 2026-01-20
-positive: 23540
+positive: 23581
 negative: 1853
 release_date: 2026-11-12
 genre:

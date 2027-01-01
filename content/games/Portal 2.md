@@ -1,6 +1,6 @@
 ---
 created: 2026-07-07 08:00
-updated: 2026-12-30T19:20
+updated: 2027-01-01T10:40
 type: Game
 draft: false
 title: Portal 2
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 17.0
 last_played: 2026-07-07
-positive: 390215
-negative: 5042
+positive: 390460
+negative: 5043
 release_date: 2011-04-18
 genre:
   - Action

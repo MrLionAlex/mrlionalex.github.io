@@ -1,13 +1,13 @@
 ---
 created: 2026-09-12 08:00
-updated:
+updated: 2027-01-01T10:47
 type: Game
 draft: false
 title: Whiskerwood
 aliases:
 category:
   - games
-playtime: 14
+playtime: 14.0
 last_played: 2026-09-12
 release_date: 2025-11-06
 genre:

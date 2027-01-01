@@ -1,15 +1,14 @@
 ---
 created: 2026-12-31 23:33
-updated:
+updated: 2027-01-01T10:42
 aliases:
 type: Game
 category:
   - games
 draft: false
 title: "Static Dread: The Lighthouse"
-playtime: 0
-last_played:
-release_date: 2025-08-06
+playtime: 0.0
+last_played: 1970-01-01
 genre:
   - Adventure
   - Indie

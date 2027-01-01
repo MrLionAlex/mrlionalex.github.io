@@ -1,6 +1,6 @@
 ---
 created: 2024-08-12 08:00
-updated: 2026-12-13T12:12:00
+updated: 2027-01-01T10:33
 type: Game
 draft: false
 title: Crysis 3 Remastered
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 9.9
 last_played: 2024-08-12
-positive: 5108
-negative: 685
+positive: 7083
+negative: 940
 release_date: 2022-11-17
 genre:
   - Action

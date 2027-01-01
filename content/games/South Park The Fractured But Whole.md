@@ -1,6 +1,6 @@
 ---
 created: 2019-04-30 08:00
-updated: 2026-12-29T14:25
+updated: 2027-01-01T10:42
 type: Game
 draft: false
 title: "South Park: The Fractured But Whole"
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 8.0
 last_played: 2019-04-30
-positive: 28332
-negative: 4837
+positive: 28365
+negative: 4838
 release_date: 2017-10-16
 genre:
   - Adventure

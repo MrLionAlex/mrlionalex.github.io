@@ -1,6 +1,6 @@
 ---
 created: 2024-09-12 08:00
-updated: 2026-12-30T04:11
+updated: 2027-01-01T10:42
 type: Game
 draft: false
 title: Sleeping Dogs
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 17.8
 last_played: 2024-09-12
-positive: 68317
+positive: 68343
 negative: 4239
 release_date: 2014-10-08
 genre:

@@ -1,6 +1,6 @@
 ---
 created: 2026-12-16 11:23
-updated: 2026-12-30T04:05
+updated: 2027-01-01T10:36
 type: Game
 draft: false
 title: INSIDE
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 4
 last_played: 2026-02-25
-positive: 68917
+positive: 68948
 negative: 2095
 genre:
   - Adventure

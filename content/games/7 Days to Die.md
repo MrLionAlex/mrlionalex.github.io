@@ -1,6 +1,6 @@
 ---
 created: 2025-08-03 08:00
-updated: 2026-12-30T19:11
+updated: 2027-01-01T10:30
 type: Game
 draft: false
 title: 7 Days to Die
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 604.3
 last_played: 2025-08-03
-positive: 241795
-negative: 35546
+positive: 241810
+negative: 35555
 release_date: 2024-07-25
 genre:
   - Action

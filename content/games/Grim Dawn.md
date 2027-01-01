@@ -1,6 +1,6 @@
 ---
 created: 2020-08-05 08:00
-updated: 2026-12-30T04:04
+updated: 2027-01-01T10:35
 type: Game
 draft: false
 title: Grim Dawn
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 46.1
 last_played: 2020-08-05
-positive: 88740
-negative: 6329
+positive: 88766
+negative: 6337
 release_date: 2016-02-25
 genre:
   - Action

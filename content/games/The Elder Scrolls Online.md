@@ -1,6 +1,6 @@
 ---
 created: 2021-08-21 08:00
-updated: 2026-12-30T04:12
+updated: 2027-01-01T10:44
 type: Game
 draft: false
 title: The Elder Scrolls Online
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 154.7
 last_played: 2021-08-21
-positive: 111157
-negative: 24026
+positive: 111161
+negative: 24032
 release_date: 2017-05-22
 genre:
   - Adventure
