@@ -1,6 +1,6 @@
 ---
 created: 2026-01-20 08:00
-updated: 2027-01-01T10:40
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: Resident Evil Village
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.5
 last_played: 2026-01-20
-positive: 106697
-negative: 4741
+positive: 106755
+negative: 4739
 release_date: 2021-05-07
 genre:
   - Action

@@ -1,6 +1,6 @@
 ---
 created: 2026-02-14 08:00
-updated: 2026-12-12T03:50:19
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: ReAnimal
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 6.8
 last_played: 2026-02-14
-positive: 0
-negative: 0
+positive: 12933
+negative: 3115
 release_date: 2026-02-13
 genre:
   - Action

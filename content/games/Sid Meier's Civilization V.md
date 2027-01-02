@@ -1,6 +1,6 @@
 ---
 created: 2025-06-27 08:00
-updated: 2027-01-01T10:42
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: Sid Meier's Civilization V
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 18.3
 last_played: 2025-06-27
-positive: 123011
-negative: 5817
+positive: 123029
+negative: 5816
 release_date: 2010-09-23
 genre:
   - Strategy

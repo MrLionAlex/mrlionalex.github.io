@@ -1,6 +1,6 @@
 ---
 created: 2020-04-30 08:00
-updated: 2027-01-01T10:34
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: Fallout 4
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 58.4
 last_played: 2020-04-30
-positive: 240731
+positive: 240767
 negative: 53055
 release_date: 2015-11-10
 genre:

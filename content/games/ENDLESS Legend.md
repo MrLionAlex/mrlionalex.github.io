@@ -1,6 +1,6 @@
 ---
 created: 2024-12-24 08:00
-updated: 2026-12-28T12:23
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: ENDLESS Legend
@@ -9,7 +9,7 @@ category:
   - games
 playtime: 138.8
 last_played: 2024-12-24
-positive: 12110
+positive: 12111
 negative: 2341
 release_date: 2014-09-18
 genre:

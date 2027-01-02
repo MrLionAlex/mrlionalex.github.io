@@ -1,6 +1,6 @@
 ---
 created: 2019-12-22 08:00
-updated: 2027-01-01T16:16
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: GRIS
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2
 last_played: 2019-12-22
-positive: 81646
-negative: 3355
+positive: 81659
+negative: 3357
 release_date: 2018-12-13
 genre:
   - Adventure

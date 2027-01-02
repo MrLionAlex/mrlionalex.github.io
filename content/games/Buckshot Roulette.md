@@ -1,6 +1,6 @@
 ---
 created: 2024-11-27 08:00
-updated: 2027-01-01T10:32
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: Buckshot Roulette
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 2.2
 last_played: 2024-11-27
-positive: 109882
-negative: 5735
+positive: 109947
+negative: 5747
 release_date: 2024-04-04
 genre:
   - Indie

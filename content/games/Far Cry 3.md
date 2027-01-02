@@ -1,6 +1,6 @@
 ---
 created: 2023-12-20 08:00
-updated: 2027-01-01T16:16
+updated: 2027-01-02T04:00
 type: Game
 draft: false
 title: Far Cry 3
@@ -9,8 +9,8 @@ category:
   - games
 playtime: 42
 last_played: 2023-12-20
-positive: 110119
-negative: 16068
+positive: 110152
+negative: 16077
 release_date: 2012-11-29
 genre:
   - Action
